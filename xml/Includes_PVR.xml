@@ -43,6 +43,7 @@
 					<height>30</height>
 					<aligny>top</aligny>
 					<label>$PARAM[label1]</label>
+					<scroll>$PARAM[is_focused]</scroll>
 				</control>
 				<control type="label">
 					<left>105</left>
@@ -152,6 +153,7 @@
 					<param name="info_icon" value="$PARAM[info_icon]" />
 					<param name="has_info_icon" value="$PARAM[has_info_icon]" />
 					<param name="has_status_icon" value="$PARAM[has_status_icon]" />
+					<param name="is_focused">true</param>
 					<param name="label0" value="[COLOR focused_text][B]$INFO[ListItem.ChannelNumberLabel][/B][/COLOR]" />
 					<param name="label1" value="[COLOR focused_text][B]$PARAM[label1][/B][/COLOR]" />
 					<param name="label2" value="[COLOR focused_text][B]$PARAM[label2][/B][/COLOR]" />
@@ -384,6 +386,7 @@
 					<height>262</height>
 					<font>font45</font>
 					<textcolor>unfocused_text</textcolor>
+					<wrapmultiline>true</wrapmultiline>
 					<label>[B]$INFO[ListItem.ChannelName][/B]</label>
 				</control>
 				<control type="label">
