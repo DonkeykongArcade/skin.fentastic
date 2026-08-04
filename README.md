@@ -4,6 +4,14 @@
 
 ## New Features added by DonkeykongArcade
 
+**Version 1.0.31**
+
+Added search support for RedLight and removed Seren search
+
+**Version 1.0.30**
+
+Added scroll function to tv channel list for long channel names
+
 **Version 1.0.29**
 
 Fixed Anime and TV Show search string for FenLight

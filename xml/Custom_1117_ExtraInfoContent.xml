@@ -2,7 +2,10 @@
 <includes>
   <include name="Changelog">
     <label>[B][COLOR accent_color]Version $INFO[System.AddonVersion(skin.fentastic)][/COLOR][/B]
-- Channel List added scroll function for long channel names
+- Added search support for RedLight and removed Seren search
+
+[B][COLOR accent_color]Version 1.0.30[/COLOR][/B]
+- Added scroll function to tv channel list for long channel names
 
 [B][COLOR accent_color]Version 1.0.29[/COLOR][/B]
 - Fixed Anime and TV Show search string for FenLight
