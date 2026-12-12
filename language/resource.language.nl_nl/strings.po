@@ -1,7 +1,7 @@
 # Kodi Media Center language file
-# Addon Name: Estuary
-# Addon id: skin.estuary
-# Addon Provider: Team Kodi
+# Addon Name: FENtastic
+# Addon id: skin.fentastic
+# Addon Provider: Ivar Brandt, DonkeyKongArcade
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
@@ -642,7 +642,7 @@ msgstr "Laat posters zien in plaats van miniatuur voor muziekvideo's"
 #. Description label for skin settings area
 msgctxt "#31169"
 msgid "Artwork related settings."
-msgstr ""
+msgstr "Artwork gerelateerde instellingen."
 
 #. Label for OSD settings category
 msgctxt "#31170"
@@ -662,22 +662,22 @@ msgstr "Video OSD automatisch sluiten"
 #. Setting auto close time for video osd
 msgctxt "#31173"
 msgid "Video OSD autoclose time (seconds)"
-msgstr ""
+msgstr "Video OSD autoclose tijd (seconden)"
 
 #. Setting to control what happens when clicking a music album on the home screen
 msgctxt "#31174"
 msgid "Default select action for albums on the home screen"
-msgstr ""
+msgstr "Standaard actie voor albums op het startscherm selecteren"
 
 #. Setting to control what happens when clicking a TV show on the home screen
 msgctxt "#31175"
 msgid "Default select action for TV shows on the home screen"
-msgstr ""
+msgstr "Standaard actie voor tv-programma's op het startscherm"
 
 #. Setting to control what happens when clicking a movie set on the home screen
 msgctxt "#31176"
 msgid "Default select action for movie sets on the home screen"
-msgstr ""
+msgstr "Standaard actie voor filmsets op het startscherm selecteren"
 
 # empty strings from id 31170 to 31599
 #. Label to show the video codec name
@@ -698,7 +698,7 @@ msgstr "Beeldverhouding"
 #. Label to show the video bitrate
 msgctxt "#31603"
 msgid "Video bitrate"
-msgstr ""
+msgstr "Videobitrate"
 
 #. Label to show the audio codec name
 msgctxt "#31604"
@@ -713,7 +713,7 @@ msgstr "Audiokanalen"
 #. Label to show the audio bitrate
 msgctxt "#31606"
 msgid "Audio bitrate"
-msgstr ""
+msgstr "Audiobitrate"
 
 #. Label to show the screen resolution
 msgctxt "#31607"
@@ -747,3 +747,243 @@ msgstr "Systeem"
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "Voortgangsinfo speler"
+
+msgctxt "#31612"
+msgid "Choose whether the power button quits Kodi immediately or opens the shutdown menu."
+msgstr "Kies of de aan-uitknop Kodi direct afsluit of het afsluitmenu opent."
+
+msgctxt "#31613"
+msgid "Use the alternate InfoPanel layout when viewing home-screen media details."
+msgstr "Gebruik de alternatieve InfoPanel-indeling om mediadetails op het startscherm weer te geven."
+
+msgctxt "#31614"
+msgid "Show or hide the raindrop background animation."
+msgstr "Toon of verberg de animatie van regendruppels op de achtergrond."
+
+msgctxt "#31615"
+msgid "Set how long stacked widgets wait before loading, in milliseconds."
+msgstr "Stel in hoe lang gestapelde widgets wachten voor het laden, in milliseconden."
+
+msgctxt "#31616"
+msgid "Show a countdown while waiting for stacked widgets to load."
+msgstr "Aftellen tonen tijdens het wachten op gestapelde widgets om te laden."
+
+msgctxt "#31617"
+msgid "Enable or disable animations when focus moves between controls."
+msgstr "Animaties inschakelen of uitschakelen wanneer de focus tussen de controles beweegt."
+
+msgctxt "#31618"
+msgid "Show silhouette icons for category widgets that do not have artwork."
+msgstr "Toont silhouetpictogrammen voor categorie widgets die geen artwork hebben."
+
+msgctxt "#31619"
+msgid "Use monochrome studio logos instead of coloured logos."
+msgstr "Gebruik monochrome studio logo's in plaats van gekleurde logo's."
+
+msgctxt "#31620"
+msgid "Choose which installed video add-on provides search results."
+msgstr "Kies welke geïnstalleerde video add-on biedt zoekresultaten."
+
+msgctxt "#31621"
+msgid "Enable or disable the search results window and its result categories."
+msgstr "Het zoekresultatenvenster en de resultaatcategorieën inschakelen of uitschakelen."
+
+msgctxt "#31622"
+msgid "Choose whether the home-screen search icon opens search input or search results."
+msgstr "Kies of het home-screen zoekpictogram zoekinvoer of zoekresultaten opent."
+
+msgctxt "#31623"
+msgid "Show movie results in the search results window."
+msgstr "Resultaten van de film tonen in het venster voor zoekresultaten."
+
+msgctxt "#31624"
+msgid "Show TV show results in the search results window."
+msgstr "Tv-show resultaten tonen in het zoekresultatenvenster."
+
+msgctxt "#31625"
+msgid "Show anime results in the search results window."
+msgstr "Anime resultaten tonen in het zoekresultatenvenster."
+
+msgctxt "#31626"
+msgid "Show movie collection results when supported by the selected search provider."
+msgstr "Resultaten van de filmverzameling tonen wanneer deze door de geselecteerde zoekmachine wordt ondersteund."
+
+msgctxt "#31627"
+msgid "Show people results when supported by the selected search provider."
+msgstr "Resultaten van mensen tonen wanneer deze door de geselecteerde zoekmachine worden ondersteund."
+
+msgctxt "#31628"
+msgid "Show movie actor results from Umbrella."
+msgstr "Filmacteur resultaten van Umbrella tonen."
+
+msgctxt "#31629"
+msgid "Show TV show actor results from Umbrella."
+msgstr "Toon tv-show acteur resultaten van Umbrella."
+
+msgctxt "#31630"
+msgid "Show movie keyword results when supported by the selected search provider."
+msgstr "Resultaten van filmtrefwoord tonen indien ondersteund door de geselecteerde zoekmachine."
+
+msgctxt "#31631"
+msgid "Show TV show keyword results when supported by the selected search provider."
+msgstr "Tv tonen resultaten van zoekwoorden tonen wanneer deze door de geselecteerde zoekmachine worden ondersteund."
+
+msgctxt "#31632"
+msgid "Show Trakt list results for supported search providers."
+msgstr "Toon Tract lijst resultaten voor ondersteunde zoekmachines."
+
+msgctxt "#31633"
+msgid "Show movie Trakt list results from Umbrella."
+msgstr "Bekijk film Tract lijst resultaten van Umbrella."
+
+msgctxt "#31634"
+msgid "Show TV show Trakt list results from Umbrella."
+msgstr "Toon resultaten van Trakt-lijsten voor tv-series via Umbrella."
+
+msgctxt "#31635"
+msgid "Delete saved search history for all search providers."
+msgstr "Verwijder opgeslagen zoekgeschiedenis voor alle zoekmachines."
+
+msgctxt "#31636"
+msgid "Enter the MDbList API key used to retrieve ratings and other metadata."
+msgstr "Voer de MDbList API sleutel in die wordt gebruikt om ratings en andere metagegevens op te halen."
+
+msgctxt "#31637"
+msgid "Enable one-click trailer playback with a long press of Play/Pause or the T key."
+msgstr "Schakel een-klik trailer afspelen met een lange druk van Play/Pause of de T-toets."
+
+msgctxt "#31638"
+msgid "Show MDbList ratings in the home-screen InfoPanel."
+msgstr "MDbList-ratings tonen in het homescreen InfoPanel."
+
+msgctxt "#31639"
+msgid "Show MDbList ratings alongside widget item labels."
+msgstr "MDbList-ratings tonen naast widget-itemlabels."
+
+msgctxt "#31640"
+msgid "Include Metacritic ratings in displayed ratings."
+msgstr "Metacritic ratings opnemen in weergegeven ratings."
+
+msgctxt "#31641"
+msgid "Include Rotten Tomatoes critic scores in displayed ratings."
+msgstr "Include Rotten Tomaten critici scores in weergegeven ratings."
+
+msgctxt "#31642"
+msgid "Include Rotten Tomatoes audience scores in displayed ratings."
+msgstr "Include Rotten Tomaten publiek scores in weergegeven ratings."
+
+msgctxt "#31643"
+msgid "Include IMDb ratings in displayed ratings."
+msgstr "IMDb-ratings opnemen in weergegeven ratings."
+
+msgctxt "#31644"
+msgid "Include IMDb popular ratings in displayed ratings."
+msgstr "Include IMDb populaire ratings in weergegeven ratings."
+
+msgctxt "#31645"
+msgid "Include TMDb ratings in displayed ratings."
+msgstr "TMDb-ratings opnemen in weergegeven ratings."
+
+msgctxt "#31646"
+msgid "Remove the saved MDbList API key from the skin."
+msgstr "Verwijder de opgeslagen MDbList API sleutel van de huid."
+
+msgctxt "#31647"
+msgid "Delete cached MDbList ratings so they can be fetched again."
+msgstr "Verwijder cached MDbList ratings zodat ze weer kunnen worden opgehaald."
+
+msgctxt "#31648"
+msgid "Enable or disable slide animations used by the skin."
+msgstr "Schakel dia-animaties van de huid in of uitschakelen."
+
+msgctxt "#31649"
+msgid "Automatically scroll long text labels."
+msgstr "Schuif automatisch lange tekstlabels."
+
+msgctxt "#31650"
+msgid "Enable touch-friendly navigation and gestures throughout the skin."
+msgstr "Tastvriendelijke navigatie en gebaren door de hele huid mogelijk maken."
+
+msgctxt "#31651"
+msgid "Show or hide the touch-mode power, volume, and favourites buttons."
+msgstr "Tonen of verbergen van de touch-mode vermogen, volume en favorieten knoppen."
+
+msgctxt "#31652"
+msgid "Show weather information when a weather add-on is available, or open weather settings."
+msgstr "Weerinformatie tonen wanneer een weerstoevoegtoepassing beschikbaar is, of open weerinstellingen."
+
+msgctxt "#31653"
+msgid "Show media flags such as resolution, audio format, and codec information."
+msgstr "Mediavlaggen tonen zoals resolutie, audioformaat en codec-informatie."
+
+msgctxt "#31654"
+msgid "Choose whether media user ratings are shown and how they appear."
+msgstr "Kies of de beoordelingen van mediagebruikers worden getoond en hoe ze verschijnen."
+
+msgctxt "#31655"
+msgid "Choose whether the current profile is identified by name, avatar, or not at all."
+msgstr "Kies of het huidige profiel wordt geïdentificeerd door naam, avatar, of helemaal niet."
+
+msgctxt "#31656"
+msgid "Show or hide fanart backgrounds throughout the skin."
+msgstr "Toon of verberg fanart achtergronden door de hele huid."
+
+msgctxt "#31657"
+msgid "Choose a custom image to use as the default background."
+msgstr "Kies een aangepaste afbeelding om te gebruiken als de standaard achtergrond."
+
+msgctxt "#31658"
+msgid "Restore the skin's default background image."
+msgstr "Herstel de standaard achtergrondafbeelding van de huid."
+
+msgctxt "#31659"
+msgid "Set the brightness level of the default background image."
+msgstr "Stel het helderheidsniveau in van de standaard achtergrondafbeelding."
+
+msgctxt "#31660"
+msgid "Set the brightness level of fanart backgrounds."
+msgstr "Stel het helderheidsniveau van fanart achtergronden in."
+
+msgctxt "#31661"
+msgid "Choose the image resource used for home-screen fanart."
+msgstr "Kies de afbeeldingsbron die gebruikt wordt voor homescreen fanart."
+
+msgctxt "#31662"
+msgid "Choose the image resource used for weather backgrounds."
+msgstr "Kies de afbeeldingsbron die gebruikt wordt voor de achtergronden van het weer."
+
+msgctxt "#31663"
+msgid "Choose the image resource used for movie genre backgrounds."
+msgstr "Kies de afbeeldingsbron voor achtergronden van het filmgenre."
+
+msgctxt "#31664"
+msgid "Show music video posters in place of their default artwork."
+msgstr "Toon muziekvideoposters in plaats van hun standaard artwork."
+
+msgctxt "#31665"
+msgid "Automatically close the on-screen display after a period without input."
+msgstr "Het scherm automatisch sluiten na een periode zonder invoer."
+
+msgctxt "#31666"
+msgid "Set how many seconds the on-screen display waits before closing."
+msgstr "Stel in hoeveel seconden het display op het scherm wacht voordat u sluit."
+
+msgctxt "#31667"
+msgid "Configure general skin options, including touch mode and on-screen behavior."
+msgstr "Configureer algemene huidopties, inclusief touch mode en on-screen gedrag."
+
+msgctxt "#31668"
+msgid "Choose which search provider to use and which types of results to show."
+msgstr "Kies welke zoekmachine te gebruiken en welke soorten resultaten te tonen."
+
+msgctxt "#31669"
+msgid "Configure ratings sources and trailer playback. An MDbList API key is required for these options."
+msgstr "Waarderingenbronnen en weergave van trailer instellen. Een MDbList API sleutel is vereist voor deze opties."
+
+msgctxt "#31670"
+msgid "Focus TV guide on current time"
+msgstr "Stel de tv-gids scherp op de huidige tijd."
+
+msgctxt "#31671"
+msgid "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."
+msgstr "Wanneer ingeschakeld, verplaatst het openen van de tv-gids of het schakelen van kanaalgroepen de gidsfocus naar de huidige tijd."

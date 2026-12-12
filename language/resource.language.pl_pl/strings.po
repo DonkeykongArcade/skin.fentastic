@@ -1,7 +1,7 @@
 # Kodi Media Center language file
-# Addon Name: Estuary
-# Addon id: skin.estuary
-# Addon Provider: Team Kodi
+# Addon Name: FENtastic
+# Addon id: skin.fentastic
+# Addon Provider: Ivar Brandt, DonkeyKongArcade
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
@@ -747,3 +747,243 @@ msgstr "System"
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "Właściwości odtwarzania"
+
+msgctxt "#31612"
+msgid "Choose whether the power button quits Kodi immediately or opens the shutdown menu."
+msgstr "Wybierz, czy przycisk zasilania ma natychmiast zamykać Kodi, czy otwierać menu zamykania systemu."
+
+msgctxt "#31613"
+msgid "Use the alternate InfoPanel layout when viewing home-screen media details."
+msgstr "Użyj alternatywnego układu InfoPanel podczas wyświetlania szczegółów multimediów na ekranie głównym."
+
+msgctxt "#31614"
+msgid "Show or hide the raindrop background animation."
+msgstr "Pokaż lub ukryj animację kropel deszczu w tle."
+
+msgctxt "#31615"
+msgid "Set how long stacked widgets wait before loading, in milliseconds."
+msgstr "Ustaw jak długo ułożone widgety czekać przed załadowaniem, w milisekundach."
+
+msgctxt "#31616"
+msgid "Show a countdown while waiting for stacked widgets to load."
+msgstr "Pokaż odliczanie podczas oczekiwania na układane widżety do wczytania."
+
+msgctxt "#31617"
+msgid "Enable or disable animations when focus moves between controls."
+msgstr "Włącza lub wyłącza animacje, gdy ostrość przesuwa się pomiędzy sterownikami."
+
+msgctxt "#31618"
+msgid "Show silhouette icons for category widgets that do not have artwork."
+msgstr "Pokaż ikony sylwetki dla widżetów kategorii, które nie mają grafiki."
+
+msgctxt "#31619"
+msgid "Use monochrome studio logos instead of coloured logos."
+msgstr "Użyj monochromatycznych logo studio zamiast kolorowych logo."
+
+msgctxt "#31620"
+msgid "Choose which installed video add-on provides search results."
+msgstr "Wybierz, który zainstalowany add- on wideo zapewnia wyniki wyszukiwania."
+
+msgctxt "#31621"
+msgid "Enable or disable the search results window and its result categories."
+msgstr "Włącz lub wyłącz okno wyników wyszukiwania i jego kategorie wyników."
+
+msgctxt "#31622"
+msgid "Choose whether the home-screen search icon opens search input or search results."
+msgstr "Wybierz, czy ikona wyszukiwania home- screen otwiera wejście do wyszukiwania lub wyniki wyszukiwania."
+
+msgctxt "#31623"
+msgid "Show movie results in the search results window."
+msgstr "Pokaż wyniki filmu w oknie wyników wyszukiwania."
+
+msgctxt "#31624"
+msgid "Show TV show results in the search results window."
+msgstr "Pokaż wyniki programu telewizyjnego w oknie wyników wyszukiwania."
+
+msgctxt "#31625"
+msgid "Show anime results in the search results window."
+msgstr "Pokaż wyniki anime w oknie wyników wyszukiwania."
+
+msgctxt "#31626"
+msgid "Show movie collection results when supported by the selected search provider."
+msgstr "Pokaż wyniki kolekcji filmów przy wsparciu wybranego dostawcy wyszukiwania."
+
+msgctxt "#31627"
+msgid "Show people results when supported by the selected search provider."
+msgstr "Pokaż wyniki osób przy wsparciu wybranego dostawcy wyszukiwania."
+
+msgctxt "#31628"
+msgid "Show movie actor results from Umbrella."
+msgstr "Pokaż wyniki aktora filmowego z Umbrella."
+
+msgctxt "#31629"
+msgid "Show TV show actor results from Umbrella."
+msgstr "Pokaż wyniki programu telewizyjnego z Umbrella."
+
+msgctxt "#31630"
+msgid "Show movie keyword results when supported by the selected search provider."
+msgstr "Pokaż wyniki słowa kluczowego filmu przy wsparciu wybranego dostawcy wyszukiwania."
+
+msgctxt "#31631"
+msgid "Show TV show keyword results when supported by the selected search provider."
+msgstr "Pokaż wyniki słowa kluczowego programu telewizyjnego przy wsparciu wybranego dostawcy wyszukiwania."
+
+msgctxt "#31632"
+msgid "Show Trakt list results for supported search providers."
+msgstr "Pokaż wyniki listy Trakt dla obsługiwanych dostawców wyszukiwania."
+
+msgctxt "#31633"
+msgid "Show movie Trakt list results from Umbrella."
+msgstr "Pokaż wyniki listy filmów Trakt z Umbrella."
+
+msgctxt "#31634"
+msgid "Show TV show Trakt list results from Umbrella."
+msgstr "Pokaż wyniki list Trakt dla seriali z Umbrella."
+
+msgctxt "#31635"
+msgid "Delete saved search history for all search providers."
+msgstr "Usuń zapisaną historię wyszukiwania dla wszystkich dostawców wyszukiwania."
+
+msgctxt "#31636"
+msgid "Enter the MDbList API key used to retrieve ratings and other metadata."
+msgstr "Wprowadź klucz API MDbList używany do pobierania ocen i innych metadanych."
+
+msgctxt "#31637"
+msgid "Enable one-click trailer playback with a long press of Play/Pause or the T key."
+msgstr "Włącz odtwarzanie przyczepy z jednym kliknięciem z długim naciśnięciem klawisza Play / Pause lub T."
+
+msgctxt "#31638"
+msgid "Show MDbList ratings in the home-screen InfoPanel."
+msgstr "Pokaż oceny MDbList na ekranie domowym InfoPanel."
+
+msgctxt "#31639"
+msgid "Show MDbList ratings alongside widget item labels."
+msgstr "Pokaż oceny MDbList obok etykiet elementu widget."
+
+msgctxt "#31640"
+msgid "Include Metacritic ratings in displayed ratings."
+msgstr "Dołącz oceny metakrytyczne do wyświetlanych ocen."
+
+msgctxt "#31641"
+msgid "Include Rotten Tomatoes critic scores in displayed ratings."
+msgstr "Dołącz do Rotten Pomidory krytyk wyniki w wyświetlanych ocen."
+
+msgctxt "#31642"
+msgid "Include Rotten Tomatoes audience scores in displayed ratings."
+msgstr "Dołącz do wyników oglądalności Rotten Tomatoes w wyświetlanych ocenach."
+
+msgctxt "#31643"
+msgid "Include IMDb ratings in displayed ratings."
+msgstr "Dołącz oceny IMDb do wyświetlanych ocen."
+
+msgctxt "#31644"
+msgid "Include IMDb popular ratings in displayed ratings."
+msgstr "Dołącz popularne oceny IMDb w wyświetlanych ocenach."
+
+msgctxt "#31645"
+msgid "Include TMDb ratings in displayed ratings."
+msgstr "Dołącz oceny TMDb do wyświetlanych ocen."
+
+msgctxt "#31646"
+msgid "Remove the saved MDbList API key from the skin."
+msgstr "Usuń zapisany klucz API MDbList ze skóry."
+
+msgctxt "#31647"
+msgid "Delete cached MDbList ratings so they can be fetched again."
+msgstr "Usuń ratingi MDbList, aby można je było ponownie pobrać."
+
+msgctxt "#31648"
+msgid "Enable or disable slide animations used by the skin."
+msgstr "Włącz lub wyłącz animacje slajdów używane przez skórę."
+
+msgctxt "#31649"
+msgid "Automatically scroll long text labels."
+msgstr "Automatyczne przewijanie długich etykiet tekstowych."
+
+msgctxt "#31650"
+msgid "Enable touch-friendly navigation and gestures throughout the skin."
+msgstr "Włącz nawigację przyjazną dotykowi i gesty na całej skórze."
+
+msgctxt "#31651"
+msgid "Show or hide the touch-mode power, volume, and favourites buttons."
+msgstr "Pokaż lub ukryj przyciski Top- mode power, volume i favorites."
+
+msgctxt "#31652"
+msgid "Show weather information when a weather add-on is available, or open weather settings."
+msgstr "Pokaż informacje o pogodzie, gdy jest dostępny add- on lub otwarte ustawienia pogody."
+
+msgctxt "#31653"
+msgid "Show media flags such as resolution, audio format, and codec information."
+msgstr "Pokaż flagi mediów, takie jak rozdzielczość, format audio i informacje o kodekach."
+
+msgctxt "#31654"
+msgid "Choose whether media user ratings are shown and how they appear."
+msgstr "Wybierz, czy wyświetlane są oceny użytkowników mediów i jak się pojawiają."
+
+msgctxt "#31655"
+msgid "Choose whether the current profile is identified by name, avatar, or not at all."
+msgstr "Wybierz, czy obecny profil jest identyfikowany po nazwie, awatarze, czy wcale."
+
+msgctxt "#31656"
+msgid "Show or hide fanart backgrounds throughout the skin."
+msgstr "Pokazać lub ukryć fanarty na całej skórze."
+
+msgctxt "#31657"
+msgid "Choose a custom image to use as the default background."
+msgstr "Wybierz niestandardowy obrazek do użycia jako domyślne tło."
+
+msgctxt "#31658"
+msgid "Restore the skin's default background image."
+msgstr "Przywrócenie domyślnego obrazu tła skóry."
+
+msgctxt "#31659"
+msgid "Set the brightness level of the default background image."
+msgstr "Ustaw poziom jasności domyślnego obrazu tła."
+
+msgctxt "#31660"
+msgid "Set the brightness level of fanart backgrounds."
+msgstr "Ustaw poziom jasności tła fanartu."
+
+msgctxt "#31661"
+msgid "Choose the image resource used for home-screen fanart."
+msgstr "Wybierz zasób obrazu używany do fanartu ekranu domowego."
+
+msgctxt "#31662"
+msgid "Choose the image resource used for weather backgrounds."
+msgstr "Wybierz zasób obrazu używany w tle pogodowym."
+
+msgctxt "#31663"
+msgid "Choose the image resource used for movie genre backgrounds."
+msgstr "Wybierz zasób obrazu używany w tle gatunku filmowego."
+
+msgctxt "#31664"
+msgid "Show music video posters in place of their default artwork."
+msgstr "Pokaż plakaty wideo w miejscu ich domyślnych prac."
+
+msgctxt "#31665"
+msgid "Automatically close the on-screen display after a period without input."
+msgstr "Automatycznie zamknąć wyświetlacz na ekranie po okresie bez wejścia."
+
+msgctxt "#31666"
+msgid "Set how many seconds the on-screen display waits before closing."
+msgstr "Ustaw ile sekund wyświetlacz na ekranie czeka przed zamknięciem."
+
+msgctxt "#31667"
+msgid "Configure general skin options, including touch mode and on-screen behavior."
+msgstr "Konfiguracja ogólnych opcji skórnych, w tym tryb dotykowy i zachowanie na ekranie."
+
+msgctxt "#31668"
+msgid "Choose which search provider to use and which types of results to show."
+msgstr "Wybierz jakiego dostawcy wyszukiwania używać i jakie rodzaje wyników pokazać."
+
+msgctxt "#31669"
+msgid "Configure ratings sources and trailer playback. An MDbList API key is required for these options."
+msgstr "Konfiguracja źródeł ratingów i odtwarzania przyczepy. Dla tych opcji potrzebny jest klucz API MDbList."
+
+msgctxt "#31670"
+msgid "Focus TV guide on current time"
+msgstr "Ustaw fokus przewodnika TV na bieżącej godzinie."
+
+msgctxt "#31671"
+msgid "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."
+msgstr "Po włączeniu, otwarcie przewodnika TV lub przełączanie grup kanałów przesuwa ostrość przewodnika do bieżącego czasu."

@@ -1,7 +1,7 @@
 # Kodi Media Center language file
-# Addon Name: Estuary
-# Addon id: skin.estuary
-# Addon Provider: Team Kodi
+# Addon Name: FENtastic
+# Addon id: skin.fentastic
+# Addon Provider: Ivar Brandt, DonkeyKongArcade
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
@@ -22,12 +22,19 @@ msgid "Estuary skin by phil65. (Kodi's default skin)"
 msgstr "Visual Estuary de phil65 e Piers. (Visual por omissão do Kodi)"
 
 msgctxt "Addon Description"
-msgid "Estuary is the default skin for Kodi 17.0 and above. It attempts to be easy for first time Kodi users to understand and use."
-msgstr "O Estuary é o visual por omissão para o Kodi 17.0 e posteriores. Tenta ser simples para os utilizadores menos experientes do Kodi compreenderem e usarem."
+msgid ""
+"Estuary is the default skin for Kodi 17.0 and above. It attempts to be easy "
+"for first time Kodi users to understand and use."
+msgstr ""
+"O Estuary é o visual por omissão para o Kodi 17.0 e posteriores. Tenta ser "
+"simples para os utilizadores menos experientes do Kodi compreenderem e "
+"usarem."
 
 msgctxt "Addon Disclaimer"
 msgid "Estuary is the default skin for Kodi, removing it may cause issues"
-msgstr "O Estuary é o visual por omissão do Kodi; se o remover, poderá ter alguns problemas"
+msgstr ""
+"O Estuary é o visual por omissão do Kodi; se o remover, poderá ter alguns "
+"problemas"
 
 msgctxt "#31000"
 msgid "Now playing"
@@ -94,7 +101,8 @@ msgctxt "#31015"
 msgid "Recent recordings"
 msgstr "Gravações recentes"
 
-#. home screen channel widget: recently played tv channels. (please note that in some non-english languages #31018 and #31016 might not be equal)
+#. home screen channel widget: recently played tv channels. (please note that
+#. in some non-english languages #31018 and #31016 might not be equal)
 msgctxt "#31016"
 msgid "Recently played channels"
 msgstr "Canais recentes"
@@ -103,7 +111,8 @@ msgctxt "#31017"
 msgid "Rated"
 msgstr "Avaliados"
 
-#. home screen channel widget: recently played radio channels. (please note that in some non-english languages #31018 and #31016 might not be equal)
+#. home screen channel widget: recently played radio channels. (please note
+#. that in some non-english languages #31018 and #31016 might not be equal)
 msgctxt "#31018"
 msgid "Recently played channels"
 msgstr "Canais recentes"
@@ -133,8 +142,12 @@ msgid "Choose rating to display for media items"
 msgstr "Escolher classificação a mostrar nos itens de média"
 
 msgctxt "#31025"
-msgid "No favourites found. You can add any item from media views to this list by using the context menu."
-msgstr "Não há favoritos. Pode adicionar qualquer item a esta lista, usando o menu de contexto."
+msgid ""
+"No favourites found. You can add any item from media views to this list by "
+"using the context menu."
+msgstr ""
+"Não há favoritos. Pode adicionar qualquer item a esta lista, usando o menu "
+"de contexto."
 
 msgctxt "#31026"
 msgid "Timeshift"
@@ -183,7 +196,7 @@ msgstr "itens"
 
 msgctxt "#31037"
 msgid "Selected track"
-msgstr ""
+msgstr "Faixa selecionada"
 
 msgctxt "#31038"
 msgid "Rewind"
@@ -202,8 +215,14 @@ msgid "Playlist options"
 msgstr "Opções da lista de reprodução"
 
 msgctxt "#31043"
-msgid "Set the type and add rules to create a smart playlist. These playlists are dynamic and include all media items from your database which apply to your chosen rules."
-msgstr "Defina o tipo e as regras da lista de reprodução inteligente. Estas listas de reprodução são dinâmicas e incluem todos os itens multimédia que coincidam com as regras aplicáveis."
+msgid ""
+"Set the type and add rules to create a smart playlist. These playlists are "
+"dynamic and include all media items from your database which apply to your "
+"chosen rules."
+msgstr ""
+"Defina o tipo e as regras da lista de reprodução inteligente. Estas listas "
+"de reprodução são dinâmicas e incluem todos os itens multimédia que "
+"coincidam com as regras aplicáveis."
 
 msgctxt "#31044"
 msgid "Add group"
@@ -231,11 +250,11 @@ msgstr "Baseada em Arial"
 
 msgctxt "#31054"
 msgid "Press [B]Left[/B] to step back, or [B]Right[/B] to step forward"
-msgstr ""
+msgstr "Pressione [B]Esquerda[/B] para recuar, ou [B]Direita[/B] para avançar"
 
 msgctxt "#31055"
 msgid "Press [B]Right[/B] to frame advance"
-msgstr ""
+msgstr "Pressione [B]Right[/B] para avançar quadro"
 
 msgctxt "#31056"
 msgid "Go to playlist"
@@ -299,7 +318,7 @@ msgstr "Opções de Energia"
 
 msgctxt "#31073"
 msgid "Total length"
-msgstr ""
+msgstr "Comprimento total"
 
 msgctxt "#31074"
 msgid "Total duration"
@@ -355,7 +374,9 @@ msgstr "Opções do canal"
 
 msgctxt "#31098"
 msgid "Select your Kodi user profile[CR]to login and continue"
-msgstr "Selecione o seu perfil de utilizador do Kodi[CR]para iniciar sessão e continuar"
+msgstr ""
+"Selecione o seu perfil de utilizador do Kodi[CR]para iniciar sessão e "
+"continuar"
 
 #. viewtype name
 msgctxt "#31099"
@@ -382,12 +403,24 @@ msgid "Enter text here..."
 msgstr "Escreva texto aqui..."
 
 msgctxt "#31104"
-msgid "Your library is currently empty. In order to populate it with your personal media, enter \"Files\" section, add a media source and configure it. After the source has been added and indexed you will be able to browse your library."
-msgstr "A sua biblioteca está vazia de momento. Para a poder preencher com os seus conteúdos pessoais, entre na secção dos \"Ficheiros\", adicione uma fonte multimédia e configure-a. Depois de ter adicionado a fonte e a ter indexado, poderá navegar pela mesma."
+msgid ""
+"Your library is currently empty. In order to populate it with your personal "
+"media, enter \"Files\" section, add a media source and configure it. After "
+"the source has been added and indexed you will be able to browse your "
+"library."
+msgstr ""
+"A sua biblioteca está vazia de momento. Para a poder preencher com os seus "
+"conteúdos pessoais, entre na secção dos \"Ficheiros\", adicione uma fonte "
+"multimédia e configure-a. Depois de ter adicionado a fonte e a ter indexado,"
+" poderá navegar pela mesma."
 
 msgctxt "#31105"
-msgid "Add video sources and set the appropriate content type in order to populate your video libraries."
-msgstr "Adicione fontes de vídeo e atribua o tipo de conteúdo apropriado para popular as suas bibliotecas de vídeos."
+msgid ""
+"Add video sources and set the appropriate content type in order to populate "
+"your video libraries."
+msgstr ""
+"Adicione fontes de vídeo e atribua o tipo de conteúdo apropriado para "
+"popular as suas bibliotecas de vídeos."
 
 msgctxt "#31106"
 msgid "Teletext"
@@ -403,8 +436,12 @@ msgid "Enter files section"
 msgstr "Indique a secção dos ficheiros"
 
 msgctxt "#31111"
-msgid "View your personal pictures or download one of the many image add-ons from the official repository."
-msgstr "Ver as suas imagens pessoais ou descarregar um dos vários add-ons de imagens do repositório oficial."
+msgid ""
+"View your personal pictures or download one of the many image add-ons from "
+"the official repository."
+msgstr ""
+"Ver as suas imagens pessoais ou descarregar um dos vários add-ons de imagens"
+" do repositório oficial."
 
 msgctxt "#31112"
 msgid "Toggle audio stream"
@@ -420,7 +457,7 @@ msgstr "Pesquisa no YouTube"
 
 msgctxt "#31115"
 msgid "Toggle subtitle"
-msgstr ""
+msgstr "Alternar a legenda"
 
 msgctxt "#31116"
 msgid "Remove this main menu item"
@@ -435,12 +472,21 @@ msgid "Enter add-on browser"
 msgstr "Entrar no navegador de add-ons"
 
 msgctxt "#31119"
-msgid "You do not have any add-ons installed yet. Visit our add-on browser to browse through our collection and improve your Kodi experience."
-msgstr "Ainda não tem nenhuns add-ons instalados. Visite o nosso navegador de add-ons para escolher na nossa coleção e melhorar a sua experiência do Kodi."
+msgid ""
+"You do not have any add-ons installed yet. Visit our add-on browser to "
+"browse through our collection and improve your Kodi experience."
+msgstr ""
+"Ainda não tem nenhuns add-ons instalados. Visite o nosso navegador de add-"
+"ons para escolher na nossa coleção e melhorar a sua experiência do Kodi."
 
 msgctxt "#31120"
-msgid "You did not set up a weather provider yet. In order to view weather information, choose a weather provider and set up your location."
-msgstr "Ainda não configurou nenhum fornecedor meteorológico. Para poder ver a informação meteorológica, escolha um fornecedor e configure a sua localização."
+msgid ""
+"You did not set up a weather provider yet. In order to view weather "
+"information, choose a weather provider and set up your location."
+msgstr ""
+"Ainda não configurou nenhum fornecedor meteorológico. Para poder ver a "
+"informação meteorológica, escolha um fornecedor e configure a sua "
+"localização."
 
 msgctxt "#31121"
 msgid "Set weather provider"
@@ -496,7 +542,7 @@ msgstr "Falta"
 
 msgctxt "#31135"
 msgid "Binary"
-msgstr ""
+msgstr "Binário"
 
 msgctxt "#31136"
 msgid "Click here to see latest changes..."
@@ -531,8 +577,13 @@ msgid "Play speed"
 msgstr "Velocidade de reprodução"
 
 msgctxt "#31143"
-msgid "You did not set up PVR yet. In order to use PVR, choose a PVR client addon and configure it. Please visit http://kodi.wiki/view/PVR to learn more."
-msgstr "Ainda não configurou o PVR. Para usar o PVR, escolha um add-on cliente de PVR e configure-o. Por favor visite http://kodi.wiki/view/PVR para saber mais."
+msgid ""
+"You did not set up PVR yet. In order to use PVR, choose a PVR client addon "
+"and configure it. Please visit http://kodi.wiki/view/PVR to learn more."
+msgstr ""
+"Ainda não configurou o PVR. Para usar o PVR, escolha um add-on cliente de "
+"PVR e configure-o. Por favor visite http://kodi.wiki/view/PVR para saber "
+"mais."
 
 msgctxt "#31144"
 msgid "Enter add-on browser"
@@ -548,7 +599,7 @@ msgstr "No cinemas"
 
 msgctxt "#31147"
 msgid "In cinemas soon"
-msgstr ""
+msgstr "Nos cinemas em breve"
 
 msgctxt "#31148"
 msgid "Categories"
@@ -560,7 +611,7 @@ msgstr "Escolher o pacote de fanart do género"
 
 msgctxt "#31150"
 msgid "Origin"
-msgstr ""
+msgstr "Origem"
 
 msgctxt "#31151"
 msgid "Unwatched music videos"
@@ -571,8 +622,12 @@ msgid "Random music videos"
 msgstr "Vídeos de música aleatórios"
 
 msgctxt "#31153"
-msgid "You do not have any add-ons of this type installed. Enter the add-on browser to download add-ons created by our community."
-msgstr "Não existem add-ons deste tipo instalados. Entre no navegador de add-ons para descarregar add-ons criados pela nossa comunidade."
+msgid ""
+"You do not have any add-ons of this type installed. Enter the add-on browser"
+" to download add-ons created by our community."
+msgstr ""
+"Não existem add-ons deste tipo instalados. Entre no navegador de add-ons "
+"para descarregar add-ons criados pela nossa comunidade."
 
 msgctxt "#31154"
 msgid "Press OK to switch between locations"
@@ -607,8 +662,12 @@ msgid "Numeric pad"
 msgstr "Teclado numérico"
 
 msgctxt "#31162"
-msgid "Play your personal games or download one of the many game add-ons from the official repository."
-msgstr "Jogue os seus jogos pessoais ou descarregue um dos vários add-ons de jogos presentes no repositório oficial."
+msgid ""
+"Play your personal games or download one of the many game add-ons from the "
+"official repository."
+msgstr ""
+"Jogue os seus jogos pessoais ou descarregue um dos vários add-ons de jogos "
+"presentes no repositório oficial."
 
 msgctxt "#31163"
 msgid "Show Fanart background"
@@ -637,50 +696,52 @@ msgstr "Fundo animado"
 #. Label of a setting
 msgctxt "#31168"
 msgid "Show posters instead of thumbs for musicvideos"
-msgstr ""
+msgstr "Mostrar cartazes em vez de polegares para vídeos musicais"
 
 #. Description label for skin settings area
 msgctxt "#31169"
 msgid "Artwork related settings."
-msgstr ""
+msgstr "Configurações relacionadas à arte."
 
 #. Label for OSD settings category
 msgctxt "#31170"
 msgid "On screen display"
-msgstr ""
+msgstr "No ecrã"
 
 #. Helper text for the label of OSD settings category
 msgctxt "#31171"
 msgid "On screen display (OSD) related settings"
-msgstr ""
+msgstr "Configurações relacionadas ao ecrã (OSD)"
 
 #. Setting Automatically close video OSD
 msgctxt "#31172"
 msgid "Automatically close video OSD"
-msgstr ""
+msgstr "Fechar automaticamente o OSD de vídeo"
 
 #. Setting auto close time for video osd
 msgctxt "#31173"
 msgid "Video OSD autoclose time (seconds)"
-msgstr ""
+msgstr "Tempo de encerramento automático do OSD de vídeo (segundos)"
 
-#. Setting to control what happens when clicking a music album on the home screen
+#. Setting to control what happens when clicking a music album on the home
+#. screen
 msgctxt "#31174"
 msgid "Default select action for albums on the home screen"
-msgstr ""
+msgstr "Ação predefinida ao selecionar álbuns no ecrã inicial"
 
 #. Setting to control what happens when clicking a TV show on the home screen
 msgctxt "#31175"
 msgid "Default select action for TV shows on the home screen"
-msgstr ""
+msgstr "Action de seleção padrão para programas de TV na tela inicial"
 
-#. Setting to control what happens when clicking a movie set on the home screen
+#. Setting to control what happens when clicking a movie set on the home
+#. screen
 msgctxt "#31176"
 msgid "Default select action for movie sets on the home screen"
-msgstr ""
+msgstr "Ação predefinida ao selecionar coleções de filmes no ecrã inicial"
 
-# empty strings from id 31170 to 31599
 #. Label to show the video codec name
+# empty strings from id 31170 to 31599
 msgctxt "#31600"
 msgid "Video codec"
 msgstr "Codificador de vídeo"
@@ -698,7 +759,7 @@ msgstr "Aspeto do vídeo"
 #. Label to show the video bitrate
 msgctxt "#31603"
 msgid "Video bitrate"
-msgstr ""
+msgstr "Taxa de bits de vídeo"
 
 #. Label to show the audio codec name
 msgctxt "#31604"
@@ -713,7 +774,7 @@ msgstr "Canais de áudio"
 #. Label to show the audio bitrate
 msgctxt "#31606"
 msgid "Audio bitrate"
-msgstr ""
+msgstr "Taxa de bits de áudio"
 
 #. Label to show the screen resolution
 msgctxt "#31607"
@@ -723,7 +784,7 @@ msgstr "Resolução do ecrã"
 #. Label to show the system rendering speed
 msgctxt "#31608"
 msgid "System rendering speed"
-msgstr ""
+msgstr "Velocidade de renderização do sistema"
 
 #. Label to show the system CPU usage
 msgctxt "#31609"
@@ -739,6 +800,246 @@ msgstr "Multimédia"
 msgctxt "#31611"
 msgid "System"
 msgstr "Sistema"
+
+msgctxt "#31612"
+msgid "Choose whether the power button quits Kodi immediately or opens the shutdown menu."
+msgstr "Escolha se o botão de energia sai do Kodi imediatamente ou se abre o menu de desligamento."
+
+msgctxt "#31613"
+msgid "Use the alternate InfoPanel layout when viewing home-screen media details."
+msgstr "Use o layout alternativo do InfoPanel ao visualizar os detalhes de mídia da tela inicial."
+
+msgctxt "#31614"
+msgid "Show or hide the raindrop background animation."
+msgstr "Mostra ou esconde a animação de fundo da gota de chuva."
+
+msgctxt "#31615"
+msgid "Set how long stacked widgets wait before loading, in milliseconds."
+msgstr "Defina quanto tempo os widgets empilhados esperam antes de carregar, em milissegundos."
+
+msgctxt "#31616"
+msgid "Show a countdown while waiting for stacked widgets to load."
+msgstr "Mostrar uma contagem regressiva enquanto espera por widgets empilhados para carregar."
+
+msgctxt "#31617"
+msgid "Enable or disable animations when focus moves between controls."
+msgstr "Activar ou desactivar animações quando o foco se mover entre os controlos."
+
+msgctxt "#31618"
+msgid "Show silhouette icons for category widgets that do not have artwork."
+msgstr "Mostrar ícones de silhueta para widgets de categoria que não têm arte."
+
+msgctxt "#31619"
+msgid "Use monochrome studio logos instead of coloured logos."
+msgstr "Use logotipos monocromáticos em vez de logotipos coloridos."
+
+msgctxt "#31620"
+msgid "Choose which installed video add-on provides search results."
+msgstr "Escolha qual add-on de vídeo instalado fornece resultados de pesquisa."
+
+msgctxt "#31621"
+msgid "Enable or disable the search results window and its result categories."
+msgstr "Activar ou desactivar a janela de resultados de pesquisa e as suas categorias de resultados."
+
+msgctxt "#31622"
+msgid "Choose whether the home-screen search icon opens search input or search results."
+msgstr "Escolha se o ícone de pesquisa na tela inicial abre a entrada de pesquisa ou os resultados da pesquisa."
+
+msgctxt "#31623"
+msgid "Show movie results in the search results window."
+msgstr "Mostrar os resultados do filme na janela de resultados da pesquisa."
+
+msgctxt "#31624"
+msgid "Show TV show results in the search results window."
+msgstr "Mostrar os resultados da exibição de TV na janela de resultados da pesquisa."
+
+msgctxt "#31625"
+msgid "Show anime results in the search results window."
+msgstr "Mostrar os resultados do anime na janela de resultados da pesquisa."
+
+msgctxt "#31626"
+msgid "Show movie collection results when supported by the selected search provider."
+msgstr "Mostrar os resultados da coleção de filmes quando suportados pelo provedor de pesquisa selecionado."
+
+msgctxt "#31627"
+msgid "Show people results when supported by the selected search provider."
+msgstr "Mostrar os resultados das pessoas quando suportados pelo provedor de pesquisa selecionado."
+
+msgctxt "#31628"
+msgid "Show movie actor results from Umbrella."
+msgstr "Mostrar os resultados do ator do filme Umbrella."
+
+msgctxt "#31629"
+msgid "Show TV show actor results from Umbrella."
+msgstr "Mostrar resultados de atores de séries de TV do Umbrella."
+
+msgctxt "#31630"
+msgid "Show movie keyword results when supported by the selected search provider."
+msgstr "Mostrar os resultados da palavra- chave do filme quando for suportado pelo fornecedor de pesquisa seleccionado."
+
+msgctxt "#31631"
+msgid "Show TV show keyword results when supported by the selected search provider."
+msgstr "Mostrar os resultados da palavra- chave da mostra de TV quando suportado pelo provedor de pesquisa selecionado."
+
+msgctxt "#31632"
+msgid "Show Trakt list results for supported search providers."
+msgstr "Mostrar os resultados da lista do Trakt para os provedores de pesquisa suportados."
+
+msgctxt "#31633"
+msgid "Show movie Trakt list results from Umbrella."
+msgstr "Mostrar os resultados da lista de filmes Trakt de Umbrella."
+
+msgctxt "#31634"
+msgid "Show TV show Trakt list results from Umbrella."
+msgstr "Mostrar o programa de TV Trakt resultados da lista de Umbrella."
+
+msgctxt "#31635"
+msgid "Delete saved search history for all search providers."
+msgstr "Apagar o histórico de pesquisa gravado para todos os provedores de pesquisa."
+
+msgctxt "#31636"
+msgid "Enter the MDbList API key used to retrieve ratings and other metadata."
+msgstr "Digite a chave de API MDbList usada para recuperar classificações e outros metadados."
+
+msgctxt "#31637"
+msgid "Enable one-click trailer playback with a long press of Play/Pause or the T key."
+msgstr "Activar a reprodução do reboque com um clique com uma longa pressão de Play/Pause ou a tecla T."
+
+msgctxt "#31638"
+msgid "Show MDbList ratings in the home-screen InfoPanel."
+msgstr "Mostrar as classificações MDbList na tela inicial InfoPanel."
+
+msgctxt "#31639"
+msgid "Show MDbList ratings alongside widget item labels."
+msgstr "Mostrar as classificações MDbList ao lado das legendas dos itens."
+
+msgctxt "#31640"
+msgid "Include Metacritic ratings in displayed ratings."
+msgstr "Incluir as classificações Metacritic nas classificações exibidas."
+
+msgctxt "#31641"
+msgid "Include Rotten Tomatoes critic scores in displayed ratings."
+msgstr "Incluir escores críticos de tomate podre em classificações exibidas."
+
+msgctxt "#31642"
+msgid "Include Rotten Tomatoes audience scores in displayed ratings."
+msgstr "Incluir as pontuações do público de tomate podre em audiências exibidas."
+
+msgctxt "#31643"
+msgid "Include IMDb ratings in displayed ratings."
+msgstr "Incluir classificações IMDb em classificações exibidas."
+
+msgctxt "#31644"
+msgid "Include IMDb popular ratings in displayed ratings."
+msgstr "Incluir classificações populares do IMDb em classificações exibidas."
+
+msgctxt "#31645"
+msgid "Include TMDb ratings in displayed ratings."
+msgstr "Incluir classificações TMDb em classificações exibidas."
+
+msgctxt "#31646"
+msgid "Remove the saved MDbList API key from the skin."
+msgstr "Remova a chave de API MDbList salva da skin."
+
+msgctxt "#31647"
+msgid "Delete cached MDbList ratings so they can be fetched again."
+msgstr "Apagar as classificações MDbList em cache para que possam ser obtidas novamente."
+
+msgctxt "#31648"
+msgid "Enable or disable slide animations used by the skin."
+msgstr "Activar ou desactivar as animações de slides utilizadas pela pele."
+
+msgctxt "#31649"
+msgid "Automatically scroll long text labels."
+msgstr "Role automaticamente as etiquetas de texto longas."
+
+msgctxt "#31650"
+msgid "Enable touch-friendly navigation and gestures throughout the skin."
+msgstr "Habilite navegação e gestos amigáveis ao toque em toda a pele."
+
+msgctxt "#31651"
+msgid "Show or hide the touch-mode power, volume, and favourites buttons."
+msgstr "Mostre ou esconda os botões de poder, volume e modo de toque favoritos."
+
+msgctxt "#31652"
+msgid "Show weather information when a weather add-on is available, or open weather settings."
+msgstr "Mostrar informações meteorológicas quando um complemento meteorológico está disponível, ou configurações meteorológicas abertas."
+
+msgctxt "#31653"
+msgid "Show media flags such as resolution, audio format, and codec information."
+msgstr "Mostrar bandeiras de mídia como resolução, formato de áudio e informações de codec."
+
+msgctxt "#31654"
+msgid "Choose whether media user ratings are shown and how they appear."
+msgstr "Escolha se as classificações de usuários de mídia são mostradas e como elas aparecem."
+
+msgctxt "#31655"
+msgid "Choose whether the current profile is identified by name, avatar, or not at all."
+msgstr "Escolha se o perfil atual é identificado pelo nome, avatar ou não."
+
+msgctxt "#31656"
+msgid "Show or hide fanart backgrounds throughout the skin."
+msgstr "Mostrar ou esconder fundos fanart em toda a pele."
+
+msgctxt "#31657"
+msgid "Choose a custom image to use as the default background."
+msgstr "Escolha uma imagem personalizada a usar como fundo padrão."
+
+msgctxt "#31658"
+msgid "Restore the skin's default background image."
+msgstr "Restaurar a imagem de fundo padrão da pele."
+
+msgctxt "#31659"
+msgid "Set the brightness level of the default background image."
+msgstr "Define o nível de brilho da imagem de fundo padrão."
+
+msgctxt "#31660"
+msgid "Set the brightness level of fanart backgrounds."
+msgstr "Define o nível de brilho dos fundos da fanart."
+
+msgctxt "#31661"
+msgid "Choose the image resource used for home-screen fanart."
+msgstr "Escolha o recurso de imagem usado para a fanart da tela inicial."
+
+msgctxt "#31662"
+msgid "Choose the image resource used for weather backgrounds."
+msgstr "Escolha o recurso de imagem usado para os fundos meteorológicos."
+
+msgctxt "#31663"
+msgid "Choose the image resource used for movie genre backgrounds."
+msgstr "Escolha o recurso de imagem usado para fundos de gênero de filme."
+
+msgctxt "#31664"
+msgid "Show music video posters in place of their default artwork."
+msgstr "Mostrar cartazes de vídeo da música no lugar de sua arte padrão."
+
+msgctxt "#31665"
+msgid "Automatically close the on-screen display after a period without input."
+msgstr "Feche automaticamente a tela na tela após um período sem entrada."
+
+msgctxt "#31666"
+msgid "Set how many seconds the on-screen display waits before closing."
+msgstr "Defina quantos segundos a tela espera antes de fechar."
+
+msgctxt "#31667"
+msgid "Configure general skin options, including touch mode and on-screen behavior."
+msgstr "Configure as opções gerais da pele, incluindo o modo de toque e o comportamento na tela."
+
+msgctxt "#31668"
+msgid "Choose which search provider to use and which types of results to show."
+msgstr "Escolha qual provedor de pesquisa usar e quais tipos de resultados mostrar."
+
+msgctxt "#31669"
+msgid "Configure ratings sources and trailer playback. An MDbList API key is required for these options."
+msgstr "Configurar fontes de avaliações e reprodução de reboques. Uma chave de API MDbList é necessária para essas opções."
+
+msgctxt "#31670"
+msgid "Focus TV guide on current time"
+msgstr "Focar o guia de TV na hora atual"
+
+msgctxt "#31671"
+msgid "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."
+msgstr "Quando ativado, abrir o guia de TV ou alternar grupos de canais move o foco do guia para a hora atual."
 
 #~ msgctxt "#31137"
 #~ msgid "PVR info"
