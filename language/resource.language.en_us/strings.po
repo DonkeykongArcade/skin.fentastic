@@ -740,6 +740,246 @@ msgctxt "#31611"
 msgid "System"
 msgstr "System"
 
+msgctxt "#31612"
+msgid "Choose whether the power button quits Kodi immediately or opens the shutdown menu."
+msgstr "Choose whether the power button quits Kodi immediately or opens the shutdown menu."
+
+msgctxt "#31613"
+msgid "Use the alternate InfoPanel layout when viewing home-screen media details."
+msgstr "Use the alternate InfoPanel layout when viewing home-screen media details."
+
+msgctxt "#31614"
+msgid "Show or hide the raindrop background animation."
+msgstr "Show or hide the raindrop background animation."
+
+msgctxt "#31615"
+msgid "Set how long stacked widgets wait before loading, in milliseconds."
+msgstr "Set how long stacked widgets wait before loading, in milliseconds."
+
+msgctxt "#31616"
+msgid "Show a countdown while waiting for stacked widgets to load."
+msgstr "Show a countdown while waiting for stacked widgets to load."
+
+msgctxt "#31617"
+msgid "Enable or disable animations when focus moves between controls."
+msgstr "Enable or disable animations when focus moves between controls."
+
+msgctxt "#31618"
+msgid "Show silhouette icons for category widgets that do not have artwork."
+msgstr "Show silhouette icons for category widgets that do not have artwork."
+
+msgctxt "#31619"
+msgid "Use monochrome studio logos instead of coloured logos."
+msgstr "Use monochrome studio logos instead of coloured logos."
+
+msgctxt "#31620"
+msgid "Choose which installed video add-on provides search results."
+msgstr "Choose which installed video add-on provides search results."
+
+msgctxt "#31621"
+msgid "Enable or disable the search results window and its result categories."
+msgstr "Enable or disable the search results window and its result categories."
+
+msgctxt "#31622"
+msgid "Choose whether the home-screen search icon opens search input or search results."
+msgstr "Choose whether the home-screen search icon opens search input or search results."
+
+msgctxt "#31623"
+msgid "Show movie results in the search results window."
+msgstr "Show movie results in the search results window."
+
+msgctxt "#31624"
+msgid "Show TV show results in the search results window."
+msgstr "Show TV show results in the search results window."
+
+msgctxt "#31625"
+msgid "Show anime results in the search results window."
+msgstr "Show anime results in the search results window."
+
+msgctxt "#31626"
+msgid "Show movie collection results when supported by the selected search provider."
+msgstr "Show movie collection results when supported by the selected search provider."
+
+msgctxt "#31627"
+msgid "Show people results when supported by the selected search provider."
+msgstr "Show people results when supported by the selected search provider."
+
+msgctxt "#31628"
+msgid "Show movie actor results from Umbrella."
+msgstr "Show movie actor results from Umbrella."
+
+msgctxt "#31629"
+msgid "Show TV show actor results from Umbrella."
+msgstr "Show TV show actor results from Umbrella."
+
+msgctxt "#31630"
+msgid "Show movie keyword results when supported by the selected search provider."
+msgstr "Show movie keyword results when supported by the selected search provider."
+
+msgctxt "#31631"
+msgid "Show TV show keyword results when supported by the selected search provider."
+msgstr "Show TV show keyword results when supported by the selected search provider."
+
+msgctxt "#31632"
+msgid "Show Trakt list results for supported search providers."
+msgstr "Show Trakt list results for supported search providers."
+
+msgctxt "#31633"
+msgid "Show movie Trakt list results from Umbrella."
+msgstr "Show movie Trakt list results from Umbrella."
+
+msgctxt "#31634"
+msgid "Show TV show Trakt list results from Umbrella."
+msgstr "Show TV show Trakt list results from Umbrella."
+
+msgctxt "#31635"
+msgid "Delete saved search history for all search providers."
+msgstr "Delete saved search history for all search providers."
+
+msgctxt "#31636"
+msgid "Enter the MDbList API key used to retrieve ratings and other metadata."
+msgstr "Enter the MDbList API key used to retrieve ratings and other metadata."
+
+msgctxt "#31637"
+msgid "Enable one-click trailer playback with a long press of Play/Pause or the T key."
+msgstr "Enable one-click trailer playback with a long press of Play/Pause or the T key."
+
+msgctxt "#31638"
+msgid "Show MDbList ratings in the home-screen InfoPanel."
+msgstr "Show MDbList ratings in the home-screen InfoPanel."
+
+msgctxt "#31639"
+msgid "Show MDbList ratings alongside widget item labels."
+msgstr "Show MDbList ratings alongside widget item labels."
+
+msgctxt "#31640"
+msgid "Include Metacritic ratings in displayed ratings."
+msgstr "Include Metacritic ratings in displayed ratings."
+
+msgctxt "#31641"
+msgid "Include Rotten Tomatoes critic scores in displayed ratings."
+msgstr "Include Rotten Tomatoes critic scores in displayed ratings."
+
+msgctxt "#31642"
+msgid "Include Rotten Tomatoes audience scores in displayed ratings."
+msgstr "Include Rotten Tomatoes audience scores in displayed ratings."
+
+msgctxt "#31643"
+msgid "Include IMDb ratings in displayed ratings."
+msgstr "Include IMDb ratings in displayed ratings."
+
+msgctxt "#31644"
+msgid "Include IMDb popular ratings in displayed ratings."
+msgstr "Include IMDb popular ratings in displayed ratings."
+
+msgctxt "#31645"
+msgid "Include TMDb ratings in displayed ratings."
+msgstr "Include TMDb ratings in displayed ratings."
+
+msgctxt "#31646"
+msgid "Remove the saved MDbList API key from the skin."
+msgstr "Remove the saved MDbList API key from the skin."
+
+msgctxt "#31647"
+msgid "Delete cached MDbList ratings so they can be fetched again."
+msgstr "Delete cached MDbList ratings so they can be fetched again."
+
+msgctxt "#31648"
+msgid "Enable or disable slide animations used by the skin."
+msgstr "Enable or disable slide animations used by the skin."
+
+msgctxt "#31649"
+msgid "Automatically scroll long text labels."
+msgstr "Automatically scroll long text labels."
+
+msgctxt "#31650"
+msgid "Enable touch-friendly navigation and gestures throughout the skin."
+msgstr "Enable touch-friendly navigation and gestures throughout the skin."
+
+msgctxt "#31651"
+msgid "Show or hide the touch-mode power, volume, and favourites buttons."
+msgstr "Show or hide the touch-mode power, volume, and favourites buttons."
+
+msgctxt "#31652"
+msgid "Show weather information when a weather add-on is available, or open weather settings."
+msgstr "Show weather information when a weather add-on is available, or open weather settings."
+
+msgctxt "#31653"
+msgid "Show media flags such as resolution, audio format, and codec information."
+msgstr "Show media flags such as resolution, audio format, and codec information."
+
+msgctxt "#31654"
+msgid "Choose whether media user ratings are shown and how they appear."
+msgstr "Choose whether media user ratings are shown and how they appear."
+
+msgctxt "#31655"
+msgid "Choose whether the current profile is identified by name, avatar, or not at all."
+msgstr "Choose whether the current profile is identified by name, avatar, or not at all."
+
+msgctxt "#31656"
+msgid "Show or hide fanart backgrounds throughout the skin."
+msgstr "Show or hide fanart backgrounds throughout the skin."
+
+msgctxt "#31657"
+msgid "Choose a custom image to use as the default background."
+msgstr "Choose a custom image to use as the default background."
+
+msgctxt "#31658"
+msgid "Restore the skin's default background image."
+msgstr "Restore the skin's default background image."
+
+msgctxt "#31659"
+msgid "Set the brightness level of the default background image."
+msgstr "Set the brightness level of the default background image."
+
+msgctxt "#31660"
+msgid "Set the brightness level of fanart backgrounds."
+msgstr "Set the brightness level of fanart backgrounds."
+
+msgctxt "#31661"
+msgid "Choose the image resource used for home-screen fanart."
+msgstr "Choose the image resource used for home-screen fanart."
+
+msgctxt "#31662"
+msgid "Choose the image resource used for weather backgrounds."
+msgstr "Choose the image resource used for weather backgrounds."
+
+msgctxt "#31663"
+msgid "Choose the image resource used for movie genre backgrounds."
+msgstr "Choose the image resource used for movie genre backgrounds."
+
+msgctxt "#31664"
+msgid "Show music video posters in place of their default artwork."
+msgstr "Show music video posters in place of their default artwork."
+
+msgctxt "#31665"
+msgid "Automatically close the on-screen display after a period without input."
+msgstr "Automatically close the on-screen display after a period without input."
+
+msgctxt "#31666"
+msgid "Set how many seconds the on-screen display waits before closing."
+msgstr "Set how many seconds the on-screen display waits before closing."
+
+msgctxt "#31667"
+msgid "Configure general skin options, including touch mode and on-screen behavior."
+msgstr "Configure general skin options, including touch mode and on-screen behavior."
+
+msgctxt "#31668"
+msgid "Choose which search provider to use and which types of results to show."
+msgstr "Choose which search provider to use and which types of results to show."
+
+msgctxt "#31669"
+msgid "Configure ratings sources and trailer playback. An MDbList API key is required for these options."
+msgstr "Configure ratings sources and trailer playback. An MDbList API key is required for these options."
+
+msgctxt "#31670"
+msgid "Focus TV guide on current time"
+msgstr "Focus TV guide on current time"
+
+msgctxt "#31671"
+msgid "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."
+msgstr "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."
+
 #~ msgctxt "#31137"
 #~ msgid "PVR info"
 #~ msgstr "PVR info"
