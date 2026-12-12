@@ -10,9 +10,9 @@ CRT 4:3 support for all viewtypes, including WideWall and WideInfoWall. This wil
 
 **Version 1.0.32**
 
-Improved touch mode (vertical and horizontal scrolling) for better usability
-Added hints for settings
-Removed obsolete trakt icon in search window
+Improved touch mode (vertical and horizontal scrolling) for better usability <br>
+Added hints for settings <br>
+Removed obsolete trakt icon in search window <br>
 New settings to automatically focus TV guide on current time
 
 **Version 1.0.31**
