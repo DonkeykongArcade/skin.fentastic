@@ -8,6 +8,7 @@
   <onload condition="String.IsEmpty(Window(Home).Property(fentastic.starting_widgets))">RunScript(script.fentastic.helper,mode=starting_widgets)</onload>
   <onload condition="String.IsEmpty(Window(Home).Property(fentastic.starting_widgets))">SetProperty(fentastic.starting_widgets,true)</onload>
 	<onload>RunScript(script.fentastic.helper,mode=modify_keymap)</onload>
+	<onload>RunScript(script.fentastic.helper,mode=ensure_main_menu_touch_actions)</onload>
 	<onload>RunScript(script.fentastic.helper,mode=fix_black_screen)</onload>
 	<onload condition="String.IsEmpty(Skin.String(current_search_provider))">Skin.SetString(current_search_provider,0)</onload>
 	<onload condition="String.IsEmpty(Skin.String(DefaultBackgroundBrightness))">Skin.SetString(DefaultBackgroundBrightness,Medium)</onload>
@@ -839,6 +840,7 @@
 						<focusposition>0</focusposition>
 						<onfocus>ClearProperty(listposition,home)</onfocus>
 						<onright>SetFocus($INFO[Container(9000).ListItem.Property(menu_id)])</onright>
+						<oninfo condition="Skin.HasSetting(touchmode) + !String.IsEmpty(Container(9000).ListItem.Property(main_menu_path))">ActivateWindow(Videos,$INFO[Container(9000).ListItem.Property(main_menu_path)],return)</oninfo>
 						<onup>700</onup>
 						<ondown>700</ondown>
 						<scrolltime tween="cubic" easing="out">500</scrolltime>

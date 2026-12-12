@@ -2,7 +2,13 @@
 <includes>
   <include name="Changelog">
     <label>[B][COLOR accent_color]Version $INFO[System.AddonVersion(skin.fentastic)][/COLOR][/B]
-- Channel List added scroll function for long channel names
+- Improved touch mode (vertical and horizontal scrolling) for better usability
+- Added hints for settings
+- Removed obsolete trakt icon in search window
+- New settings to automatically focus TV guide on current time
+
+[B][COLOR accent_color]Version 1.0.30[/COLOR][/B]
+- Added auto scroll function for long TV channel names
 
 [B][COLOR accent_color]Version 1.0.29[/COLOR][/B]
 - Fixed Anime and TV Show search string for FenLight

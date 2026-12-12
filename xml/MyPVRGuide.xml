@@ -4,6 +4,7 @@
 	<backgroundcolor>background</backgroundcolor>
 	<views>50,51,52,53</views>
 	<menucontrol>9000</menucontrol>
+	<onload>RunScript(script.fentastic.helper,mode=watch_epg_group_changes)</onload>
 	<controls>
 		<include>DefaultBackground</include>
 		<control type="group">

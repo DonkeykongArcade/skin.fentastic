@@ -4,6 +4,21 @@
 
 ## New Features added by DonkeykongArcade
 
+**comming up 2027**
+
+- CRT 4:3 support for all viewtypes, including WideWall and WideInfoWall. This will allow you to use the skin on a low resolution 4:3 display without any stretching or distortion.
+
+**Version 1.0.31**
+
+- Improved touch mode (vertical and horizontal scrolling) for better usability
+- Added hints for settings
+- Removed obsolete trakt icon in search window
+- New settings to automatically focus TV guide on current time
+
+**Version 1.0.30**
+
+- Added auto scroll function for long TV channel names
+
 **Version 1.0.29**
 
 Fixed Anime and TV Show search string for FenLight

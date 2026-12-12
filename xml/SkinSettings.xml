@@ -527,7 +527,21 @@
 					<label>$LOCALIZE[31158]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(touchmode)</onclick>
+					<onclick>RunScript(script.fentastic.helper,mode=modify_keymap)</onclick>
 					<selected>Skin.HasSetting(touchmode)</selected>
+				</control>
+				<control type="radiobutton" id="707">
+					<label>   - Show touch buttons</label>
+					<include>DefaultSettingButton</include>
+					<onclick>Skin.ToggleSetting(HideTouchButtons)</onclick>
+					<selected>!Skin.HasSetting(HideTouchButtons)</selected>
+					<visible>Skin.HasSetting(touchmode)</visible>
+				</control>
+				<control type="radiobutton" id="710">
+					<label>$LOCALIZE[31670]</label>
+					<include>DefaultSettingButton</include>
+					<onclick>Skin.ToggleSetting(DisableGuideCurrentTimeFocus)</onclick>
+					<selected>!Skin.HasSetting(DisableGuideCurrentTimeFocus)</selected>
 				</control>
 				<control type="radiobutton" id="705">
 					<label>$LOCALIZE[31093]</label>
