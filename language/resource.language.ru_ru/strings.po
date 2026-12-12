@@ -1,7 +1,7 @@
 # Kodi Media Center language file
-# Addon Name: Estuary
-# Addon id: skin.estuary
-# Addon Provider: Team Kodi
+# Addon Name: FENtastic
+# Addon id: skin.fentastic
+# Addon Provider: Ivar Brandt, DonkeyKongArcade
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
@@ -672,12 +672,12 @@ msgstr "Выбор действия по умолчанию для альбом�
 #. Setting to control what happens when clicking a TV show on the home screen
 msgctxt "#31175"
 msgid "Default select action for TV shows on the home screen"
-msgstr ""
+msgstr "По умолчанию выберите действие для ТВ-шоу на домашнем экране"
 
 #. Setting to control what happens when clicking a movie set on the home screen
 msgctxt "#31176"
 msgid "Default select action for movie sets on the home screen"
-msgstr ""
+msgstr "По умолчанию выберите действие для съемок фильмов на домашнем экране"
 
 # empty strings from id 31170 to 31599
 #. Label to show the video codec name
@@ -747,3 +747,307 @@ msgstr "Система"
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "Сведения о проигрывателе"
+
+msgctxt "#31612"
+msgid ""
+"Choose whether the power button quits Kodi immediately or opens the shutdown"
+" menu."
+msgstr ""
+"Выберите, завершать ли работу Kodi сразу при нажатии кнопки питания или открывать меню выключения."
+
+msgctxt "#31613"
+msgid ""
+"Use the alternate InfoPanel layout when viewing home-screen media details."
+msgstr ""
+"Используйте альтернативный макет InfoPanel при просмотре сведений о медиафайлах на главном экране."
+
+msgctxt "#31614"
+msgid "Show or hide the raindrop background animation."
+msgstr "Показывать или скрывать фоновую анимацию с каплями дождя."
+
+msgctxt "#31615"
+msgid "Set how long stacked widgets wait before loading, in milliseconds."
+msgstr ""
+"Задайте время ожидания загрузки сложенных виджетов в миллисекундах."
+
+msgctxt "#31616"
+msgid "Show a countdown while waiting for stacked widgets to load."
+msgstr "Покажите обратный отсчет, ожидая загрузки сложенных виджетов."
+
+msgctxt "#31617"
+msgid "Enable or disable animations when focus moves between controls."
+msgstr ""
+"Включить или отключить анимацию, когда фокус перемещается между элементами "
+"управления."
+
+msgctxt "#31618"
+msgid "Show silhouette icons for category widgets that do not have artwork."
+msgstr ""
+"Покажите иконки силуэта для виджетов категорий, у которых нет произведений "
+"искусства."
+
+msgctxt "#31619"
+msgid "Use monochrome studio logos instead of coloured logos."
+msgstr "Используйте монохромные логотипы студии вместо цветных логотипов."
+
+msgctxt "#31620"
+msgid "Choose which installed video add-on provides search results."
+msgstr ""
+"Выберите, какое установленное видео дополнение предоставляет результаты "
+"поиска."
+
+msgctxt "#31621"
+msgid "Enable or disable the search results window and its result categories."
+msgstr ""
+"Включить или отключить окно результатов поиска и его категории результатов."
+
+msgctxt "#31622"
+msgid ""
+"Choose whether the home-screen search icon opens search input or search "
+"results."
+msgstr ""
+"Выберите, открывает ли иконка поиска на домашнем экране ввод поиска или "
+"результаты поиска."
+
+msgctxt "#31623"
+msgid "Show movie results in the search results window."
+msgstr "Показать результаты фильма в окне результатов поиска."
+
+msgctxt "#31624"
+msgid "Show TV show results in the search results window."
+msgstr "Показать результаты телешоу в окне результатов поиска."
+
+msgctxt "#31625"
+msgid "Show anime results in the search results window."
+msgstr "Показать результаты аниме в окне результатов поиска."
+
+msgctxt "#31626"
+msgid ""
+"Show movie collection results when supported by the selected search "
+"provider."
+msgstr ""
+"Показать результаты сбора фильмов при поддержке выбранного поставщика "
+"поиска."
+
+msgctxt "#31627"
+msgid "Show people results when supported by the selected search provider."
+msgstr "Показать результаты людей при поддержке выбранного поставщика поиска."
+
+msgctxt "#31628"
+msgid "Show movie actor results from Umbrella."
+msgstr "Показать кино актера результаты из зонтика."
+
+msgctxt "#31629"
+msgid "Show TV show actor results from Umbrella."
+msgstr "Сериал «Актер шоу» от Umbrella."
+
+msgctxt "#31630"
+msgid ""
+"Show movie keyword results when supported by the selected search provider."
+msgstr ""
+"Показывайте результаты ключевых слов фильма при поддержке выбранного "
+"поставщика поиска."
+
+msgctxt "#31631"
+msgid ""
+"Show TV show keyword results when supported by the selected search provider."
+msgstr ""
+"Покажите результаты ключевых слов телевизионного шоу при поддержке "
+"выбранного поставщика поиска."
+
+msgctxt "#31632"
+msgid "Show Trakt list results for supported search providers."
+msgstr ""
+"Покажите результаты списка Trakt для поддерживаемых поставщиков поиска."
+
+msgctxt "#31633"
+msgid "Show movie Trakt list results from Umbrella."
+msgstr "Показать фильм Тракт результаты из зонтика."
+
+msgctxt "#31634"
+msgid "Show TV show Trakt list results from Umbrella."
+msgstr "Шоу-шоу Тракт-лист результатов от Umbrella."
+
+msgctxt "#31635"
+msgid "Delete saved search history for all search providers."
+msgstr "Удалите сохраненную историю поиска для всех поставщиков поиска."
+
+msgctxt "#31636"
+msgid "Enter the MDbList API key used to retrieve ratings and other metadata."
+msgstr ""
+"Введите ключ API MDbList, используемый для получения рейтингов и других "
+"метаданных."
+
+msgctxt "#31637"
+msgid ""
+"Enable one-click trailer playback with a long press of Play/Pause or the T "
+"key."
+msgstr ""
+"Включите воспроизведение трейлера одним щелчком мыши с длинным нажатием "
+"клавиши Play/Pause или T."
+
+msgctxt "#31638"
+msgid "Show MDbList ratings in the home-screen InfoPanel."
+msgstr "Показать рейтинги MDbList на домашнем экране InfoPanel."
+
+msgctxt "#31639"
+msgid "Show MDbList ratings alongside widget item labels."
+msgstr "Показать рейтинги MDbList вместе с ярлыками элементов виджета."
+
+msgctxt "#31640"
+msgid "Include Metacritic ratings in displayed ratings."
+msgstr "Включите метакритические рейтинги в отображаемые рейтинги."
+
+msgctxt "#31641"
+msgid "Include Rotten Tomatoes critic scores in displayed ratings."
+msgstr "Включите оценки критиков Rotten Tomatoes в отображаемые рейтинги."
+
+msgctxt "#31642"
+msgid "Include Rotten Tomatoes audience scores in displayed ratings."
+msgstr "Включите оценки аудитории Rotten Tomatoes в отображаемые рейтинги."
+
+msgctxt "#31643"
+msgid "Include IMDb ratings in displayed ratings."
+msgstr "Включите рейтинги IMDb в отображаемые рейтинги."
+
+msgctxt "#31644"
+msgid "Include IMDb popular ratings in displayed ratings."
+msgstr "Включите популярные рейтинги IMDb в отображаемые рейтинги."
+
+msgctxt "#31645"
+msgid "Include TMDb ratings in displayed ratings."
+msgstr "Включите рейтинги TMDb в отображаемые рейтинги."
+
+msgctxt "#31646"
+msgid "Remove the saved MDbList API key from the skin."
+msgstr "Удалите сохраненный API-ключ MDbList из кожи."
+
+msgctxt "#31647"
+msgid "Delete cached MDbList ratings so they can be fetched again."
+msgstr ""
+"Удалите кэшированные рейтинги MDbList, чтобы их можно было получить снова."
+
+msgctxt "#31648"
+msgid "Enable or disable slide animations used by the skin."
+msgstr "Включить или отключить слайд-анимации, используемые кожей."
+
+msgctxt "#31649"
+msgid "Automatically scroll long text labels."
+msgstr "Автоматически прокручивать длинные текстовые метки."
+
+msgctxt "#31650"
+msgid "Enable touch-friendly navigation and gestures throughout the skin."
+msgstr "Включите сенсорную навигацию и жесты по всей коже."
+
+msgctxt "#31651"
+msgid "Show or hide the touch-mode power, volume, and favourites buttons."
+msgstr ""
+"Показать или скрыть сенсорный режим питания, громкости и любимых кнопок."
+
+msgctxt "#31652"
+msgid ""
+"Show weather information when a weather add-on is available, or open weather"
+" settings."
+msgstr ""
+"Покажите информацию о погоде, когда доступно дополнение о погоде или "
+"открытые настройки погоды."
+
+msgctxt "#31653"
+msgid ""
+"Show media flags such as resolution, audio format, and codec information."
+msgstr ""
+"Показать медиа флаги, такие как разрешение, аудио формат и кодек информации."
+
+msgctxt "#31654"
+msgid "Choose whether media user ratings are shown and how they appear."
+msgstr ""
+"Выберите, отображаются ли рейтинги пользователей и как они появляются."
+
+msgctxt "#31655"
+msgid ""
+"Choose whether the current profile is identified by name, avatar, or not at "
+"all."
+msgstr ""
+"Выберите, идентифицируется ли текущий профиль по имени, аватару или нет."
+
+msgctxt "#31656"
+msgid "Show or hide fanart backgrounds throughout the skin."
+msgstr "Показать или скрыть фанарт фоны по всей коже."
+
+msgctxt "#31657"
+msgid "Choose a custom image to use as the default background."
+msgstr ""
+"Выберите пользовательское изображение для использования в качестве фона по "
+"умолчанию."
+
+msgctxt "#31658"
+msgid "Restore the skin's default background image."
+msgstr "Восстановите фоновое изображение кожи по умолчанию."
+
+msgctxt "#31659"
+msgid "Set the brightness level of the default background image."
+msgstr "Установите уровень яркости фонового изображения по умолчанию."
+
+msgctxt "#31660"
+msgid "Set the brightness level of fanart backgrounds."
+msgstr "Установите уровень яркости фонов фанарта."
+
+msgctxt "#31661"
+msgid "Choose the image resource used for home-screen fanart."
+msgstr ""
+"Выберите ресурс изображения, используемый для фанарта на домашнем экране."
+
+msgctxt "#31662"
+msgid "Choose the image resource used for weather backgrounds."
+msgstr "Выберите ресурс изображения, используемый для погодных условий."
+
+msgctxt "#31663"
+msgid "Choose the image resource used for movie genre backgrounds."
+msgstr "Выберите ресурс изображения, используемый для фонов жанра кино."
+
+msgctxt "#31664"
+msgid "Show music video posters in place of their default artwork."
+msgstr "Показать музыкальные видео плакаты вместо их работы по умолчанию."
+
+msgctxt "#31665"
+msgid ""
+"Automatically close the on-screen display after a period without input."
+msgstr "Автоматически закройте экранный дисплей после периода без ввода."
+
+msgctxt "#31666"
+msgid "Set how many seconds the on-screen display waits before closing."
+msgstr "Установите, сколько секунд экранный дисплей ждет до закрытия."
+
+msgctxt "#31667"
+msgid ""
+"Configure general skin options, including touch mode and on-screen behavior."
+msgstr ""
+"Настройка общих вариантов кожи, включая сенсорный режим и поведение на "
+"экране."
+
+msgctxt "#31668"
+msgid ""
+"Choose which search provider to use and which types of results to show."
+msgstr ""
+"Выберите, какой поставщик поиска использовать и какие типы результатов "
+"показывать."
+
+msgctxt "#31669"
+msgid ""
+"Configure ratings sources and trailer playback. An MDbList API key is "
+"required for these options."
+msgstr ""
+"Настройка источников рейтингов и воспроизведение трейлера. Для этих опций "
+"требуется API-ключ MDbList."
+
+msgctxt "#31670"
+msgid "Focus TV guide on current time"
+msgstr "Телевизионный гид по текущему времени"
+
+msgctxt "#31671"
+msgid ""
+"When enabled, opening the TV guide or switching channel groups moves the "
+"guide focus to the current time."
+msgstr ""
+"При включении открытие телевизионного руководства или переключение групп "
+"каналов перемещает фокус гида в текущее время."

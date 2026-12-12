@@ -1,7 +1,7 @@
 # Kodi Media Center language file
-# Addon Name: Estuary
-# Addon id: skin.estuary
-# Addon Provider: phil65, Ichabod Fletchman
+# Addon Name: FENtastic
+# Addon id: skin.fentastic
+# Addon Provider: Ivar Brandt, DonkeyKongArcade
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
@@ -10,922 +10,1154 @@ msgstr ""
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: Kodi Translation Team\n"
 "Language-Team: English (United Kingdom) (http://www.transifex.com/projects/p/kodi-main/language/en_GB/)\n"
+"Language: en_GB\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: en_GB\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgctxt "Addon Summary"
 msgid "Estuary skin by phil65. (Kodi's default skin)"
-msgstr ""
+msgstr "Estuary skin by phil65 and Piers. (Kodi's default skin)"
 
 msgctxt "Addon Description"
 msgid "Estuary is the default skin for Kodi 17.0 and above. It attempts to be easy for first time Kodi users to understand and use."
-msgstr ""
+msgstr "Estuary is the default skin for Kodi 17.0 and above. It attempts to be easy for first time Kodi users to understand and use."
 
 msgctxt "Addon Disclaimer"
 msgid "Estuary is the default skin for Kodi, removing it may cause issues"
-msgstr ""
+msgstr "Estuary is the default skin for Kodi, removing it may cause issues"
 
 #: /xml/Home.xml /xml/DialogSeekBar.xml
 msgctxt "#31000"
 msgid "Now playing"
-msgstr ""
+msgstr "Now playing"
 
 #: /xml/Home.xml
 msgctxt "#31001"
 msgid "Search..."
-msgstr ""
+msgstr "Search..."
 
 #: /xml/SkinSettings.xml
 msgctxt "#31002"
 msgid "Show media fanart as background"
-msgstr ""
+msgstr "Show media fanart as background"
 
 #: /xml/DialogVideoInfo.xml
 msgctxt "#31003"
 msgid "Cinema mode"
-msgstr ""
+msgstr "Theater mode"
 
 #: /xml/VideoOSD.xml
 msgctxt "#31004"
 msgid "Change mode"
-msgstr ""
+msgstr "Change mode"
 
 #: /xml/VideoOSD.xml
 msgctxt "#31005"
 msgid "Watch as 2D"
-msgstr ""
+msgstr "Watch as 2D"
 
 #: /xml/Home.xml
 msgctxt "#31006"
 msgid "Random movies"
-msgstr ""
+msgstr "Random movies"
 
 #: /xml/Home.xml
 msgctxt "#31007"
 msgid "Unwatched movies"
-msgstr ""
+msgstr "Unwatched movies"
 
 #: /xml/SkinSettings.xml
 msgctxt "#31008"
 msgid "Enable category widgets"
-msgstr ""
+msgstr "Enable category widgets"
 
 #: /xml/MyVideoNav.xml
 msgctxt "#31009"
 msgid "Download icons"
-msgstr ""
+msgstr "Download icons"
 
 #: /xml/Home.xml
 msgctxt "#31010"
 msgid "In progress movies"
-msgstr ""
+msgstr "In progress movies"
 
 #: /xml/Home.xml
 msgctxt "#31011"
 msgid "Most played albums"
-msgstr ""
+msgstr "Most played albums"
 
 #: /xml/Home.xml
 msgctxt "#31012"
 msgid "Random albums"
-msgstr ""
+msgstr "Random albums"
 
 #: /xml/Home.xml
 msgctxt "#31013"
 msgid "Random artists"
-msgstr ""
+msgstr "Random artists"
 
 #: /xml/Home.xml
 msgctxt "#31014"
 msgid "Unplayed albums"
-msgstr ""
+msgstr "Unplayed albums"
 
 #. home screen recordings widget: recent tv / radio recordings
 #: /xml/Home.xml
 msgctxt "#31015"
 msgid "Recent recordings"
-msgstr ""
+msgstr "Recent recordings"
 
-#. home screen channel widget: recently played tv channels. (please note that in some non-english languages #31018 and #31016 might not be equal)
+#. home screen channel widget: recently played tv channels. (please note that
+#. in some non-english languages #31018 and #31016 might not be equal)
 #: /xml/Home.xml
 msgctxt "#31016"
 msgid "Recently played channels"
-msgstr ""
+msgstr "Recently played channels"
 
 #: /xml/DialogVideoInfo.xml
 msgctxt "#31017"
 msgid "Rated"
-msgstr ""
+msgstr "Rated"
 
-#. home screen channel widget: recently played radio channels. (please note that in some non-english languages #31018 and #31016 might not be equal)
+#. home screen channel widget: recently played radio channels. (please note
+#. that in some non-english languages #31018 and #31016 might not be equal)
 #: /xml/Home.xml
 msgctxt "#31018"
 msgid "Recently played channels"
-msgstr ""
+msgstr "Recently played channels"
 
 #: /xml/Home.xml /xml/MyWeather.xml
 msgctxt "#31019"
 msgid "Forecast"
-msgstr ""
+msgstr "Forecast"
 
 #: /xml/MyMusicNav.xml /xml/MyPics.xml /xml/MyVideoNav.xml
 msgctxt "#31020"
 msgid "Actions"
-msgstr ""
+msgstr "Actions"
 
-#: /xml/AddonBrowser.xml /xml/DialogPVRChannelManager.xml /xml/Includes_MediaMenu.xml /xml/EventLog.xml
+#: /xml/AddonBrowser.xml /xml/DialogPVRChannelManager.xml
+#: /xml/Includes_MediaMenu.xml /xml/EventLog.xml
 msgctxt "#31021"
 msgid "Misc options"
-msgstr ""
+msgstr "Misc options"
 
 #: /xml/Includes_MediaMenu.xml /xml/Includes.xml
 msgctxt "#31022"
 msgid "Sort by"
-msgstr ""
+msgstr "Sort by"
 
 #: /xml/Includes_MediaMenu.xml
 msgctxt "#31023"
 msgid "Viewtype"
-msgstr ""
+msgstr "Viewtype"
 
 #: /xml/SkinSettings.xml
 msgctxt "#31024"
 msgid "Choose rating to display for media items"
-msgstr ""
+msgstr "Choose rating to display for media items"
 
 #: /xml/DialogFavourites.xml
 msgctxt "#31025"
 msgid "No favourites found. You can add any item from media views to this list by using the context menu."
-msgstr ""
+msgstr "No favorites found. You can add any item from media views to this list by using the context menu."
 
 #: /xml/DialogSeekBar.xml
 msgctxt "#31026"
 msgid "Timeshift"
-msgstr ""
+msgstr "Timeshift"
 
 msgctxt "#31027"
 msgid "Next aired"
-msgstr ""
+msgstr "Next aired"
 
 #: /xml/DialogAlbumInfo.xml /xml/DialogVideoInfo.xml
 msgctxt "#31028"
 msgid "Show fanart"
-msgstr ""
+msgstr "Show fanart"
 
 #: /xml/SettingsProfile.xml
 msgctxt "#31029"
 msgid "Last logged in"
-msgstr ""
+msgstr "Last logged in"
 
-#: /xml/SettingsSystemInfo.xml
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the system memory usage
+#: /xml/SettingsSystemInfo.xml /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31030"
 msgid "System memory usage"
-msgstr ""
+msgstr "System memory usage"
 
 #: /xml/SettingsSystemInfo.xml
 msgctxt "#31031"
 msgid "Version info"
-msgstr ""
+msgstr "Version info"
 
 #: /xml/EventLog.xml /xml/Includes_MediaMenu.xml /xml/SmartPlaylistEditor.xml
 msgctxt "#31032"
 msgid "Order"
-msgstr ""
+msgstr "Order"
 
 #: /xml/DialogVideoInfo.xml /xml/DialogSongInfo.xml
 msgctxt "#31033"
 msgid "Your rating"
-msgstr ""
+msgstr "Your rating"
 
 #: /xml/DialogVideoInfo.xml
 msgctxt "#31034"
 msgid "Extended info"
-msgstr ""
+msgstr "Extended info"
 
-#: /xml/DialogPVRChannelManager.xml /xml/DialogPVRChannelsOSD.xml /xml/DialogPVRGuideOSD.xml /xml/Variables.xml /xml/FileBrowser.xml
+#: /xml/DialogPVRChannelManager.xml /xml/DialogPVRChannelsOSD.xml
+#: /xml/DialogPVRGuideOSD.xml /xml/Variables.xml /xml/FileBrowser.xml
 msgctxt "#31035"
 msgid "Pages"
-msgstr ""
+msgstr "Pages"
 
 #: /xml/FileBrowser.xml /xml/Variables.xml /xml/MyPVRRecordings.xml
 msgctxt "#31036"
 msgid "items"
-msgstr ""
+msgstr "items"
 
 #: /xml/Includes.xml
 msgctxt "#31037"
 msgid "Selected track"
-msgstr ""
+msgstr "Selected track"
 
 #: /xml/Variables.xml
 msgctxt "#31038"
 msgid "Rewind"
-msgstr ""
+msgstr "Rewind"
 
 #: /xml/Variables.xml
 msgctxt "#31039"
 msgid "Fast forward"
-msgstr ""
+msgstr "Fast forward"
 
-#empty string with id 31040
-
+# empty string with id 31040
 #: /xml/Variables.xml /xml/MyPics.xml
 msgctxt "#31041"
 msgid "Camera manufacturer"
-msgstr ""
+msgstr "Camera manufacturer"
 
 #: /xml/SmartPlaylistEditor.xml
 msgctxt "#31042"
 msgid "Playlist options"
-msgstr ""
+msgstr "Playlist options"
 
 #: /xml/SmartPlaylistEditor.xml
 msgctxt "#31043"
 msgid "Set the type and add rules to create a smart playlist. These playlists are dynamic and include all media items from your database which apply to your chosen rules."
-msgstr ""
+msgstr "Set the type and add rules to create a smart playlist. These playlists are dynamic and include all media items from your database which apply to your chosen rules."
 
 #: /xml/DialogPVRGroupManager.xml
 msgctxt "#31044"
 msgid "Add group"
-msgstr ""
+msgstr "Add group"
 
 #: /xml/DialogPVRGroupManager.xml
 msgctxt "#31045"
 msgid "Rename group"
-msgstr ""
+msgstr "Rename group"
 
 #: /xml/DialogPVRGroupManager.xml
 msgctxt "#31046"
 msgid "Delete group"
-msgstr ""
+msgstr "Delete group"
 
-#empty string with id 31047
-
+# empty string with id 31047
 #: /xml/DialogVideoInfo.xml
 msgctxt "#31048"
 msgid "Available"
-msgstr ""
+msgstr "Available"
 
-#empty strings from id 31049 to 31051
-
+# empty strings from id 31049 to 31051
 #: /xml/Includes.xml
 msgctxt "#31052"
 msgid "filtered"
-msgstr ""
+msgstr "filtered"
 
 #: /xml/Font.xml
 msgctxt "#31053"
 msgid "Arial based"
-msgstr ""
+msgstr "Arial based"
 
 #: /xml/Variables.xml
 msgctxt "#31054"
 msgid "Press [B]Left[/B] to step back, or [B]Right[/B] to step forward"
-msgstr ""
+msgstr "Press [B]Left[/B] to step back, or [B]Right[/B] to step forward"
 
 #: /xml/Variables.xml
 msgctxt "#31055"
 msgid "Press [B]Right[/B] to frame advance"
-msgstr ""
+msgstr "Press [B]Right[/B] to frame advance"
 
 #: /xml/MyMusicNav.xml /xml/MyVideoNav.xml
 msgctxt "#31056"
 msgid "Go to playlist"
-msgstr ""
+msgstr "Go to playlist"
 
 #: /xml/SettingsProfile.xml
 msgctxt "#31057"
 msgid "Show login screen on startup"
-msgstr ""
+msgstr "Show login screen on startup"
 
 #: /xml/SettingsProfile.xml
 msgctxt "#31058"
 msgid "Automatic Login on startup"
-msgstr ""
+msgstr "Automatic Login on startup"
 
 #: /xml/GameOSD.xml
 msgctxt "#31059"
 msgid "Select + X"
-msgstr ""
+msgstr "Select + X"
 
 #: /xml/GameOSD.xml
 msgctxt "#31060"
 msgid "Select + Start"
-msgstr ""
+msgstr "Select + Start"
 
 #: /xml/SkinSettings.xml
 msgctxt "#31061"
 msgid "Main menu items"
-msgstr ""
+msgstr "Main menu items"
 
 #: /xml/SkinSettings.xml
 msgctxt "#31062"
 msgid "Choose weather fanart pack"
-msgstr ""
+msgstr "Choose weather fanart pack"
 
 #: /xml/Includes_MediaMenu.xml
 msgctxt "#31063"
 msgid "Sections"
-msgstr ""
+msgstr "Sections"
 
-#empty string with id 31064
-
+# empty string with id 31064
 #: /xml/MyVideoPlaylist.xml
 msgctxt "#31065"
 msgid "Video playlist"
-msgstr ""
+msgstr "Video playlist"
 
 #: /xml/MyMusicPlaylist.xml
 msgctxt "#31066"
 msgid "Music playlist"
-msgstr ""
+msgstr "Music playlist"
 
 #: /xml/EventLog.xml
 msgctxt "#31067"
 msgid "Event log"
-msgstr ""
+msgstr "Event log"
 
 #: /xml/Custom_1105_MusicOSDSettings.xml
 msgctxt "#31068"
 msgid "Choose presets"
-msgstr ""
+msgstr "Choose presets"
 
 #: /xml/AddonBrowser.xml
 msgctxt "#31069"
 msgid "Last Updated"
-msgstr ""
+msgstr "Last Updated"
 
-#empty string with id 31070
-
+# empty string with id 31070
 #: /xml/DialogAddonInfo.xml
 msgctxt "#31071"
 msgid "by"
-msgstr ""
+msgstr "by"
 
 #: /xml/DialogButtonMenu.xml /xml/LoginScreen.xml
 msgctxt "#31072"
 msgid "Power Options"
-msgstr ""
+msgstr "Power Options"
 
 #: /xml/MyPlaylist.xml
 msgctxt "#31073"
 msgid "Total length"
-msgstr ""
+msgstr "Total length"
 
 #: /xml/MyPlaylist.xml
 msgctxt "#31074"
 msgid "Total duration"
-msgstr ""
+msgstr "Total duration"
 
 #: /xml/Home.xml
 msgctxt "#31075"
 msgid "Movie sets"
-msgstr ""
+msgstr "Movie sets"
 
-#empty strings from id 31076 to 31078
-
+# empty strings from id 31076 to 31078
 #: /xml/DialogVideoInfo.xml
 msgctxt "#31079"
 msgid "Cast not available"
-msgstr ""
+msgstr "Cast not available"
 
 #: /xml/VideoOSD.xml
 msgctxt "#31080"
 msgid "Ends at"
-msgstr ""
+msgstr "Ends at"
 
-#empty string with id 31081
-
+# empty string with id 31081
 #: /xml/Custom_1105_MusicOSDSettings.xml
 msgctxt "#31082"
 msgid "Lyrics add-on"
-msgstr ""
+msgstr "Lyrics add-on"
 
 #: /xml/Custom_1105_MusicOSDSettings.xml
 msgctxt "#31083"
 msgid "Lyrics add-on settings"
-msgstr ""
+msgstr "Lyrics add-on settings"
 
 #: /xml/Custom_1105_MusicOSDSettings.xml
 msgctxt "#31084"
 msgid "Visualisation settings"
-msgstr ""
+msgstr "Visualization settings"
 
-#empty strings from id 31085 to 31088
-
+# empty strings from id 31085 to 31088
 #: /xml/DialogPVRGroupManager.xml
 msgctxt "#31089"
 msgid "Available groups"
-msgstr ""
+msgstr "Available groups"
 
-#empty strings from id 31090 to 31091
-
+# empty strings from id 31090 to 31091
 #: /xml/VideoOSD.xml /xml/Variables.xml
 msgctxt "#31092"
 msgid "Video menu"
-msgstr ""
+msgstr "Video menu"
 
 #: /xml/SkinSettings.xml
 msgctxt "#31093"
 msgid "Show weather info in top bar"
-msgstr ""
+msgstr "Show weather info in top bar"
 
-#empty string with id 31094
-
+# empty string with id 31094
 #: /xml/SkinSettings.xml
 msgctxt "#31095"
 msgid "Use slide animations"
-msgstr ""
+msgstr "Use slide animations"
 
 #: /xml/DialogSubtitles.xml
 msgctxt "#31096"
 msgid "Local subtitle available"
-msgstr ""
+msgstr "Local subtitle available"
 
 #: /xml/DialogPVRChannelManager.xml
 msgctxt "#31097"
 msgid "Channel options"
-msgstr ""
+msgstr "Channel options"
 
 #: /xml/LoginScreen.xml
 msgctxt "#31098"
 msgid "Select your Kodi user profile[CR]to login and continue"
-msgstr ""
+msgstr "Select your Kodi user profile[CR]to login and continue"
 
 #. viewtype name
 #: /xml/View_52_IconWall.xml
 msgctxt "#31099"
 msgid "IconWall"
-msgstr ""
+msgstr "IconWall"
 
 #. viewtype name
 #: /xml/View_53_Shift.xml
 msgctxt "#31100"
 msgid "Shift"
-msgstr ""
+msgstr "Shift"
 
 #. viewtype name
 #: /xml/View_54_InfoWall.xml
 msgctxt "#31101"
 msgid "InfoWall"
-msgstr ""
+msgstr "InfoWall"
 
 #. viewtype name
 #: /xml/View_500_Wall.xml
 msgctxt "#31102"
 msgid "Wall"
-msgstr ""
+msgstr "Wall"
 
 #: /xml/SmartPlaylistRule.xml
 msgctxt "#31103"
 msgid "Enter text here..."
-msgstr ""
+msgstr "Enter text here..."
 
 #: /xml/Home.xml
 msgctxt "#31104"
 msgid "Your library is currently empty. In order to populate it with your personal media, enter \"Files\" section, add a media source and configure it. After the source has been added and indexed you will be able to browse your library."
-msgstr ""
+msgstr "Your library is currently empty. In order to populate it with your personal media, enter \"Files\" section, add a media source and configure it. After the source has been added and indexed you will be able to browse your library."
 
 #: /xml/Home.xml
 msgctxt "#31105"
 msgid "Add video sources and set the appropriate content type in order to populate your video libraries."
-msgstr ""
+msgstr "Add video sources and set the appropriate content type in order to populate your video libraries."
 
 #: /xml/Variables.xml
 msgctxt "#31106"
 msgid "Teletext"
-msgstr ""
+msgstr "Teletext"
 
 #. viewtype name
 #: /xml/View_55_WideList.xml
 msgctxt "#31107"
 msgid "WideList"
-msgstr ""
+msgstr "WideList"
 
-#empty strings from id 31108 to 31109
-
+# empty strings from id 31108 to 31109
 #: /xml/Home.xml
 msgctxt "#31110"
 msgid "Enter files section"
-msgstr ""
+msgstr "Enter files section"
 
 #: /xml/Home.xml
 msgctxt "#31111"
 msgid "View your personal pictures or download one of the many image add-ons from the official repository."
-msgstr ""
+msgstr "View your personal pictures or download one of the many image add-ons from the official repository."
 
 #: /xml/VideoOSD.xml
 msgctxt "#31112"
 msgid "Toggle audio stream"
-msgstr ""
+msgstr "Toggle audio stream"
 
 #: /xml/Custom_1107_SearchDialog.xml
 msgctxt "#31113"
 msgid "Search local library"
-msgstr ""
+msgstr "Search local library"
 
 #: /xml/Custom_1107_SearchDialog.xml
 msgctxt "#31114"
 msgid "Search YouTube"
-msgstr ""
+msgstr "Search YouTube"
 
 #: /xml/VideoOSD.xml
 msgctxt "#31115"
 msgid "Toggle subtitle"
-msgstr ""
+msgstr "Toggle subtitle"
 
 #: /xml/Includes_Home.xml
 msgctxt "#31116"
 msgid "Remove this main menu item"
-msgstr ""
+msgstr "Remove this main menu item"
 
 #: /xml/MyVideoNav.xml
 msgctxt "#31117"
 msgid "Edit nodes"
-msgstr ""
+msgstr "Edit nodes"
 
 #: /xml/Home.xml
 msgctxt "#31118"
 msgid "Enter add-on browser"
-msgstr ""
+msgstr "Enter add-on browser"
 
 #: /xml/Home.xml
 msgctxt "#31119"
 msgid "You do not have any add-ons installed yet. Visit our add-on browser to browse through our collection and improve your Kodi experience."
-msgstr ""
+msgstr "You do not have any add-ons installed yet. Visit our add-on browser to browse through our collection and improve your Kodi experience."
 
 #: /xml/Home.xml
 msgctxt "#31120"
 msgid "You did not set up a weather provider yet. In order to view weather information, choose a weather provider and set up your location."
-msgstr ""
+msgstr "You did not set up a weather provider yet. In order to view weather information, choose a weather provider and set up your location."
 
 #: /xml/Home.xml
 msgctxt "#31121"
 msgid "Set weather provider"
-msgstr ""
+msgstr "Set weather provider"
 
 #: /xml/Home.xml
 msgctxt "#31122"
 msgid "Unwatched TV Shows"
-msgstr ""
+msgstr "Unwatched TV Shows"
 
 #: /xml/DialogVideoInfo.xml
 msgctxt "#31123"
 msgid "Same director"
-msgstr ""
+msgstr "Same director"
 
-#empty string with id 31124
-
+# empty string with id 31124
 #: /xml/DialogVideoInfo.xml
 msgctxt "#31125"
 msgid "Press up for actor info"
-msgstr ""
+msgstr "Press up for actor info"
 
 #: /xml/DialogVideoInfo.xml
 msgctxt "#31126"
 msgid "Press OK to read plot"
-msgstr ""
+msgstr "Press OK to read plot"
 
 #: /xml/Includes_MediaMenu.xml
 msgctxt "#31127"
 msgid "Show icons"
-msgstr ""
+msgstr "Show icons"
 
 #: /xml/Variables.xml
 msgctxt "#31128"
 msgid "Contributors"
-msgstr ""
+msgstr "Contributors"
 
 #: /xml/Variables.xml
 msgctxt "#31129"
 msgid "General settings applying to all areas of the skin."
-msgstr ""
+msgstr "General settings applying to all areas of the skin."
 
 #: /xml/Variables.xml
 msgctxt "#31130"
 msgid "Main menu-related settings: Configure the home screen to your likings."
-msgstr ""
+msgstr "Main menu-related settings: Configure the home screen to your likings."
 
 #: /xml/SkinSettings.xml
 msgctxt "#31131"
 msgid "Choose skin fanart pack"
-msgstr ""
+msgstr "Choose skin fanart pack"
 
 #: /xml/Custom_1101_SettingsList.xml
 msgctxt "#31132"
 msgid "Select Program"
-msgstr ""
+msgstr "Select Program"
 
 #: /xml/Custom_1101_SettingsList.xml
 msgctxt "#31133"
 msgid "Select Resolution"
-msgstr ""
+msgstr "Select Resolution"
 
 #: /xml/DialogSeekBar.xml
 msgctxt "#31134"
 msgid "Remaining"
-msgstr ""
+msgstr "Remaining"
 
 #: /xml/DialogAddonInfo.xml
 msgctxt "#31135"
 msgid "Binary"
-msgstr ""
+msgstr "Binary"
 
 #: /xml/DialogAddonInfo.xml
 msgctxt "#31136"
 msgid "Click here to see latest changes..."
-msgstr ""
+msgstr "Click here to see latest changes..."
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show PVR info page
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31137"
 msgid "PVR"
-msgstr ""
+msgstr "PVR"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show player info page
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31138"
 msgid "Player"
-msgstr ""
+msgstr "Player"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show video decoder name
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31139"
 msgid "Video decoder"
-msgstr ""
+msgstr "Video decoder"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the video pixel format
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31140"
 msgid "Pixel format"
-msgstr ""
+msgstr "Pixel format"
 
 #: /xml/DialogAddonInfo.xml
 msgctxt "#31141"
 msgid "Changes for version"
-msgstr ""
+msgstr "Changes for version"
 
 #: /xml/Variables.xml
 msgctxt "#31142"
 msgid "Play speed"
-msgstr ""
+msgstr "Play speed"
 
 #: /xml/Home.xml
 msgctxt "#31143"
 msgid "You did not set up PVR yet. In order to use PVR, choose a PVR client addon and configure it. Please visit http://kodi.wiki/view/PVR to learn more."
-msgstr ""
+msgstr "You did not set up PVR yet. In order to use PVR, choose a PVR client addon and configure it. Please visit http://kodi.wiki/view/PVR to learn more."
 
 #: /xml/Home.xml
 msgctxt "#31144"
 msgid "Enter add-on browser"
-msgstr ""
+msgstr "Enter add-on browser"
 
 #: /xml/Custom_1107_SearchDialog.xml
 msgctxt "#31145"
 msgid "Search add-ons"
-msgstr ""
+msgstr "Search add-ons"
 
 msgctxt "#31146"
 msgid "In cinemas"
-msgstr ""
+msgstr "In theaters"
 
 msgctxt "#31147"
 msgid "In cinemas soon"
-msgstr ""
+msgstr "In theaters soon"
 
 #: /xml/Home.xml
 msgctxt "#31148"
 msgid "Categories"
-msgstr ""
+msgstr "Categories"
 
 #: /xml/SkinSettings.xml
 msgctxt "#31149"
 msgid "Select genre fanart pack"
-msgstr ""
+msgstr "Select genre fanart pack"
 
 #: /xml/DialogAddonInfo.xml
 msgctxt "#31150"
 msgid "Origin"
-msgstr ""
+msgstr "Origin"
 
 #: /xml/Home.xml
 msgctxt "#31151"
 msgid "Unwatched music videos"
-msgstr ""
+msgstr "Unwatched music videos"
 
 #: /xml/Home.xml
 msgctxt "#31152"
 msgid "Random music videos"
-msgstr ""
+msgstr "Random music videos"
 
 #: /xml/Includes.xml
 msgctxt "#31153"
 msgid "You do not have any add-ons of this type installed. Enter the add-on browser to download add-ons created by our community."
-msgstr ""
+msgstr "You do not have any add-ons of this type installed. Enter the add-on browser to download add-ons created by our community."
 
 #: /xml/MyWeather.xml
 msgctxt "#31154"
 msgid "Press OK to switch between locations"
-msgstr ""
+msgstr "Press OK to switch between locations"
 
 #: /xml/VideoOSDBookmarks.xml
 msgctxt "#31155"
 msgid "No bookmarks created yet."
-msgstr ""
+msgstr "No bookmarks created yet."
 
 #: /xml/SkinSettings.xml
 msgctxt "#31156"
 msgid "Choose background pattern"
-msgstr ""
+msgstr "Choose background pattern"
 
 #: /xml/SkinSettings.xml
 msgctxt "#31157"
 msgid "Edit categories"
-msgstr ""
+msgstr "Edit categories"
 
 #: /xml/SkinSettings.xml
 msgctxt "#31158"
 msgid "Touch mode"
-msgstr ""
+msgstr "Touch mode"
 
 #: /xml/SkinSettings.xml
 msgctxt "#31159"
 msgid "Artwork"
-msgstr ""
+msgstr "Artwork"
 
 #: /xml/SkinSettings.xml
 msgctxt "#31160"
 msgid "Show media flags"
-msgstr ""
+msgstr "Show media flags"
 
 #: /xml/DialogNumeric.xml
 msgctxt "#31161"
 msgid "Numeric pad"
-msgstr ""
+msgstr "Numeric pad"
 
 #: /xml/Home.xml
 msgctxt "#31162"
 msgid "Play your personal games or download one of the many game add-ons from the official repository."
-msgstr ""
+msgstr "Play your personal games or download one of the many game add-ons from the official repository."
 
 #: /xml/Custom_1105_MusicOSDSettings.xml
 msgctxt "#31163"
 msgid "Show Fanart background"
-msgstr ""
+msgstr "Show Fanart background"
 
 #. Choose profile identifier
 #: /xml/SkinSettings.xml
 msgctxt "#31164"
 msgid "Choose kind of profile identification"
-msgstr ""
+msgstr "Choose kind of profile identification"
 
 #. Label for the kind of profile identification
 #: /xml/SkinSettings.xml
 msgctxt "#31165"
 msgid "Profile name"
-msgstr ""
+msgstr "Profile name"
 
 #. Label for the kind of profile identification
 #: /xml/SkinSettings.xml
 msgctxt "#31166"
 msgid "Profile avatar"
-msgstr ""
+msgstr "Profile avatar"
 
 #. Label of a setting
 #: /xml/SkinSettings.xml
 msgctxt "#31167"
 msgid "Animate background"
-msgstr ""
+msgstr "Animate background"
 
 #. Label of a setting
 #: /xml/SkinSettings.xml
 msgctxt "#31168"
 msgid "Show posters instead of thumbs for musicvideos"
-msgstr ""
+msgstr "Show posters instead of thumbs for musicvideos"
 
 #. Description label for skin settings area
 #: /xml/Variables.xml
 msgctxt "#31169"
 msgid "Artwork related settings."
-msgstr ""
+msgstr "Artwork related settings."
 
-#: /xml/SkinSettings.xml
 #. Label for OSD settings category
+#: /xml/SkinSettings.xml
 msgctxt "#31170"
 msgid "On screen display"
-msgstr ""
+msgstr "On screen display"
 
-#: /xml/SkinSettings.xml
 #. Helper text for the label of OSD settings category
+#: /xml/SkinSettings.xml
 msgctxt "#31171"
 msgid "On screen display (OSD) related settings"
-msgstr ""
+msgstr "On screen display (OSD) related settings"
 
-#: /xml/SkinSettings.xml
 #. Setting Automatically close video OSD
+#: /xml/SkinSettings.xml
 msgctxt "#31172"
 msgid "Automatically close video OSD"
-msgstr ""
+msgstr "Automatically close video OSD"
 
-#: /xml/SkinSettings.xml
 #. Setting auto close time for video osd
+#: /xml/SkinSettings.xml
 msgctxt "#31173"
 msgid "Video OSD autoclose time (seconds)"
-msgstr ""
+msgstr "Video OSD autoclose time (seconds)"
 
+#. Setting to control what happens when clicking a music album on the home
+#. screen
 #: /xml/SkinSettings.xml
-#. Setting to control what happens when clicking a music album on the home screen
 msgctxt "#31174"
 msgid "Default select action for albums on the home screen"
-msgstr ""
+msgstr "Default select action for albums on the home screen"
 
-#: /xml/SkinSettings.xml
 #. Setting to control what happens when clicking a TV show on the home screen
+#: /xml/SkinSettings.xml
 msgctxt "#31175"
 msgid "Default select action for TV shows on the home screen"
-msgstr ""
+msgstr "Default select action for TV shows on the home screen"
 
+#. Setting to control what happens when clicking a movie set on the home
+#. screen
 #: /xml/SkinSettings.xml
-#. Setting to control what happens when clicking a movie set on the home screen
 msgctxt "#31176"
 msgid "Default select action for movie sets on the home screen"
-msgstr ""
+msgstr "Default select action for movie sets on the home screen"
 
-#empty strings from id 31177 to 31599
-
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the video codec name
+# empty strings from id 31177 to 31599
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31600"
 msgid "Video codec"
-msgstr ""
+msgstr "Video codec"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the video resolution
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31601"
 msgid "Video resolution"
-msgstr ""
+msgstr "Video resolution"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the video aspect
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31602"
 msgid "Video aspect"
-msgstr ""
+msgstr "Video aspect"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the video bitrate
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31603"
 msgid "Video bitrate"
-msgstr ""
+msgstr "Video bitrate"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the audio codec name
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31604"
 msgid "Audio codec"
-msgstr ""
+msgstr "Audio codec"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the number of audio channels
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31605"
 msgid "Audio channels"
-msgstr ""
+msgstr "Audio channels"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the audio bitrate
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31606"
 msgid "Audio bitrate"
-msgstr ""
+msgstr "Audio bitrate"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the screen resolution
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31607"
 msgid "Screen resolution"
-msgstr ""
+msgstr "Screen resolution"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the system rendering speed
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31608"
 msgid "System rendering speed"
-msgstr ""
+msgstr "System rendering speed"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the system CPU usage
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31609"
 msgid "System CPU usage"
-msgstr ""
+msgstr "System CPU usage"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the media (metadata) info page
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31610"
 msgid "Media"
-msgstr ""
+msgstr "Media"
 
-#: /xml/DialogPlayerProcessInfo.xml
 #. Label to show the system info page
+#: /xml/DialogPlayerProcessInfo.xml
 msgctxt "#31611"
 msgid "System"
-msgstr ""
+msgstr "System"
+
+msgctxt "#31612"
+msgid "Choose whether the power button quits Kodi immediately or opens the shutdown menu."
+msgstr "Choose whether the power button quits Kodi immediately or opens the shutdown menu."
+
+msgctxt "#31613"
+msgid "Use the alternate InfoPanel layout when viewing home-screen media details."
+msgstr "Use the alternate InfoPanel layout when viewing home-screen media details."
+
+msgctxt "#31614"
+msgid "Show or hide the raindrop background animation."
+msgstr "Show or hide the raindrop background animation."
+
+msgctxt "#31615"
+msgid "Set how long stacked widgets wait before loading, in milliseconds."
+msgstr "Set how long stacked widgets wait before loading, in milliseconds."
+
+msgctxt "#31616"
+msgid "Show a countdown while waiting for stacked widgets to load."
+msgstr "Show a countdown while waiting for stacked widgets to load."
+
+msgctxt "#31617"
+msgid "Enable or disable animations when focus moves between controls."
+msgstr "Enable or disable animations when focus moves between controls."
+
+msgctxt "#31618"
+msgid "Show silhouette icons for category widgets that do not have artwork."
+msgstr "Show silhouette icons for category widgets that do not have artwork."
+
+msgctxt "#31619"
+msgid "Use monochrome studio logos instead of coloured logos."
+msgstr "Use monochrome studio logos instead of coloured logos."
+
+msgctxt "#31620"
+msgid "Choose which installed video add-on provides search results."
+msgstr "Choose which installed video add-on provides search results."
+
+msgctxt "#31621"
+msgid "Enable or disable the search results window and its result categories."
+msgstr "Enable or disable the search results window and its result categories."
+
+msgctxt "#31622"
+msgid "Choose whether the home-screen search icon opens search input or search results."
+msgstr "Choose whether the home-screen search icon opens search input or search results."
+
+msgctxt "#31623"
+msgid "Show movie results in the search results window."
+msgstr "Show movie results in the search results window."
+
+msgctxt "#31624"
+msgid "Show TV show results in the search results window."
+msgstr "Show TV show results in the search results window."
+
+msgctxt "#31625"
+msgid "Show anime results in the search results window."
+msgstr "Show anime results in the search results window."
+
+msgctxt "#31626"
+msgid "Show movie collection results when supported by the selected search provider."
+msgstr "Show movie collection results when supported by the selected search provider."
+
+msgctxt "#31627"
+msgid "Show people results when supported by the selected search provider."
+msgstr "Show people results when supported by the selected search provider."
+
+msgctxt "#31628"
+msgid "Show movie actor results from Umbrella."
+msgstr "Show movie actor results from Umbrella."
+
+msgctxt "#31629"
+msgid "Show TV show actor results from Umbrella."
+msgstr "Show TV show actor results from Umbrella."
+
+msgctxt "#31630"
+msgid "Show movie keyword results when supported by the selected search provider."
+msgstr "Show movie keyword results when supported by the selected search provider."
+
+msgctxt "#31631"
+msgid "Show TV show keyword results when supported by the selected search provider."
+msgstr "Show TV show keyword results when supported by the selected search provider."
+
+msgctxt "#31632"
+msgid "Show Trakt list results for supported search providers."
+msgstr "Show Trakt list results for supported search providers."
+
+msgctxt "#31633"
+msgid "Show movie Trakt list results from Umbrella."
+msgstr "Show movie Trakt list results from Umbrella."
+
+msgctxt "#31634"
+msgid "Show TV show Trakt list results from Umbrella."
+msgstr "Show TV show Trakt list results from Umbrella."
+
+msgctxt "#31635"
+msgid "Delete saved search history for all search providers."
+msgstr "Delete saved search history for all search providers."
+
+msgctxt "#31636"
+msgid "Enter the MDbList API key used to retrieve ratings and other metadata."
+msgstr "Enter the MDbList API key used to retrieve ratings and other metadata."
+
+msgctxt "#31637"
+msgid "Enable one-click trailer playback with a long press of Play/Pause or the T key."
+msgstr "Enable one-click trailer playback with a long press of Play/Pause or the T key."
+
+msgctxt "#31638"
+msgid "Show MDbList ratings in the home-screen InfoPanel."
+msgstr "Show MDbList ratings in the home-screen InfoPanel."
+
+msgctxt "#31639"
+msgid "Show MDbList ratings alongside widget item labels."
+msgstr "Show MDbList ratings alongside widget item labels."
+
+msgctxt "#31640"
+msgid "Include Metacritic ratings in displayed ratings."
+msgstr "Include Metacritic ratings in displayed ratings."
+
+msgctxt "#31641"
+msgid "Include Rotten Tomatoes critic scores in displayed ratings."
+msgstr "Include Rotten Tomatoes critic scores in displayed ratings."
+
+msgctxt "#31642"
+msgid "Include Rotten Tomatoes audience scores in displayed ratings."
+msgstr "Include Rotten Tomatoes audience scores in displayed ratings."
+
+msgctxt "#31643"
+msgid "Include IMDb ratings in displayed ratings."
+msgstr "Include IMDb ratings in displayed ratings."
+
+msgctxt "#31644"
+msgid "Include IMDb popular ratings in displayed ratings."
+msgstr "Include IMDb popular ratings in displayed ratings."
+
+msgctxt "#31645"
+msgid "Include TMDb ratings in displayed ratings."
+msgstr "Include TMDb ratings in displayed ratings."
+
+msgctxt "#31646"
+msgid "Remove the saved MDbList API key from the skin."
+msgstr "Remove the saved MDbList API key from the skin."
+
+msgctxt "#31647"
+msgid "Delete cached MDbList ratings so they can be fetched again."
+msgstr "Delete cached MDbList ratings so they can be fetched again."
+
+msgctxt "#31648"
+msgid "Enable or disable slide animations used by the skin."
+msgstr "Enable or disable slide animations used by the skin."
+
+msgctxt "#31649"
+msgid "Automatically scroll long text labels."
+msgstr "Automatically scroll long text labels."
+
+msgctxt "#31650"
+msgid "Enable touch-friendly navigation and gestures throughout the skin."
+msgstr "Enable touch-friendly navigation and gestures throughout the skin."
+
+msgctxt "#31651"
+msgid "Show or hide the touch-mode power, volume, and favourites buttons."
+msgstr "Show or hide the touch-mode power, volume, and favourites buttons."
+
+msgctxt "#31652"
+msgid "Show weather information when a weather add-on is available, or open weather settings."
+msgstr "Show weather information when a weather add-on is available, or open weather settings."
+
+msgctxt "#31653"
+msgid "Show media flags such as resolution, audio format, and codec information."
+msgstr "Show media flags such as resolution, audio format, and codec information."
+
+msgctxt "#31654"
+msgid "Choose whether media user ratings are shown and how they appear."
+msgstr "Choose whether media user ratings are shown and how they appear."
+
+msgctxt "#31655"
+msgid "Choose whether the current profile is identified by name, avatar, or not at all."
+msgstr "Choose whether the current profile is identified by name, avatar, or not at all."
+
+msgctxt "#31656"
+msgid "Show or hide fanart backgrounds throughout the skin."
+msgstr "Show or hide fanart backgrounds throughout the skin."
+
+msgctxt "#31657"
+msgid "Choose a custom image to use as the default background."
+msgstr "Choose a custom image to use as the default background."
+
+msgctxt "#31658"
+msgid "Restore the skin's default background image."
+msgstr "Restore the skin's default background image."
+
+msgctxt "#31659"
+msgid "Set the brightness level of the default background image."
+msgstr "Set the brightness level of the default background image."
+
+msgctxt "#31660"
+msgid "Set the brightness level of fanart backgrounds."
+msgstr "Set the brightness level of fanart backgrounds."
+
+msgctxt "#31661"
+msgid "Choose the image resource used for home-screen fanart."
+msgstr "Choose the image resource used for home-screen fanart."
+
+msgctxt "#31662"
+msgid "Choose the image resource used for weather backgrounds."
+msgstr "Choose the image resource used for weather backgrounds."
+
+msgctxt "#31663"
+msgid "Choose the image resource used for movie genre backgrounds."
+msgstr "Choose the image resource used for movie genre backgrounds."
+
+msgctxt "#31664"
+msgid "Show music video posters in place of their default artwork."
+msgstr "Show music video posters in place of their default artwork."
+
+msgctxt "#31665"
+msgid "Automatically close the on-screen display after a period without input."
+msgstr "Automatically close the on-screen display after a period without input."
+
+msgctxt "#31666"
+msgid "Set how many seconds the on-screen display waits before closing."
+msgstr "Set how many seconds the on-screen display waits before closing."
+
+msgctxt "#31667"
+msgid "Configure general skin options, including touch mode and on-screen behavior."
+msgstr "Configure general skin options, including touch mode and on-screen behavior."
+
+msgctxt "#31668"
+msgid "Choose which search provider to use and which types of results to show."
+msgstr "Choose which search provider to use and which types of results to show."
+
+msgctxt "#31669"
+msgid "Configure ratings sources and trailer playback. An MDbList API key is required for these options."
+msgstr "Configure ratings sources and trailer playback. An MDbList API key is required for these options."
+
+msgctxt "#31670"
+msgid "Focus TV guide on current time"
+msgstr "Focus TV guide on current time"
+
+msgctxt "#31671"
+msgid "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."
+msgstr "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."

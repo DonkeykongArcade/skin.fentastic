@@ -1,7 +1,7 @@
 # Kodi Media Center language file
-# Addon Name: Estuary
-# Addon id: skin.estuary
-# Addon Provider: Team Kodi
+# Addon Name: FENtastic
+# Addon id: skin.fentastic
+# Addon Provider: Ivar Brandt, DonkeyKongArcade
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
@@ -647,37 +647,37 @@ msgstr "美術圖片相關的設定。"
 #. Label for OSD settings category
 msgctxt "#31170"
 msgid "On screen display"
-msgstr ""
+msgstr "螢幕顯示"
 
 #. Helper text for the label of OSD settings category
 msgctxt "#31171"
 msgid "On screen display (OSD) related settings"
-msgstr ""
+msgstr "螢幕顯示( OSD) 相關設定"
 
 #. Setting Automatically close video OSD
 msgctxt "#31172"
 msgid "Automatically close video OSD"
-msgstr ""
+msgstr "自動關閉影片 OSD"
 
 #. Setting auto close time for video osd
 msgctxt "#31173"
 msgid "Video OSD autoclose time (seconds)"
-msgstr ""
+msgstr "影片 OSD 自動關閉時間( 秒)"
 
 #. Setting to control what happens when clicking a music album on the home screen
 msgctxt "#31174"
 msgid "Default select action for albums on the home screen"
-msgstr ""
+msgstr "在主螢幕上預設選擇相簿動作"
 
 #. Setting to control what happens when clicking a TV show on the home screen
 msgctxt "#31175"
 msgid "Default select action for TV shows on the home screen"
-msgstr ""
+msgstr "在主螢幕上為電視節目預設選擇動作"
 
 #. Setting to control what happens when clicking a movie set on the home screen
 msgctxt "#31176"
 msgid "Default select action for movie sets on the home screen"
-msgstr ""
+msgstr "在主螢幕上為電影集預設選擇動作"
 
 # empty strings from id 31170 to 31599
 #. Label to show the video codec name
@@ -747,3 +747,266 @@ msgstr "系統"
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "播放器運作資料"
+
+msgctxt "#31612"
+msgid ""
+"Choose whether the power button quits Kodi immediately or opens the shutdown"
+" menu."
+msgstr "選擇按下電源按鈕後立即退出 Kodi，或開啟關機選單。"
+
+msgctxt "#31613"
+msgid ""
+"Use the alternate InfoPanel layout when viewing home-screen media details."
+msgstr "檢視主畫面媒體詳細資料時使用替代的 InfoPanel 版面配置。"
+
+msgctxt "#31614"
+msgid "Show or hide the raindrop background animation."
+msgstr "顯示或隱藏雨滴背景動畫。"
+
+msgctxt "#31615"
+msgid "Set how long stacked widgets wait before loading, in milliseconds."
+msgstr "設定堆疊式小工具載入前的等待時間（毫秒）。"
+
+msgctxt "#31616"
+msgid "Show a countdown while waiting for stacked widgets to load."
+msgstr "在等待堆疊部件載入時顯示倒計時 ."
+
+msgctxt "#31617"
+msgid "Enable or disable animations when focus moves between controls."
+msgstr "當焦點移動到控制元件之間時啟用或禁用動畫 ."
+
+msgctxt "#31618"
+msgid "Show silhouette icons for category widgets that do not have artwork."
+msgstr "顯示沒有藝術品的類別部件的 silhouette 圖示 ."
+
+msgctxt "#31619"
+msgid "Use monochrome studio logos instead of coloured logos."
+msgstr "使用單色工作室標誌來代替有色標誌."
+
+msgctxt "#31620"
+msgid "Choose which installed video add-on provides search results."
+msgstr "選擇哪個已安裝的影片新增提供了搜尋結果 ."
+
+msgctxt "#31621"
+msgid "Enable or disable the search results window and its result categories."
+msgstr "啟用或禁用搜尋結果視窗及其結果分類."
+
+msgctxt "#31622"
+msgid ""
+"Choose whether the home-screen search icon opens search input or search "
+"results."
+msgstr "選擇家屏搜尋圖示是開啟搜尋輸入還是搜尋結果 ."
+
+msgctxt "#31623"
+msgid "Show movie results in the search results window."
+msgstr "在搜尋結果視窗中顯示電影結果."
+
+msgctxt "#31624"
+msgid "Show TV show results in the search results window."
+msgstr "在搜尋結果視窗中顯示電視節目結果."
+
+msgctxt "#31625"
+msgid "Show anime results in the search results window."
+msgstr "在搜尋結果視窗中顯示 anime 結果 ."
+
+msgctxt "#31626"
+msgid ""
+"Show movie collection results when supported by the selected search "
+"provider."
+msgstr "在選定的搜尋提供者的支援下顯示電影收藏結果 ."
+
+msgctxt "#31627"
+msgid "Show people results when supported by the selected search provider."
+msgstr "由所選搜尋提供者支援時顯示人員結果 ."
+
+msgctxt "#31628"
+msgid "Show movie actor results from Umbrella."
+msgstr "展示電影演員從\"傘\"獲得的結果."
+
+msgctxt "#31629"
+msgid "Show TV show actor results from Umbrella."
+msgstr "展現出電視劇演員從\"傘\"獲得的結果."
+
+msgctxt "#31630"
+msgid ""
+"Show movie keyword results when supported by the selected search provider."
+msgstr "在選定的搜尋提供者的支援下顯示電影關鍵字結果 ."
+
+msgctxt "#31631"
+msgid ""
+"Show TV show keyword results when supported by the selected search provider."
+msgstr "由所選搜尋提供者支援時顯示電視節目關鍵字結果 ."
+
+msgctxt "#31632"
+msgid "Show Trakt list results for supported search providers."
+msgstr "為支援的搜尋提供者顯示 Trakt 列表結果 ."
+
+msgctxt "#31633"
+msgid "Show movie Trakt list results from Umbrella."
+msgstr "顯示電影 Trakt 列表結果來源於 Upple."
+
+msgctxt "#31634"
+msgid "Show TV show Trakt list results from Umbrella."
+msgstr "放映電視劇\"Trakt\"列表結果出自\"雨傘\"."
+
+msgctxt "#31635"
+msgid "Delete saved search history for all search providers."
+msgstr "刪除所有搜尋提供者儲存的搜尋歷史 ."
+
+msgctxt "#31636"
+msgid "Enter the MDbList API key used to retrieve ratings and other metadata."
+msgstr "輸入用於獲取評分和其他後設資料的 MDbList API 金鑰 ."
+
+msgctxt "#31637"
+msgid ""
+"Enable one-click trailer playback with a long press of Play/Pause or the T "
+"key."
+msgstr "用 Play/Pause 或 T 鍵的長按鍵啟用一次點選拖車播放 ."
+
+msgctxt "#31638"
+msgid "Show MDbList ratings in the home-screen InfoPanel."
+msgstr "將MDbList的收視率顯示在主屏資訊板上."
+
+msgctxt "#31639"
+msgid "Show MDbList ratings alongside widget item labels."
+msgstr "在部件專案標籤旁顯示 MDbList 評級 ."
+
+msgctxt "#31640"
+msgid "Include Metacritic ratings in displayed ratings."
+msgstr "在顯示的收視率中包含元批評收視率."
+
+msgctxt "#31641"
+msgid "Include Rotten Tomatoes critic scores in displayed ratings."
+msgstr "在顯示的收視率中包含爛番茄評論家的分數."
+
+msgctxt "#31642"
+msgid "Include Rotten Tomatoes audience scores in displayed ratings."
+msgstr "在顯示的收視率中包括爛番茄觀眾的分數."
+
+msgctxt "#31643"
+msgid "Include IMDb ratings in displayed ratings."
+msgstr "在顯示的收視率中包含網際網路電影資料庫(IMDb)收視率."
+
+msgctxt "#31644"
+msgid "Include IMDb popular ratings in displayed ratings."
+msgstr "在顯示的收視率中包含網際網路電影資料庫(IMDb)的流行收視率."
+
+msgctxt "#31645"
+msgid "Include TMDb ratings in displayed ratings."
+msgstr "在顯示的收視率中包含TMDb收視率."
+
+msgctxt "#31646"
+msgid "Remove the saved MDbList API key from the skin."
+msgstr "從外觀中刪除已儲存的 MDbList API 金鑰 ."
+
+msgctxt "#31647"
+msgid "Delete cached MDbList ratings so they can be fetched again."
+msgstr "刪除已快取的 MDbList 收視率, 以便再次獲取 ."
+
+msgctxt "#31648"
+msgid "Enable or disable slide animations used by the skin."
+msgstr "啟用或禁用皮膚使用的幻燈片動畫 ."
+
+msgctxt "#31649"
+msgid "Automatically scroll long text labels."
+msgstr "自動滾動長文字標籤."
+
+msgctxt "#31650"
+msgid "Enable touch-friendly navigation and gestures throughout the skin."
+msgstr "在整個皮膚上允許觸控友好的導航和手勢."
+
+msgctxt "#31651"
+msgid "Show or hide the touch-mode power, volume, and favourites buttons."
+msgstr "顯示或隱藏觸控模式的力量,音量,以及最喜歡的按鈕."
+
+msgctxt "#31652"
+msgid ""
+"Show weather information when a weather add-on is available, or open weather"
+" settings."
+msgstr "當天氣加成可用時顯示天氣資訊, 或開放天氣設定 ."
+
+msgctxt "#31653"
+msgid ""
+"Show media flags such as resolution, audio format, and codec information."
+msgstr "顯示解析度、音訊格式和編碼資訊等媒體旗幟."
+
+msgctxt "#31654"
+msgid "Choose whether media user ratings are shown and how they appear."
+msgstr "選擇是否顯示媒體使用者的收視率以及如何顯示 ."
+
+msgctxt "#31655"
+msgid ""
+"Choose whether the current profile is identified by name, avatar, or not at "
+"all."
+msgstr "選擇當前配置檔案是否由名稱, 外觀來識別 ."
+
+msgctxt "#31656"
+msgid "Show or hide fanart backgrounds throughout the skin."
+msgstr "在整個皮膚上顯示或隱藏扇形背景."
+
+msgctxt "#31657"
+msgid "Choose a custom image to use as the default background."
+msgstr "選擇用於預設背景的自定義影象 ."
+
+msgctxt "#31658"
+msgid "Restore the skin's default background image."
+msgstr "恢復皮膚預設的背景影象 ."
+
+msgctxt "#31659"
+msgid "Set the brightness level of the default background image."
+msgstr "設定預設背景影象的亮度級別 ."
+
+msgctxt "#31660"
+msgid "Set the brightness level of fanart backgrounds."
+msgstr "設定扇形背景的亮度水平 ."
+
+msgctxt "#31661"
+msgid "Choose the image resource used for home-screen fanart."
+msgstr "選擇家用螢幕風扇所用的影象資源 ."
+
+msgctxt "#31662"
+msgid "Choose the image resource used for weather backgrounds."
+msgstr "選擇用於天氣背景的影象資源 ."
+
+msgctxt "#31663"
+msgid "Choose the image resource used for movie genre backgrounds."
+msgstr "選擇用於電影流派背景的影象資源 ."
+
+msgctxt "#31664"
+msgid "Show music video posters in place of their default artwork."
+msgstr "展示音樂影片海報,以代替預設的藝術作品."
+
+msgctxt "#31665"
+msgid ""
+"Automatically close the on-screen display after a period without input."
+msgstr "未輸入的一段時間後自動關閉螢幕顯示 ."
+
+msgctxt "#31666"
+msgid "Set how many seconds the on-screen display waits before closing."
+msgstr "設定螢幕顯示在關閉前等待多少秒 ."
+
+msgctxt "#31667"
+msgid ""
+"Configure general skin options, including touch mode and on-screen behavior."
+msgstr "配置一般外觀選項,包括觸控模式和螢幕上的行為."
+
+msgctxt "#31668"
+msgid ""
+"Choose which search provider to use and which types of results to show."
+msgstr "選擇要使用的搜尋提供者和要顯示的結果型別 ."
+
+msgctxt "#31669"
+msgid ""
+"Configure ratings sources and trailer playback. An MDbList API key is "
+"required for these options."
+msgstr "配置收視率源和預告回放. 這些選項需要一個 MDbList API 金鑰 ."
+
+msgctxt "#31670"
+msgid "Focus TV guide on current time"
+msgstr "焦點電視指南當前時間"
+
+msgctxt "#31671"
+msgid ""
+"When enabled, opening the TV guide or switching channel groups moves the "
+"guide focus to the current time."
+msgstr "啟用時,開啟電視指南或切換頻道組會將引導焦點移動到當前時間."
