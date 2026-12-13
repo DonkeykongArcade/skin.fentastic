@@ -751,3 +751,333 @@ msgstr ""
 msgctxt "#31611"
 msgid "System"
 msgstr "प्रणाली"
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31673"
+msgid "Actors/Actresses"
+msgstr "Actors/Actresses"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31674"
+msgid "Actors/Actresses (Movies)"
+msgstr "Actors/Actresses (Movies)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31675"
+msgid "Actors/Actresses (TV Shows)"
+msgstr "अभिनेता/अभिनेता (टीवी शो)"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31676"
+msgid "Addons"
+msgstr "एडन"
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31677"
+msgid "Anime"
+msgstr "Anime"
+
+#: /xml/Includes_MediaMenu.xml
+msgctxt "#31678"
+msgid "Brightness"
+msgstr "???"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31679"
+msgid "CHANGELOG:"
+msgstr "CHANGELOG:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31680"
+msgid "Choose background brightness"
+msgstr "पृष्ठभूमि चमक चुनें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31681"
+msgid "Choose default background"
+msgstr "डिफ़ॉल्ट पृष्ठभूमि चुनें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31682"
+msgid "Choose fanart brightness"
+msgstr "कल्पना चमक चुनें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31683"
+msgid "Clear MDbList API Key"
+msgstr "स्पष्ट MDbList API कुंजी"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31684"
+msgid "Clear ratings cache"
+msgstr "स्पष्ट रेटिंग कैश"
+
+#: /xml/Custom_1121_SearchResults.xml, /xml/SkinSettings.xml
+msgctxt "#31685"
+msgid "Clear search history"
+msgstr "??? ?????? ???? ????"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31686"
+msgid "Collections"
+msgstr "संग्रह"
+
+#: /xml/DialogContextMenu.xml
+msgctxt "#31687"
+msgid "Context menu"
+msgstr "संदर्भ मेनू"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31688"
+msgid "Default home screen search icon behavior"
+msgstr "डिफ़ॉल्ट होम स्क्रीन खोज आइकन व्यवहार"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31689"
+msgid "Default power button behavior"
+msgstr "डिफ़ॉल्ट पावर बटन व्यवहार"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31690"
+msgid "Disable color studio logos"
+msgstr "रंग स्टूडियो लोगो को अक्षम करें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31691"
+msgid "Enable alternate InfoPanel"
+msgstr "वैकल्पिक इन्फोपैनल सक्षम करें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31692"
+msgid "Enable focus animations"
+msgstr "फोकस एनिमेशन सक्षम करें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31693"
+msgid "Enable icon silhouettes for category widgets"
+msgstr "श्रेणी विजेट के लिए आइकन सिल्हूट सक्षम करें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31694"
+msgid "Enable one-click trailers (long press play/pause button or 't' key on keyboard)"
+msgstr "एक क्लिक ट्रेलर सक्षम करें (लंबे समय तक प्रेस प्ले / रोकें बटन या कीबोर्ड पर 'टी' कुंजी)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31695"
+msgid "Enable ratings for homescreen InfoPanel"
+msgstr "होमस्क्रीन इन्फोपैनल के लिए रेटिंग सक्षम करें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31696"
+msgid "Enable ratings for widget labels"
+msgstr "विजेट लेबल के लिए रेटिंग सक्षम करें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31697"
+msgid "Enable search results window"
+msgstr "खोज परिणाम विंडो सक्षम करें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31698"
+msgid "Enter MDbList API Key"
+msgstr "MDbList API कुंजी"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31699"
+msgid "Explore your past searches on the left or click the search icon to initiate a new search."
+msgstr "अपनी पिछली खोज को बायीं ओर देखें या एक नई खोज शुरू करने के लिए खोज आइकन पर क्लिक करें।"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31700"
+msgid "Extra info"
+msgstr "अतिरिक्त जानकारी"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31701"
+msgid "FENtastic Setup"
+msgstr "Fentastic सेटअप"
+
+#: /xml/SettingsSystemInfo.xml
+msgctxt "#31702"
+msgid "Git:"
+msgstr "गिट:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31703"
+msgid "IMDb (Main)"
+msgstr "आईएमडीबी (मुख्य)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31704"
+msgid "IMDb (Popular)"
+msgstr "आईएमडीबी (लोकप्रिय)"
+
+#: /xml/Settings.xml
+msgctxt "#31705"
+msgid "LibreELEC"
+msgstr "लिबरेलेक"
+
+#: /xml/Home.xml
+msgctxt "#31706"
+msgid "Live TV"
+msgstr "लाइव टीवी"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31707"
+msgid "Metacritic"
+msgstr "मेटाक्रिटिक"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31708"
+msgid "Movie Collections"
+msgstr "फिल्म संग्रह"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31709"
+msgid "Movies"
+msgstr "सिनेमा"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31710"
+msgid "Navigate to skin settings to set movie/tvshow main menu items and widgets"
+msgstr "फिल्म / टीवी शो मुख्य मेनू आइटम और विजेट सेट करने के लिए त्वचा सेटिंग्स के लिए नेविगेट करें"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31711"
+msgid "OK"
+msgstr "ठीक"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31712"
+msgid "Options"
+msgstr "विकल्प"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31713"
+msgid "Ratings/Trailers"
+msgstr "रेटिंग / ट्रेलर"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31714"
+msgid "Recent searches"
+msgstr "हाल ही में खोज"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31715"
+msgid "Remake menus and widgets"
+msgstr "रेमेक मेनू और विजेट"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31716"
+msgid "Restore default background"
+msgstr "डिफ़ॉल्ट पृष्ठभूमि पुनर्स्थापित करें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31717"
+msgid "Rotten Tomatoes (Audience)"
+msgstr "रॉटेन टमाटर (ऑडिएंस)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31718"
+msgid "Rotten Tomatoes (Critic)"
+msgstr "रॉटेन टमाटर (क्रिटिक)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31719"
+msgid "Search"
+msgstr "खोज"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31720"
+msgid "Search provider:"
+msgstr "खोज प्रदाता:"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31721"
+msgid "Search results for:"
+msgstr "इसके लिए परिणाम खोजें:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31722"
+msgid "Set Search Provider"
+msgstr "??? ??????? ??? ????"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31723"
+msgid "Set main menu path"
+msgstr "मुख्य मेनू पथ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31724"
+msgid "Set stacked widget load delay in milliseconds (1000ms = 1 second)"
+msgstr "मिलीसेकंड में स्टैक्ड विजेट लोड देरी (1000ms = 1 सेकंड)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31725"
+msgid "Set widgets"
+msgstr "विजेट सेट करें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31726"
+msgid "Show countdown timer for stacked widget load delay"
+msgstr "स्टैक्ड विजेट लोड देरी के लिए उलटी गिनती घड़ी दिखाएं"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31727"
+msgid "Show raindrop background"
+msgstr "बारिश पृष्ठभूमि"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31728"
+msgid "Show touch buttons"
+msgstr "टच बटन दिखाएं"
+
+#: /xml/Settings.xml
+msgctxt "#31729"
+msgid "Skin settings"
+msgstr "त्वचा सेटिंग"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31730"
+msgid "Switch Search Provider"
+msgstr "??? ??????? ?????"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31731"
+msgid "TMDb"
+msgstr "TMDb"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31732"
+msgid "TRAKT Lists"
+msgstr "ट्रैक्ट लिस्ट"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31733"
+msgid "TRAKT Lists (Movies)"
+msgstr "TRAKT Lists (Movies)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31734"
+msgid "TRAKT Lists (TV Shows)"
+msgstr "ट्रैक्ट लिस्ट (टीवी शो)"
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31735"
+msgid "TV Shows"
+msgstr "टीवी शो"
+
+#: /xml/View_51_Poster.xml, /xml/View_54_InfoWall.xml, /xml/View_56_WideInfoWall.xml
+msgctxt "#31737"
+msgid "Watched"
+msgstr "देखो"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31738"
+msgid "YouTube"
+msgstr "यूट्यूब"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31739"
+msgid "[B]Setup Guide[/B]"
+msgstr "[B]सेटअप गाइड[/B]"

@@ -743,7 +743,335 @@ msgstr "시스템"
 #~ msgctxt "#31137"
 #~ msgid "PVR info"
 #~ msgstr "PVR 정보"
-
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "플레이어 프로세스 정보"
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31673"
+msgid "Actors/Actresses"
+msgstr "??"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31674"
+msgid "Actors/Actresses (Movies)"
+msgstr "여배우 / 여배우 (영화)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31675"
+msgid "Actors/Actresses (TV Shows)"
+msgstr "출연 / 여배우 (TV 쇼)"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31676"
+msgid "Addons"
+msgstr "지원하다"
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31677"
+msgid "Anime"
+msgstr "Anime"
+
+#: /xml/Includes_MediaMenu.xml
+msgctxt "#31678"
+msgid "Brightness"
+msgstr "??"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31679"
+msgid "CHANGELOG:"
+msgstr "링크 :"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31680"
+msgid "Choose background brightness"
+msgstr "배경 밝기 선택"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31681"
+msgid "Choose default background"
+msgstr "기본 배경을 선택"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31682"
+msgid "Choose fanart brightness"
+msgstr "fanart 광도를 선택하십시오"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31683"
+msgid "Clear MDbList API Key"
+msgstr "MDbList API 키 삭제"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31684"
+msgid "Clear ratings cache"
+msgstr "비밀 번호"
+
+#: /xml/Custom_1121_SearchResults.xml, /xml/SkinSettings.xml
+msgctxt "#31685"
+msgid "Clear search history"
+msgstr "?? ?? ??"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31686"
+msgid "Collections"
+msgstr "회사 소개"
+
+#: /xml/DialogContextMenu.xml
+msgctxt "#31687"
+msgid "Context menu"
+msgstr "Context 메뉴"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31688"
+msgid "Default home screen search icon behavior"
+msgstr "기본 홈 화면 검색 아이콘 동작"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31689"
+msgid "Default power button behavior"
+msgstr "과태 힘 단추 행동"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31690"
+msgid "Disable color studio logos"
+msgstr "색상 스튜디오 로고 사용"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31691"
+msgid "Enable alternate InfoPanel"
+msgstr "Enable alternate 정보패널"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31692"
+msgid "Enable focus animations"
+msgstr "Enable 초점 애니메이션"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31693"
+msgid "Enable icon silhouettes for category widgets"
+msgstr "Enable icon silhouettes 카테고리 위젯"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31694"
+msgid "Enable one-click trailers (long press play/pause button or 't' key on keyboard)"
+msgstr "원클릭 트레일러(long press play/pause button or 't' key on keyboard)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31695"
+msgid "Enable ratings for homescreen InfoPanel"
+msgstr "homescreen InfoPanel에 대한 사용 가능한 등급"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31696"
+msgid "Enable ratings for widget labels"
+msgstr "위젯 라벨에 대한 Enable 등급"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31697"
+msgid "Enable search results window"
+msgstr "검색 결과 창"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31698"
+msgid "Enter MDbList API Key"
+msgstr "MDbList API 키 입력"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31699"
+msgid "Explore your past searches on the left or click the search icon to initiate a new search."
+msgstr "왼쪽의 과거 검색을 탐색하거나 검색 아이콘을 클릭하여 새로운 검색을 시작합니다."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31700"
+msgid "Extra info"
+msgstr "추가 정보"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31701"
+msgid "FENtastic Setup"
+msgstr "FENtastic 설정"
+
+#: /xml/SettingsSystemInfo.xml
+msgctxt "#31702"
+msgid "Git:"
+msgstr "유형:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31703"
+msgid "IMDb (Main)"
+msgstr "IMDb (주요)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31704"
+msgid "IMDb (Popular)"
+msgstr "IMDb (압축)"
+
+#: /xml/Settings.xml
+msgctxt "#31705"
+msgid "LibreELEC"
+msgstr "다운로드"
+
+#: /xml/Home.xml
+msgctxt "#31706"
+msgid "Live TV"
+msgstr "라이브 TV"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31707"
+msgid "Metacritic"
+msgstr "사이트맵"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31708"
+msgid "Movie Collections"
+msgstr "영화 컬렉션"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31709"
+msgid "Movies"
+msgstr "뚱 베어"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31710"
+msgid "Navigate to skin settings to set movie/tvshow main menu items and widgets"
+msgstr "영화/tvshow 메인 메뉴 아이템과 위젯을 설정하는 스킨 설정에 Navigate"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31711"
+msgid "OK"
+msgstr "이름 *"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31712"
+msgid "Options"
+msgstr "제품 설명"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31713"
+msgid "Ratings/Trailers"
+msgstr "등급/트레일러"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31714"
+msgid "Recent searches"
+msgstr "최근 검색"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31715"
+msgid "Remake menus and widgets"
+msgstr "메뉴 및 위젯"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31716"
+msgid "Restore default background"
+msgstr "기본 배경을 복원"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31717"
+msgid "Rotten Tomatoes (Audience)"
+msgstr "Rotten 토마토 (오디오)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31718"
+msgid "Rotten Tomatoes (Critic)"
+msgstr "로텐 토마토 (Critic)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31719"
+msgid "Search"
+msgstr "??"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31720"
+msgid "Search provider:"
+msgstr "검색 공급자:"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31721"
+msgid "Search results for:"
+msgstr "검색 결과:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31722"
+msgid "Set Search Provider"
+msgstr "?? ??? ??"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31723"
+msgid "Set main menu path"
+msgstr "메인 메뉴 경로 설정"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31724"
+msgid "Set stacked widget load delay in milliseconds (1000ms = 1 second)"
+msgstr "밀리 초에 스택 된 위젯로드 지연 설정 (1000ms = 1 초)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31725"
+msgid "Set widgets"
+msgstr "위젯 설정"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31726"
+msgid "Show countdown timer for stacked widget load delay"
+msgstr "stacked 위젯로드 지연을위한 카운트 다운 타이머"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31727"
+msgid "Show raindrop background"
+msgstr "Raindrop 배경보기"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31728"
+msgid "Show touch buttons"
+msgstr "연락처 버튼"
+
+#: /xml/Settings.xml
+msgctxt "#31729"
+msgid "Skin settings"
+msgstr "피부 설정"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31730"
+msgid "Switch Search Provider"
+msgstr "?? ??? ??"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31731"
+msgid "TMDb"
+msgstr "사이트맵"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31732"
+msgid "TRAKT Lists"
+msgstr "TRAKT 목록"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31733"
+msgid "TRAKT Lists (Movies)"
+msgstr "TRAKT 목록 (영화)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31734"
+msgid "TRAKT Lists (TV Shows)"
+msgstr "TRAKT 목록 (TV 쇼)"
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31735"
+msgid "TV Shows"
+msgstr "TV 쇼"
+
+#: /xml/View_51_Poster.xml, /xml/View_54_InfoWall.xml, /xml/View_56_WideInfoWall.xml
+msgctxt "#31737"
+msgid "Watched"
+msgstr "관련 기사"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31738"
+msgid "YouTube"
+msgstr "다운로드"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31739"
+msgid "[B]Setup Guide[/B]"
+msgstr "[B]설정 가이드[/B]"

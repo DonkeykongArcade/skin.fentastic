@@ -137,14 +137,6 @@
 				<include content="ContentPanel">
 					<param name="width" value="522" />
 				</include>
-				<include content="ImageWidget" condition="!String.IsEmpty(Skin.String(DatabaseStatus))">
-					<param name="left">50</param>
-					<param name="text_label" value="Your search history is currently empty. Would you like to perform a new search or return to the home screen?" />
-					<param name="button_label" value="New search" />
-					<param name="button_onclick" value="RunScript(script.fentastic.helper,mode=re_search)"/>
-					<param name="button3_onclick" value="ActivateWindow(home)"/>
-					<param name="button_id" value="27400"/>
-				</include>
 				<control type="group">
 					<animation effect="slide" time="300" start="-492,0" end="0,0" tween="sine" easing="inout">VisibleChange</animation>
 					<visible allowhiddenfocus="true">![String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,season) | String.IsEqual(ListItem.DBtype,episode)] + String.IsEmpty(Skin.String(DatabaseStatus))</visible>
@@ -155,7 +147,6 @@
 						<bottom>-10</bottom>
 						<movement>7</movement>
 						<focusposition>0</focusposition>
-						<onfocus>ClearProperty(listposition,home)</onfocus>
 						<onright>SetFocus(2000)</onright>
 						<onup>700</onup>
 						<ondown>700</ondown>
@@ -215,7 +206,7 @@
 						<orientation>horizontal</orientation>
 						<itemgap>0</itemgap>
             <left>17</left>
-						<width>380</width>
+            	<width>500</width>
 						<height>110</height>
 						<top>15</top>
 						<onup>SetFocus(9000,99,absolute)</onup>
@@ -226,7 +217,14 @@
 							<param name="control_id" value="802" />
 							<param name="onclick" value="$VAR[CurrentSearchProviderToggleVar]" />
 							<param name="icon" value="icons/infodialogs/configure.png" />
-							<param name="label" value="Switch Search Provider" />
+							<param name="label" value="$LOCALIZE[31730]" />
+						</include>
+						<include content="IconButton">
+							<param name="control_id" value="801" />
+							<param name="onclick" value="RunScript(script.fentastic.helper,mode=remove_all_spaths)" />
+							<param name="icon" value="icons/infodialogs/uninstall.png" />
+							<param name="label" value="$LOCALIZE[31685]" />
+							<param name="visible" value="Integer.IsGreater(Container(9000).NumItems,0)" />
 						</include>
 						<include content="IconButton">
 							<param name="control_id" value="803" />
@@ -342,7 +340,7 @@
 					<aligny>center</aligny>
 					<height>98</height>
 					<font>font27</font>
-					<label>Search provider: [COLOR accent_color][B]$VAR[CurrentSearchProviderVar][/B][/COLOR]</label>
+					<label>$LOCALIZE[31720] [COLOR accent_color][B]$VAR[CurrentSearchProviderVar][/B][/COLOR]</label>
 				</control>
 				<control type="label">
 					<top>110</top>
@@ -351,7 +349,7 @@
 					<aligny>center</aligny>
 					<height>98</height>
 					<font>font36_title</font>
-					<label>Recent searches</label>
+					<label>$LOCALIZE[31714]</label>
 				</control>
 			</control>
 			<control type="group">
@@ -369,7 +367,7 @@
 					<height>98</height>
 					<font>font37</font>
 					<textcolor>unfocused_text</textcolor>
-					<label>Search results for: [B]$INFO[Skin.String(SearchInput)][/B]</label>
+					<label>$LOCALIZE[31721] [B]$INFO[Skin.String(SearchInput)][/B]</label>
 				</control>
 				<control type="label">
 					<visible>String.IsEmpty(Skin.String(SearchInput)) + String.IsEmpty(Skin.String(DatabaseStatus))</visible>
@@ -382,7 +380,7 @@
 					<font>font14</font>
 					<textcolor>unfocused_text</textcolor>
 					<wrapmultiline>true</wrapmultiline>
-					<label>Explore your past searches on the left, delve into TRAKT lists using the TRAKT button, or click the search icon to initiate a new search.</label>
+					<label>$LOCALIZE[31699]</label>
 				</control>
 			</control>
 		</control>

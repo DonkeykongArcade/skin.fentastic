@@ -8,6 +8,11 @@
 
 CRT 4:3 support for all viewtypes, including WideWall and WideInfoWall. This will allow you to use the skin on a low resolution 4:3 display without any stretching or distortion.
 
+**Version 1.0.33**
+
+Added remove search history to search window <br>
+Fixed widget refresh after leaving search window
+
 **Version 1.0.32**
 
 Improved touch mode (vertical and horizontal scrolling) for better usability <br>
