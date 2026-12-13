@@ -367,7 +367,7 @@
 				<onclick>Container.NextViewMode</onclick>
 			</control>
 			<control type="button" id="6052">
-				<label>Brightness</label>
+				<label>$LOCALIZE[31678]</label>
 				<label2>[B]$INFO[Skin.String(DefaultBackgroundBrightness)][/B]</label2>
 				<include>MediaMenuItemsCommon</include>
 				<onclick condition="String.IsEqual(Skin.String(DefaultBackgroundBrightness),High)">Skin.SetString(DefaultBackgroundBrightness,Medium)</onclick>
@@ -377,7 +377,7 @@
 				<visible>![Container.Content(movies) | Container.Content(tvshows) | Container.Content(episodes) | Container.Content(seasons) | String.StartsWith(ListItem.FolderPath, plugin://plugin.video.fen)]</visible>
 			</control>
 			<control type="button" id="6053">
-				<label>Brightness</label>
+				<label>$LOCALIZE[31678]</label>
 				<label2>[B]$INFO[Skin.String(DefaultFanartBrightness)][/B]</label2>
 				<include>MediaMenuItemsCommon</include>
 				<onclick condition="String.IsEqual(Skin.String(DefaultFanartBrightness),High)">Skin.SetString(DefaultFanartBrightness,Medium)</onclick>
@@ -388,7 +388,7 @@
 			</control>
 			<control type="button" id="6054">
 				<include>MediaMenuItemsCommon</include>
-				<label>Artwork</label>
+				<label>$LOCALIZE[31159]</label>
 				<label2>[B]$VAR[LandscapeSwitchVar][/B]</label2>
 				<visible>Control.IsVisible(55) + [Container.Content(movies) | Container.Content(tvshows) | Container.Content(seasons)]</visible>
 				<onclick>Skin.ToggleSetting(UseLandscape)</onclick>

@@ -1044,7 +1044,335 @@ msgstr "Quando ativado, abrir o guia de TV ou alternar grupos de canais move o f
 #~ msgctxt "#31137"
 #~ msgid "PVR info"
 #~ msgstr "Info PVR"
-
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "Informação do processo do reprodutor"
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31673"
+msgid "Actors/Actresses"
+msgstr "Atores/Atrizes"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31674"
+msgid "Actors/Actresses (Movies)"
+msgstr "Atores/Atrizes (filmes)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31675"
+msgid "Actors/Actresses (TV Shows)"
+msgstr "Atores/Atrizes (Espectáculos de TV)"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31676"
+msgid "Addons"
+msgstr "Compostos"
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31677"
+msgid "Anime"
+msgstr "Anime"
+
+#: /xml/Includes_MediaMenu.xml
+msgctxt "#31678"
+msgid "Brightness"
+msgstr "Brilho"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31679"
+msgid "CHANGELOG:"
+msgstr "MUDANÇA:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31680"
+msgid "Choose background brightness"
+msgstr "Escolher o brilho do fundo"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31681"
+msgid "Choose default background"
+msgstr "Escolher o fundo padrão"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31682"
+msgid "Choose fanart brightness"
+msgstr "Escolha o brilho da fanart"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31683"
+msgid "Clear MDbList API Key"
+msgstr "Limpar a chave da API MDbList"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31684"
+msgid "Clear ratings cache"
+msgstr "Limpar cache de classificações"
+
+#: /xml/Custom_1121_SearchResults.xml, /xml/SkinSettings.xml
+msgctxt "#31685"
+msgid "Clear search history"
+msgstr "Limpar o hist?rico de pesquisa"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31686"
+msgid "Collections"
+msgstr "Colecções"
+
+#: /xml/DialogContextMenu.xml
+msgctxt "#31687"
+msgid "Context menu"
+msgstr "Menu de contexto"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31688"
+msgid "Default home screen search icon behavior"
+msgstr "Comportamento padrão do ícone de pesquisa na tela inicial"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31689"
+msgid "Default power button behavior"
+msgstr "Comportamento padrão do botão de alimentação"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31690"
+msgid "Disable color studio logos"
+msgstr "Desactivar os logótipos do estúdio de cores"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31691"
+msgid "Enable alternate InfoPanel"
+msgstr "Activar o Painel de Informações Alternativo"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31692"
+msgid "Enable focus animations"
+msgstr "Habilitar animações de foco"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31693"
+msgid "Enable icon silhouettes for category widgets"
+msgstr "Habilitar silhuetas de ícones para widgets de categoria"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31694"
+msgid "Enable one-click trailers (long press play/pause button or 't' key on keyboard)"
+msgstr "Activar os reboques com um clique (botão de reprodução/pausa ou tecla 't' no teclado)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31695"
+msgid "Enable ratings for homescreen InfoPanel"
+msgstr "Activar as avaliações do Painel de Informações do ecrã inicial"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31696"
+msgid "Enable ratings for widget labels"
+msgstr "Activar as classificações para as legendas dos elementos"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31697"
+msgid "Enable search results window"
+msgstr "Activar a janela de resultados da pesquisa"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31698"
+msgid "Enter MDbList API Key"
+msgstr "Digite a chave da API MDbList"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31699"
+msgid "Explore your past searches on the left or click the search icon to initiate a new search."
+msgstr "Explore suas pesquisas passadas à esquerda ou clique no ícone de pesquisa para iniciar uma nova pesquisa."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31700"
+msgid "Extra info"
+msgstr "Informação extra"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31701"
+msgid "FENtastic Setup"
+msgstr "Configuração FENtástica"
+
+#: /xml/SettingsSystemInfo.xml
+msgctxt "#31702"
+msgid "Git:"
+msgstr "Git:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31703"
+msgid "IMDb (Main)"
+msgstr "IMDb (Main)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31704"
+msgid "IMDb (Popular)"
+msgstr "IMDb (Popular)"
+
+#: /xml/Settings.xml
+msgctxt "#31705"
+msgid "LibreELEC"
+msgstr "LibreELEC"
+
+#: /xml/Home.xml
+msgctxt "#31706"
+msgid "Live TV"
+msgstr "TV ao vivo"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31707"
+msgid "Metacritic"
+msgstr "Metacrítico"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31708"
+msgid "Movie Collections"
+msgstr "Coleções de filmes"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31709"
+msgid "Movies"
+msgstr "Filmes"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31710"
+msgid "Navigate to skin settings to set movie/tvshow main menu items and widgets"
+msgstr "Navegue até as configurações da pele para definir os itens e widgets principais do menu filme/tvshow"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31711"
+msgid "OK"
+msgstr "Está bem"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31712"
+msgid "Options"
+msgstr "Opções"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31713"
+msgid "Ratings/Trailers"
+msgstr "Notações/Reboques"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31714"
+msgid "Recent searches"
+msgstr "Pesquisas recentes"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31715"
+msgid "Remake menus and widgets"
+msgstr "Refazer menus e widgets"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31716"
+msgid "Restore default background"
+msgstr "Restaurar o fundo padrão"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31717"
+msgid "Rotten Tomatoes (Audience)"
+msgstr "Tomates podres (Audiência)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31718"
+msgid "Rotten Tomatoes (Critic)"
+msgstr "Tomates podres (Crítico)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31719"
+msgid "Search"
+msgstr "Pesquisar"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31720"
+msgid "Search provider:"
+msgstr "Fornecedor de pesquisa:"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31721"
+msgid "Search results for:"
+msgstr "Resultados da pesquisa para:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31722"
+msgid "Set Search Provider"
+msgstr "Definir fornecedor de pesquisa"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31723"
+msgid "Set main menu path"
+msgstr "Definir o caminho do menu principal"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31724"
+msgid "Set stacked widget load delay in milliseconds (1000ms = 1 second)"
+msgstr "Definir o atraso de carga do elemento empilhado em milissegundos (1000ms = 1 segundo)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31725"
+msgid "Set widgets"
+msgstr "Definir widgets"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31726"
+msgid "Show countdown timer for stacked widget load delay"
+msgstr "Mostrar o temporizador da contagem regressiva para o atraso de carga do elemento empilhado"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31727"
+msgid "Show raindrop background"
+msgstr "Mostrar fundo da gota de chuva"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31728"
+msgid "Show touch buttons"
+msgstr "Mostrar os botões de toque"
+
+#: /xml/Settings.xml
+msgctxt "#31729"
+msgid "Skin settings"
+msgstr "Configuração da pele"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31730"
+msgid "Switch Search Provider"
+msgstr "Alterar fornecedor de pesquisa"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31731"
+msgid "TMDb"
+msgstr "DTMb"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31732"
+msgid "TRAKT Lists"
+msgstr "Listas TRAKT"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31733"
+msgid "TRAKT Lists (Movies)"
+msgstr "Listas TRAKT (Filmes)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31734"
+msgid "TRAKT Lists (TV Shows)"
+msgstr "Listas TRAKT (Espectáculos de TV)"
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31735"
+msgid "TV Shows"
+msgstr "Programas de TV"
+
+#: /xml/View_51_Poster.xml, /xml/View_54_InfoWall.xml, /xml/View_56_WideInfoWall.xml
+msgctxt "#31737"
+msgid "Watched"
+msgstr "Observado"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31738"
+msgid "YouTube"
+msgstr "YouTube"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31739"
+msgid "[B]Setup Guide[/B]"
+msgstr "[B]Guia de Configuração[/B]"

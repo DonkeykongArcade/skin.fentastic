@@ -743,11 +743,9 @@ msgstr "Система"
 #~ msgctxt "#31137"
 #~ msgid "PVR info"
 #~ msgstr "Відомості PVR"
-
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "Відомості про програвач"
-
 msgctxt "#31612"
 msgid "Choose whether the power button quits Kodi immediately or opens the shutdown menu."
 msgstr "Виберіть, чи кнопка живлення має негайно закривати Kodi, чи відкривати меню вимкнення."
@@ -987,3 +985,333 @@ msgstr "Перемістити фокус телегіда на поточний
 msgctxt "#31671"
 msgid "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."
 msgstr "Увімкнено відкриття телереклами або комутації каналів переходить фокус до поточного часу."
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31673"
+msgid "Actors/Actresses"
+msgstr "Актори/Актреси"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31674"
+msgid "Actors/Actresses (Movies)"
+msgstr "Актори/Актреси (Movies)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31675"
+msgid "Actors/Actresses (TV Shows)"
+msgstr "Актори/Актреси (ТВ-шоу)"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31676"
+msgid "Addons"
+msgstr "Довідники"
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31677"
+msgid "Anime"
+msgstr "Anime"
+
+#: /xml/Includes_MediaMenu.xml
+msgctxt "#31678"
+msgid "Brightness"
+msgstr "Яскравість"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31679"
+msgid "CHANGELOG:"
+msgstr "КАНЖЕЛОГ:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31680"
+msgid "Choose background brightness"
+msgstr "Виберіть яскравість фону"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31681"
+msgid "Choose default background"
+msgstr "Виберіть фон за замовчуванням"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31682"
+msgid "Choose fanart brightness"
+msgstr "Виберіть вентилятор яскравість"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31683"
+msgid "Clear MDbList API Key"
+msgstr "Очистити MDbList API ключ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31684"
+msgid "Clear ratings cache"
+msgstr "Очистити рейтинги кешу"
+
+#: /xml/Custom_1121_SearchResults.xml, /xml/SkinSettings.xml
+msgctxt "#31685"
+msgid "Clear search history"
+msgstr "???????? ??????? ??????"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31686"
+msgid "Collections"
+msgstr "Колекції"
+
+#: /xml/DialogContextMenu.xml
+msgctxt "#31687"
+msgid "Context menu"
+msgstr "Меню сайту"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31688"
+msgid "Default home screen search icon behavior"
+msgstr "Категорія Виберіть категорію Animals Architecture Art Cars Celebrities Funny Girls Nature People Sports"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31689"
+msgid "Default power button behavior"
+msgstr "Поведінка кнопки за замовчуванням"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31690"
+msgid "Disable color studio logos"
+msgstr "Вимкнути логотипи студії"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31691"
+msgid "Enable alternate InfoPanel"
+msgstr "Увімкнути альтернативну InfoPanel"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31692"
+msgid "Enable focus animations"
+msgstr "Увімкнути фокус анімації"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31693"
+msgid "Enable icon silhouettes for category widgets"
+msgstr "Увімкнути іконку силуети для категорії віджети"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31694"
+msgid "Enable one-click trailers (long press play/pause button or 't' key on keyboard)"
+msgstr "Увімкніть один клік причепів (довга кнопка відтворення / паузи або клавішу 't' на клавіатурі)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31695"
+msgid "Enable ratings for homescreen InfoPanel"
+msgstr "Увімкнути рейтинги для домашнього екрана InfoPanel"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31696"
+msgid "Enable ratings for widget labels"
+msgstr "Увімкнути рейтинги для етикеток віджету"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31697"
+msgid "Enable search results window"
+msgstr "Увімкнути вікно результатів пошуку"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31698"
+msgid "Enter MDbList API Key"
+msgstr "Введіть ключ API MDbList"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31699"
+msgid "Explore your past searches on the left or click the search icon to initiate a new search."
+msgstr "Вивчіть останні пошуки зліва або натисніть піктограму пошуку, щоб ініціювати новий пошук."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31700"
+msgid "Extra info"
+msgstr "Додаткова інформація"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31701"
+msgid "FENtastic Setup"
+msgstr "FENtastic Настроювання"
+
+#: /xml/SettingsSystemInfo.xml
+msgctxt "#31702"
+msgid "Git:"
+msgstr "Гість:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31703"
+msgid "IMDb (Main)"
+msgstr "Українська"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31704"
+msgid "IMDb (Popular)"
+msgstr "м. Львів,"
+
+#: /xml/Settings.xml
+msgctxt "#31705"
+msgid "LibreELEC"
+msgstr "Прошивка"
+
+#: /xml/Home.xml
+msgctxt "#31706"
+msgid "Live TV"
+msgstr "Телевізор"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31707"
+msgid "Metacritic"
+msgstr "Метакритика"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31708"
+msgid "Movie Collections"
+msgstr "Колекція фільмів"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31709"
+msgid "Movies"
+msgstr "Фільми"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31710"
+msgid "Navigate to skin settings to set movie/tvshow main menu items and widgets"
+msgstr "Navigate до налаштувань шкіри, щоб встановити елементи меню та віджети"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31711"
+msgid "OK"
+msgstr "Зареєструватися"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31712"
+msgid "Options"
+msgstr "Варіанти"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31713"
+msgid "Ratings/Trailers"
+msgstr "Рейтинги/Трейлери"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31714"
+msgid "Recent searches"
+msgstr "Останні пошуки"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31715"
+msgid "Remake menus and widgets"
+msgstr "Remake меню та віджети"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31716"
+msgid "Restore default background"
+msgstr "Відновлення фону за замовчуванням"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31717"
+msgid "Rotten Tomatoes (Audience)"
+msgstr "Ротен Томати (аудит)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31718"
+msgid "Rotten Tomatoes (Critic)"
+msgstr "Ротен Томати (Критика)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31719"
+msgid "Search"
+msgstr "Пошук"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31720"
+msgid "Search provider:"
+msgstr "Пошук провайдера:"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31721"
+msgid "Search results for:"
+msgstr "Результати пошуку:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31722"
+msgid "Set Search Provider"
+msgstr "??????????? ????????????? ??????"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31723"
+msgid "Set main menu path"
+msgstr "Встановити основний шлях меню"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31724"
+msgid "Set stacked widget load delay in milliseconds (1000ms = 1 second)"
+msgstr "Встановлюємо затримку навантаження віджету в мілісекундах (1000ms = 1 другий)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31725"
+msgid "Set widgets"
+msgstr "Комплект віджетів"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31726"
+msgid "Show countdown timer for stacked widget load delay"
+msgstr "Показати таймер відліку часу для затримки відстеженого завантаження віджету"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31727"
+msgid "Show raindrop background"
+msgstr "Показати дощовий фон"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31728"
+msgid "Show touch buttons"
+msgstr "Показати сенсорні кнопки"
+
+#: /xml/Settings.xml
+msgctxt "#31729"
+msgid "Skin settings"
+msgstr "Параметри шкіри"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31730"
+msgid "Switch Search Provider"
+msgstr "??????? ????????????? ??????"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31731"
+msgid "TMDb"
+msgstr "ТМДБ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31732"
+msgid "TRAKT Lists"
+msgstr "Списки TRAKT"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31733"
+msgid "TRAKT Lists (Movies)"
+msgstr "Списки TRAKT (Movies)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31734"
+msgid "TRAKT Lists (TV Shows)"
+msgstr "Списки TRAKT (Телеканали)"
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31735"
+msgid "TV Shows"
+msgstr "ТВ-шоу"
+
+#: /xml/View_51_Poster.xml, /xml/View_54_InfoWall.xml, /xml/View_56_WideInfoWall.xml
+msgctxt "#31737"
+msgid "Watched"
+msgstr "Дивитися"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31738"
+msgid "YouTube"
+msgstr "Веб-сайт"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31739"
+msgid "[B]Setup Guide[/B]"
+msgstr "[B]Керівництво налаштування[/B]"

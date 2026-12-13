@@ -743,11 +743,9 @@ msgstr "Systeem"
 #~ msgctxt "#31137"
 #~ msgid "PVR info"
 #~ msgstr "PVR info"
-
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "Voortgangsinfo speler"
-
 msgctxt "#31612"
 msgid "Choose whether the power button quits Kodi immediately or opens the shutdown menu."
 msgstr "Kies of de aan-uitknop Kodi direct afsluit of het afsluitmenu opent."
@@ -987,3 +985,333 @@ msgstr "Stel de tv-gids scherp op de huidige tijd."
 msgctxt "#31671"
 msgid "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."
 msgstr "Wanneer ingeschakeld, verplaatst het openen van de tv-gids of het schakelen van kanaalgroepen de gidsfocus naar de huidige tijd."
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31673"
+msgid "Actors/Actresses"
+msgstr "Acteurs/Actrices"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31674"
+msgid "Actors/Actresses (Movies)"
+msgstr "Acteurs/Actrices (Movies)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31675"
+msgid "Actors/Actresses (TV Shows)"
+msgstr "Acteurs/Actresses (TV Shows)"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31676"
+msgid "Addons"
+msgstr "Addons"
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31677"
+msgid "Anime"
+msgstr "Anime"
+
+#: /xml/Includes_MediaMenu.xml
+msgctxt "#31678"
+msgid "Brightness"
+msgstr "Helderheid"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31679"
+msgid "CHANGELOG:"
+msgstr "VERANDERING:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31680"
+msgid "Choose background brightness"
+msgstr "Achtergrondhelderheid kiezen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31681"
+msgid "Choose default background"
+msgstr "Kies standaardachtergrond"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31682"
+msgid "Choose fanart brightness"
+msgstr "Fanart-helderheid kiezen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31683"
+msgid "Clear MDbList API Key"
+msgstr "MDbList API-sleutel wissen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31684"
+msgid "Clear ratings cache"
+msgstr "Ratingcache wissen"
+
+#: /xml/Custom_1121_SearchResults.xml, /xml/SkinSettings.xml
+msgctxt "#31685"
+msgid "Clear search history"
+msgstr "Zoekgeschiedenis wissen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31686"
+msgid "Collections"
+msgstr "Verzamelingen"
+
+#: /xml/DialogContextMenu.xml
+msgctxt "#31687"
+msgid "Context menu"
+msgstr "Contextmenu"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31688"
+msgid "Default home screen search icon behavior"
+msgstr "Standaard startscherm zoeken pictogramgedrag"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31689"
+msgid "Default power button behavior"
+msgstr "Standaard gedrag van de voedingsknop"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31690"
+msgid "Disable color studio logos"
+msgstr "Kleurenstudio-logo's uitschakelen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31691"
+msgid "Enable alternate InfoPanel"
+msgstr "Alternerende infoPanel inschakelen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31692"
+msgid "Enable focus animations"
+msgstr "Focusanimaties inschakelen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31693"
+msgid "Enable icon silhouettes for category widgets"
+msgstr "Pictogramsilhouetten voor categorie-widgets inschakelen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31694"
+msgid "Enable one-click trailers (long press play/pause button or 't' key on keyboard)"
+msgstr "Eén-klik trailers inschakelen (lange druk op afspelen/pauzeknop of 't'-toets op toetsenbord)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31695"
+msgid "Enable ratings for homescreen InfoPanel"
+msgstr "Waarderingen voor homescreen InfoPanel inschakelen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31696"
+msgid "Enable ratings for widget labels"
+msgstr "Waarderingen voor widgetlabels inschakelen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31697"
+msgid "Enable search results window"
+msgstr "Zoekresultatenvenster inschakelen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31698"
+msgid "Enter MDbList API Key"
+msgstr "Voer MDbList API Key in"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31699"
+msgid "Explore your past searches on the left or click the search icon to initiate a new search."
+msgstr "Verken uw eerdere zoekopdrachten aan de linkerkant of klik op het zoekpictogram om een nieuwe zoekopdracht te starten."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31700"
+msgid "Extra info"
+msgstr "Extra informatie"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31701"
+msgid "FENtastic Setup"
+msgstr "FENtastic Setup"
+
+#: /xml/SettingsSystemInfo.xml
+msgctxt "#31702"
+msgid "Git:"
+msgstr "Git:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31703"
+msgid "IMDb (Main)"
+msgstr "IMDb (Main)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31704"
+msgid "IMDb (Popular)"
+msgstr "IMDb (populair)"
+
+#: /xml/Settings.xml
+msgctxt "#31705"
+msgid "LibreELEC"
+msgstr "LibreELEC"
+
+#: /xml/Home.xml
+msgctxt "#31706"
+msgid "Live TV"
+msgstr "Live TV"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31707"
+msgid "Metacritic"
+msgstr "Metacritic"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31708"
+msgid "Movie Collections"
+msgstr "Filmcollecties"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31709"
+msgid "Movies"
+msgstr "Films"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31710"
+msgid "Navigate to skin settings to set movie/tvshow main menu items and widgets"
+msgstr "Navigeer naar huidinstellingen om de hoofdmenu-items en widgets van film/tvshow in te stellen"
+
+#: /xml/Custom_1116_StartHelp.xml
+msgctxt "#31711"
+msgid "OK"
+msgstr "OK"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31712"
+msgid "Options"
+msgstr "Opties"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31713"
+msgid "Ratings/Trailers"
+msgstr "Waarderingen/aanhangers"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31714"
+msgid "Recent searches"
+msgstr "Recente zoekopdrachten"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31715"
+msgid "Remake menus and widgets"
+msgstr "Menu's en widgets opnieuw maken"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31716"
+msgid "Restore default background"
+msgstr "Standaardachtergrond herstellen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31717"
+msgid "Rotten Tomatoes (Audience)"
+msgstr "Rotte tomaten (publiek)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31718"
+msgid "Rotten Tomatoes (Critic)"
+msgstr "Rotte tomaten (Kritisch)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31719"
+msgid "Search"
+msgstr "Zoeken"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31720"
+msgid "Search provider:"
+msgstr "Zoekmachine:"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31721"
+msgid "Search results for:"
+msgstr "Zoekresultaten voor:"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31722"
+msgid "Set Search Provider"
+msgstr "Zoekprovider instellen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31723"
+msgid "Set main menu path"
+msgstr "Hoofdmenupad instellen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31724"
+msgid "Set stacked widget load delay in milliseconds (1000ms = 1 second)"
+msgstr "Stel gestapelde widget vertraging in milliseconden in (1000ms = 1 seconde)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31725"
+msgid "Set widgets"
+msgstr "Eigenschappen instellen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31726"
+msgid "Show countdown timer for stacked widget load delay"
+msgstr "Afteltijd tonen voor gestapelde widgetlastvertraging"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31727"
+msgid "Show raindrop background"
+msgstr "Achtergrond van regendruppel tonen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31728"
+msgid "Show touch buttons"
+msgstr "Drukknoppen tonen"
+
+#: /xml/Settings.xml
+msgctxt "#31729"
+msgid "Skin settings"
+msgstr "Huidinstellingen"
+
+#: /xml/Custom_1121_SearchResults.xml
+msgctxt "#31730"
+msgid "Switch Search Provider"
+msgstr "Zoekprovider wisselen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31731"
+msgid "TMDb"
+msgstr "TMDb"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31732"
+msgid "TRAKT Lists"
+msgstr "TRAKT-lijsten"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31733"
+msgid "TRAKT Lists (Movies)"
+msgstr "TRAKT Lists (Movies)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31734"
+msgid "TRAKT Lists (TV Shows)"
+msgstr "TRAKT-lijsten (TV-shows)"
+
+#: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
+msgctxt "#31735"
+msgid "TV Shows"
+msgstr "TV toont"
+
+#: /xml/View_51_Poster.xml, /xml/View_54_InfoWall.xml, /xml/View_56_WideInfoWall.xml
+msgctxt "#31737"
+msgid "Watched"
+msgstr "Bekeken"
+
+#: /xml/Custom_1107_SearchDialog.xml
+msgctxt "#31738"
+msgid "YouTube"
+msgstr "YouTube"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31739"
+msgid "[B]Setup Guide[/B]"
+msgstr "[B]Hulplijn instellen[/B]"

@@ -31,7 +31,7 @@
 				<ondown>610</ondown>
 				<visible>Container(9000).HasFocus(1)</visible>
 				<control type="button" id="624">
-					<label>Remake menus and widgets</label>
+					<label>$LOCALIZE[31715]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=remake_all_cpaths)</onclick>
 				</control>
@@ -43,13 +43,13 @@
 					<onclick>Skin.ToggleSetting(HomeMenuNoMoviesButton)</onclick>
 				</control>
 				<control type="button" id="6241">
-					<label>   - Set main menu path</label>
+					<label>   - $LOCALIZE[31723]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=manage_main_menu_path&amp;cpath_setting=movie.main_menu)</onclick>
 					<visible>!Skin.HasSetting(HomeMenuNoMoviesButton)</visible>
 				</control>
 				<control type="button" id="6242">
-					<label>   - Set widgets</label>
+					<label>   - $LOCALIZE[31725]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=manage_widgets&amp;cpath_setting=movie.widget)</onclick>
 					<visible>!Skin.HasSetting(HomeMenuNoMoviesButton)</visible>
@@ -62,13 +62,13 @@
 					<onclick>Skin.ToggleSetting(HomeMenuNoTVShowsButton)</onclick>
 				</control>
 				<control type="button" id="6250">
-					<label>   - Set main menu path</label>
+					<label>   - $LOCALIZE[31723]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=manage_main_menu_path&amp;cpath_setting=tvshow.main_menu)</onclick>
 					<visible>!Skin.HasSetting(HomeMenuNoTVShowsButton)</visible>
 				</control>
 				<control type="button" id="6251">
-					<label>   - Set widgets</label>
+					<label>   - $LOCALIZE[31725]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=manage_widgets&amp;cpath_setting=tvshow.widget)</onclick>
 					<visible>!Skin.HasSetting(HomeMenuNoTVShowsButton)</visible>
@@ -81,13 +81,13 @@
 					<onclick>Skin.ToggleSetting(HomeMenuNoCustom1Button)</onclick>
 				</control>
 				<control type="button" id="6260">
-					<label>   - Set main menu path</label>
+					<label>   - $LOCALIZE[31723]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=manage_main_menu_path&amp;cpath_setting=custom1.main_menu)</onclick>
 					<visible>!Skin.HasSetting(HomeMenuNoCustom1Button)</visible>
 				</control>
 				<control type="button" id="6261">
-					<label>   - Set widgets</label>
+					<label>   - $LOCALIZE[31725]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=manage_widgets&amp;cpath_setting=custom1.widget)</onclick>
 					<visible>!Skin.HasSetting(HomeMenuNoCustom1Button)</visible>
@@ -100,13 +100,13 @@
 					<onclick>Skin.ToggleSetting(HomeMenuNoCustom2Button)</onclick>
 				</control>
 				<control type="button" id="6270">
-					<label>   - Set main menu path</label>
+					<label>   - $LOCALIZE[31723]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=manage_main_menu_path&amp;cpath_setting=custom2.main_menu)</onclick>
 					<visible>!Skin.HasSetting(HomeMenuNoCustom2Button)</visible>
 				</control>
 				<control type="button" id="6271">
-					<label>   - Set widgets</label>
+					<label>   - $LOCALIZE[31725]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=manage_widgets&amp;cpath_setting=custom2.widget)</onclick>
 					<visible>!Skin.HasSetting(HomeMenuNoCustom2Button)</visible>
@@ -119,13 +119,13 @@
 					<onclick>Skin.ToggleSetting(HomeMenuNoCustom3Button)</onclick>
 				</control>
 				<control type="button" id="6280">
-					<label>   - Set main menu path</label>
+					<label>   - $LOCALIZE[31723]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=manage_main_menu_path&amp;cpath_setting=custom3.main_menu)</onclick>
 					<visible>!Skin.HasSetting(HomeMenuNoCustom3Button)</visible>
 				</control>
 				<control type="button" id="6281">
-					<label>   - Set widgets</label>
+					<label>   - $LOCALIZE[31725]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=manage_widgets&amp;cpath_setting=custom3.widget)</onclick>
 					<visible>!Skin.HasSetting(HomeMenuNoCustom3Button)</visible>
@@ -222,7 +222,7 @@
 				<visible>Container(9000).HasFocus(2)</visible>
 				<!-- POWER BUTTON BEHAVIOR -->
 				<control type="button" id="63701">
-					<label>Default power button behavior</label>
+					<label>$LOCALIZE[31689]</label>
 					<label2>$VAR[OneClickCloseVar]</label2>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(OneClickClose)</onclick>
@@ -230,49 +230,49 @@
 				</control>
 				<!-- ALTERNATE INFOPANEL -->
 				<control type="radiobutton" id="63702">
-					<label>Enable alternate InfoPanel</label>
+					<label>$LOCALIZE[31691]</label>
 					<include>DefaultSettingButton</include>
 					<selected>Skin.HasSetting(Enable.AlternateInfo)</selected>
 					<onclick>Skin.ToggleSetting(Enable.AlternateInfo)</onclick>
 				</control>
 				<!-- RAINDROP BACKGROUND -->
 				<control type="radiobutton" id="63703">
-					<label>Show raindrop background</label>
+					<label>$LOCALIZE[31727]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(HideRainDrops)</onclick>
 					<selected>Skin.HasSetting(HideRainDrops)</selected>
 				</control>
 				<!-- STACKED WIDGET DELAY -->
 				<control type="button" id="63704">
-					<label>Set stacked widget load delay in milliseconds (1000ms = 1 second)</label>
+					<label>$LOCALIZE[31724]</label>
 					<label2>$INFO[Skin.String(category_widget_delay),, milliseconds]</label2>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.SetNumeric(category_widget_delay)</onclick>
 				</control>
 				<!-- COUNTDOWN TIMER -->
 				<control type="radiobutton" id="63705">
-					<label>Show countdown timer for stacked widget load delay</label>
+					<label>$LOCALIZE[31726]</label>
 					<include>DefaultSettingButton</include>
 					<selected>Skin.HasSetting(category_widget_display_delay)</selected>
 					<onclick>Skin.ToggleSetting(category_widget_display_delay)</onclick>
 				</control>
 				<!-- FOCUS ANIMATIONS -->
 				<control type="radiobutton" id="63706">
-					<label>Enable focus animations</label>
+					<label>$LOCALIZE[31692]</label>
 					<include>DefaultSettingButton</include>
 					<selected>!Skin.HasSetting(NoFocusAnimations)</selected>
 					<onclick>Skin.ToggleSetting(NoFocusAnimations)</onclick>
 				</control>
 				<!-- ICON SILHOUETTES -->
 				<control type="radiobutton" id="63707">
-					<label>Enable icon silhouettes for category widgets</label>
+					<label>$LOCALIZE[31693]</label>
 					<include>DefaultSettingButton</include>
 					<selected>!Skin.HasSetting(NoIconSilhouettes)</selected>
 					<onclick>Skin.ToggleSetting(NoIconSilhouettes)</onclick>
 				</control>
 				<!-- STUDIO LOGOS -->
 				<control type="radiobutton" id="63708">
-					<label>Disable color studio logos</label>
+					<label>$LOCALIZE[31690]</label>
 					<include>DefaultSettingButton</include>
 					<onclick condition="!System.HasAddon(resource.images.studios.coloured)">InstallAddon(resource.images.studios.coloured)</onclick>
 					<onclick>Skin.ToggleSetting(Disable.ColorStudio)</onclick>
@@ -293,19 +293,19 @@
 				<visible>Container(9000).HasFocus(3)</visible>
 				<!-- SEARCH OPTIONS -->
 				<control type="button" id="64700">
-					<label>Set Search Provider</label>
+					<label>$LOCALIZE[31722]</label>
 					<label2>$VAR[CurrentSearchProviderVar]</label2>
 					<include>DefaultSettingButton</include>
 					<onclick>$VAR[CurrentSearchProviderToggleVar]</onclick>
 				</control>
 				<control type="radiobutton" id="64701">
-					<label>Enable search results window</label>
+					<label>$LOCALIZE[31697]</label>
 					<include>DefaultSettingButton</include>
 					<selected>!Skin.HasSetting(NoSearchResultsWindow)</selected>
 					<onclick>Skin.ToggleSetting(NoSearchResultsWindow)</onclick>
 				</control>
 				<control type="button" id="64702">
-					<label>Default home screen search icon behavior</label>
+					<label>$LOCALIZE[31688]</label>
 					<label2>$VAR[DefaultSearchWindowBehaviorVar]</label2>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(DefaultSearchWindowBehavior)</onclick>
@@ -320,7 +320,7 @@
 					<visible>!Skin.HasSetting(NoSearchResultsWindow)</visible>
 				</control>
 				<control type="radiobutton" id="64704">
-					<label>   - TV Shows</label>
+					<label>   - $LOCALIZE[31735]</label>
 					<!-- <label>   - $LOCALIZE[20343]</label> -->
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(HideTVShowResults)</onclick>
@@ -328,7 +328,7 @@
 					<visible>!Skin.HasSetting(NoSearchResultsWindow)</visible>
 				</control>				
 				<control type="radiobutton" id="6470">
-					<label>   - Anime</label>
+					<label>   - $LOCALIZE[31677]</label>
 					<!-- <label>   - $LOCALIZE[20343]</label> -->
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(HideAnimeResults)</onclick>
@@ -336,28 +336,28 @@
 					<visible>!Skin.HasSetting(NoSearchResultsWindow)</visible>
 				</control>
 				<control type="radiobutton" id="64705">
-					<label>   - Collections</label>
+					<label>   - $LOCALIZE[31686]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(HideCollectionsResults)</onclick>
 					<selected>!Skin.HasSetting(HideCollectionsResults)</selected>
 					<visible>!Skin.HasSetting(NoSearchResultsWindow) + [String.IsEqual(Skin.String(current_search_provider),0) | String.IsEqual(Skin.String(current_search_provider),3)]</visible>
 				</control>
 				<control type="radiobutton" id="64706">
-					<label>   - Actors/Actresses</label>
+					<label>   - $LOCALIZE[31673]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(HidePeopleResults)</onclick>
 					<selected>!Skin.HasSetting(HidePeopleResults)</selected>
 					<visible>!Skin.HasSetting(NoSearchResultsWindow) + [String.IsEqual(Skin.String(current_search_provider),0) | String.IsEqual(Skin.String(current_search_provider),1) | String.IsEqual(Skin.String(current_search_provider),3)]</visible>
 				</control>
 				<control type="radiobutton" id="64707">
-					<label>   - Actors/Actresses (Movies)</label>
+					<label>   - $LOCALIZE[31674]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(HideUmbrellaPeopleMovieResults)</onclick>
 					<selected>!Skin.HasSetting(HideUmbrellaPeopleMovieResults)</selected>
 					<visible>!Skin.HasSetting(NoSearchResultsWindow) + String.IsEqual(Skin.String(current_search_provider),2)</visible>
 				</control>
 				<control type="radiobutton" id="64708">
-					<label>   - Actors/Actresses (TV Shows)</label>
+					<label>   - $LOCALIZE[31675]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(HideUmbrellaPeopleTVResults)</onclick>
 					<selected>!Skin.HasSetting(HideUmbrellaPeopleTVResults)</selected>
@@ -378,28 +378,28 @@
 					<visible>!Skin.HasSetting(NoSearchResultsWindow) + [String.IsEqual(Skin.String(current_search_provider),0) | String.IsEqual(Skin.String(current_search_provider),1) | String.IsEqual(Skin.String(current_search_provider),3)]</visible>
 				</control>
 				<control type="radiobutton" id="64711">
-					<label>   - TRAKT Lists</label>
+					<label>   - $LOCALIZE[31732]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(HideTraktResults)</onclick>
 					<selected>!Skin.HasSetting(HideTraktResults)</selected>
 					<visible>!Skin.HasSetting(NoSearchResultsWindow) + [String.IsEqual(Skin.String(current_search_provider),0) | String.IsEqual(Skin.String(current_search_provider),1) | String.IsEqual(Skin.String(current_search_provider),3)]</visible>
 				</control>
 				<control type="radiobutton" id="64712">
-					<label>   - TRAKT Lists (Movies)</label>
+					<label>   - $LOCALIZE[31733]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(HideUmbrellaTraktMovieResults)</onclick>
 					<selected>!Skin.HasSetting(HideUmbrellaTraktMovieResults)</selected>
 					<visible>!Skin.HasSetting(NoSearchResultsWindow) + String.IsEqual(Skin.String(current_search_provider),2)</visible>
 				</control>
 				<control type="radiobutton" id="64713">
-					<label>   - TRAKT Lists (TV Shows)</label>
+					<label>   - $LOCALIZE[31734]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(HideUmbrellaTraktTVResults)</onclick>
 					<selected>!Skin.HasSetting(HideUmbrellaTraktTVResults)</selected>
 					<visible>!Skin.HasSetting(NoSearchResultsWindow) + String.IsEqual(Skin.String(current_search_provider),2)</visible>
 				</control>
 				<control type="button" id="64714">
-					<label>Clear search history</label>
+					<label>$LOCALIZE[31685]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=remove_all_spaths)</onclick>
 					<visible>!Skin.HasSetting(NoSearchResultsWindow)</visible>
@@ -419,82 +419,82 @@
 				<visible>Container(9000).HasFocus(4)</visible>
 				<!-- RATINGS -->	
 				<control type="button" id="6480">
-					<label>Enter MDbList API Key</label>
+					<label>$LOCALIZE[31698]</label>
 					<label2>$INFO[Skin.String(mdblist_api_key)]</label2>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper, mode=set_api_key)</onclick>
 				</control>
 				<control type="radiobutton" id="64801">
-					<label>Enable one-click trailers (long press play/pause button or 't' key on keyboard)</label>
+					<label>$LOCALIZE[31694]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(Enable.OneClickTrailers)</onclick>
 					<selected>Skin.HasSetting(Enable.OneClickTrailers)</selected>
 					<visible>!String.IsEmpty(Skin.String(mdblist_api_key))</visible>
 				</control>
 				<control type="radiobutton" id="64802">
-					<label>Enable ratings for homescreen InfoPanel</label>
+					<label>$LOCALIZE[31695]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(Disable.RatingsINF)</onclick>
 					<selected>!Skin.HasSetting(Disable.RatingsINF)</selected>
 					<visible>!String.IsEmpty(Skin.String(mdblist_api_key))</visible>
 				</control>
 				<control type="radiobutton" id="64803">
-					<label>Enable ratings for widget labels</label>
+					<label>$LOCALIZE[31696]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(Disable.WidgetLabelRatings)</onclick>
 					<selected>!Skin.HasSetting(Disable.WidgetLabelRatings)</selected>
 					<visible>!String.IsEmpty(Skin.String(mdblist_api_key))</visible>
 				</control>
 				<control type="radiobutton" id="64804">
-					<label>    - Metacritic</label>
+					<label>   - $LOCALIZE[31707]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(Disable.MetacriticRating)</onclick>
 					<selected>!Skin.HasSetting(Disable.MetacriticRating)</selected>
 					<visible>!String.IsEmpty(Skin.String(mdblist_api_key))</visible>
 				</control>
 				<control type="radiobutton" id="64805">
-					<label>    - Rotten Tomatoes (Critic)</label>
+					<label>   - $LOCALIZE[31718]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(Disable.RTCRating)</onclick>
 					<selected>!Skin.HasSetting(Disable.RTCRating)</selected>
 					<visible>!String.IsEmpty(Skin.String(mdblist_api_key))</visible>
 				</control>
 				<control type="radiobutton" id="64806">
-					<label>    - Rotten Tomatoes (Audience)</label>
+					<label>   - $LOCALIZE[31717]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(Disable.RTARating)</onclick>
 					<selected>!Skin.HasSetting(Disable.RTARating)</selected>
 					<visible>!String.IsEmpty(Skin.String(mdblist_api_key))</visible>
 				</control>
 				<control type="radiobutton" id="64807">
-					<label>    - IMDb (Main)</label>
+					<label>   - $LOCALIZE[31703]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(Disable.IMDbRating)</onclick>
 					<selected>!Skin.HasSetting(Disable.IMDbRating)</selected>
 					<visible>!String.IsEmpty(Skin.String(mdblist_api_key))</visible>
 				</control>
 				<control type="radiobutton" id="64808">
-					<label>    - IMDb (Popular)</label>
+					<label>   - $LOCALIZE[31704]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(Disable.IMDbPopularRating)</onclick>
 					<selected>!Skin.HasSetting(Disable.IMDbPopularRating)</selected>
 					<visible>!String.IsEmpty(Skin.String(mdblist_api_key))</visible>
 				</control>
 				<control type="radiobutton" id="64809">
-					<label>    - TMDb</label>
+					<label>   - $LOCALIZE[31731]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(Disable.TMDbRating)</onclick>
 					<selected>!Skin.HasSetting(Disable.TMDbRating)</selected>
 					<visible>!String.IsEmpty(Skin.String(mdblist_api_key))</visible>
 				</control>
 				<control type="button" id="64810">
-					<label>Clear MDbList API Key</label>
+					<label>$LOCALIZE[31683]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.SetString(mdblist_api_key,)</onclick>
 					<visible>!String.IsEmpty(Skin.String(mdblist_api_key))</visible>
 				</control>
 				<control type="button" id="64811">
-					<label>Clear ratings cache</label>
+					<label>$LOCALIZE[31684]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper,mode=delete_all_ratings)</onclick>
 					<visible>!String.IsEmpty(Skin.String(mdblist_api_key))</visible>
@@ -531,7 +531,7 @@
 					<selected>Skin.HasSetting(touchmode)</selected>
 				</control>
 				<control type="radiobutton" id="707">
-					<label>   - Show touch buttons</label>
+					<label>   - $LOCALIZE[31728]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(HideTouchButtons)</onclick>
 					<selected>!Skin.HasSetting(HideTouchButtons)</selected>
@@ -587,19 +587,19 @@
 					<selected>!Skin.HasSetting(no_fanart)</selected>
 				</control>
 				<control type="button" id="604">
-					<label>Choose default background</label>
+					<label>$LOCALIZE[31681]</label>
 					<label2>$INFO[Skin.String(CustomBackground)]</label2>
 					<include>DefaultSettingButton</include>
 					<onclick>RunScript(script.fentastic.helper, mode=set_image)</onclick>
 				</control>
 				<control type="button" id="605">
-					<label>   - Restore default background</label>
+					<label>   - $LOCALIZE[31716]</label>
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.Reset(CustomBackground)</onclick>
 					<visible>!String.IsEmpty(Skin.String(CustomBackground))</visible>
 				</control>
 				<control type="button" id="606">
-					<label>Choose background brightness</label>
+					<label>$LOCALIZE[31680]</label>
 					<label2>$INFO[Skin.String(DefaultBackgroundBrightness)]</label2>
 					<include>DefaultSettingButton</include>
 					<onclick condition="String.IsEqual(Skin.String(DefaultBackgroundBrightness),High)">Skin.SetString(DefaultBackgroundBrightness,Medium)</onclick>
@@ -608,7 +608,7 @@
 					<onclick condition="String.IsEqual(Skin.String(DefaultBackgroundBrightness),Highest)">Skin.SetString(DefaultBackgroundBrightness,High)</onclick>
 				</control>
 				<control type="button" id="607">
-					<label>Choose fanart brightness</label>
+					<label>$LOCALIZE[31682]</label>
 					<label2>$INFO[Skin.String(DefaultFanartBrightness)]</label2>
 					<include>DefaultSettingButton</include>
 					<onclick condition="String.IsEqual(Skin.String(DefaultFanartBrightness),High)">Skin.SetString(DefaultFanartBrightness,Medium)</onclick>
@@ -690,14 +690,14 @@
 				<visible>Container(9000).HasFocus(8)</visible>
 				<control type="button" id="6230">
 					<include>DefaultSettingButton</include>
-					<label>[B]CHANGELOG: $INFO[System.AddonTitle(skin.fentastic)][/B]</label>
+					<label>[B]$LOCALIZE[31679] $INFO[System.AddonTitle(skin.fentastic)][/B]</label>
 					<onclick>SetProperty(Changelog,True)</onclick>
-					<onclick>SetProperty(TextViewerHeader,[B]CHANGELOG: $INFO[System.AddonTitle(skin.fentastic)] v$INFO[System.AddonVersion(skin.fentastic)][/B],Home)</onclick>
+					<onclick>SetProperty(TextViewerHeader,[B]$LOCALIZE[31679] $INFO[System.AddonTitle(skin.fentastic)] v$INFO[System.AddonVersion(skin.fentastic)][/B],Home)</onclick>
 					<onclick>ActivateWindow(1119)</onclick>
 				</control>
 				<control type="button" id="6231">
 					<include>DefaultSettingButton</include>
-					<label>[B]Setup Guide[/B]</label>
+					<label>$LOCALIZE[31739]</label>
 					<onclick>SetProperty(SetupGuide,True)</onclick>
 					<onclick>SetProperty(TextViewerHeader,[B]Setup Guide[/B],Home)</onclick>
 					<onclick>ActivateWindow(1118)</onclick>
@@ -778,15 +778,15 @@
 						<onclick>noop</onclick>
 					</item>
 					<item id="2">
-						<label>Options</label>
+						<label>$LOCALIZE[31712]</label>
 						<onclick>noop</onclick>
 					</item>
 					<item id="4">
-						<label>Ratings/Trailers</label>
+						<label>$LOCALIZE[31713]</label>
 						<onclick>noop</onclick>
 					</item>
 					<item id="3">
-						<label>Search</label>
+						<label>$LOCALIZE[31719]</label>
 						<onclick>noop</onclick>
 					</item>
 					<item id="6">
@@ -798,7 +798,7 @@
 						<onclick>noop</onclick>
 					</item>
 					<item id="8">
-						<label>Extra info</label>
+						<label>$LOCALIZE[31700]</label>
 						<onclick>noop</onclick>
 					</item>
 				</content>

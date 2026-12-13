@@ -12,7 +12,7 @@
 			<include content="DialogBackgroundCommons">
 				<param name="width" value="915" />
 				<param name="height" value="380" />
-				<param name="header_label" value="FENtastic Setup" />
+				<param name="header_label" value="$LOCALIZE[31701]" />
 				<param name="header_id" value="1" />
 				<param name="diffusetexture" value="masks/landscape-502.png" />
 			</include>
@@ -21,7 +21,7 @@
 				<top>100</top>
 				<width>855</width>
 				<height>165</height>
-				<label>Navigate to skin settings to set movie/tvshow main menu items and widgets</label>
+				<label>$LOCALIZE[31710]</label>
 				<autoscroll time="3000" delay="4000" repeat="5000">true</autoscroll>
 			</control>
 			<control type="button" id="100">
@@ -29,7 +29,7 @@
 				<top>250</top>
 				<width>300</width>
 				<height>100</height>
-				<label>OK</label>
+				<label>$LOCALIZE[31711]</label>
 				<font>font25_title</font>
 				<textoffsetx>20</textoffsetx>
 				<onclick>Skin.Setbool(firsttimerun)</onclick>
