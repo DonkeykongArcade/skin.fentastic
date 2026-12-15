@@ -23,7 +23,7 @@
 				<onback>9000</onback>
 				<height>90</height>
 				<width>1350</width>
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,$PARAM[item_treshold]) | [Container($PARAM[list_id]).IsUpdating + Integer.IsEqual(Container($PARAM[list_id]).NumItems,0)]</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,$PARAM[item_treshold]) | [Container($PARAM[list_id]).IsUpdating + Integer.IsEqual(Container($PARAM[list_id]).NumItems,0)] | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<visible>$PARAM[visible]</visible>
 				<control type="grouplist">
 					<width>1350</width>
@@ -245,7 +245,7 @@
 				<onback>9000</onback>
 				<height>90</height>
 				<width>1350</width>
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,$PARAM[item_treshold]) | [Container($PARAM[list_id]).IsUpdating + Integer.IsEqual(Container($PARAM[list_id]).NumItems,0)]</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,$PARAM[item_treshold]) | [Container($PARAM[list_id]).IsUpdating + Integer.IsEqual(Container($PARAM[list_id]).NumItems,0)] | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<visible>$PARAM[visible]</visible>
 				<control type="grouplist">
 					<width>1350</width>
@@ -536,7 +536,7 @@
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>4</movement>
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<right>0</right>
 				<height>465</height>
 				<onclick condition="$PARAM[onclick_condition]">$PARAM[onclick_action]</onclick>
@@ -629,6 +629,7 @@
         <top>115</top> 
         <right>0</right>
         <height>465</height>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>4</movement>
@@ -1285,6 +1286,7 @@
 				</include>
 				<movement>3</movement>
 				<visible>$PARAM[visible]</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<itemlayout width="337" height="340">
 					<control type="group">
 						<left>70</left>
