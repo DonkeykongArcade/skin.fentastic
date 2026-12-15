@@ -752,6 +752,11 @@ msgctxt "#31611"
 msgid "System"
 msgstr "Sistem"
 
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "Kada je omogućeno, izaberite ime ili avatar profila na početnom ekranu da biste otvorili opcije profila."
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1081,3 +1086,8 @@ msgstr ""
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr ""
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "Omogući odabir profila"

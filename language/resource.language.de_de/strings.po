@@ -1048,6 +1048,11 @@ msgstr "Wenn aktiviert, verschiebt das Öffnen des Fernsehführers oder der Scha
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "Player-Informationen"
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "Wenn aktiviert, können Sie den auf dem Startbildschirm angezeigten Profilnamen oder Avatar auswählen, um die Profiloptionen zu öffnen."
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1377,3 +1382,8 @@ msgstr "YouTube"
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr "[B]Einrichtungsleitfaden[/B]"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "Profil auswählbar machen"

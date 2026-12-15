@@ -183,6 +183,11 @@
 	<include name="IconButton">
 		<param name="height">120</param>
 		<param name="visible">true</param>
+		<param name="onup">SetFocus(9000,99,absolute)</param>
+		<param name="onup_profile">noop</param>
+		<param name="onup_profile_condition">false</param>
+		<param name="onup_none">SetFocus(9000,99,absolute)</param>
+		<param name="onup_none_condition">false</param>
 		<definition>
 			<control type="radiobutton" id="$PARAM[control_id]">
 				<include>FocusBounce</include>
@@ -190,6 +195,9 @@
 				<height>$PARAM[height]</height>
 				<align>center</align>
 				<aligny>center</aligny>
+				<onup condition="$PARAM[onup_profile_condition]">$PARAM[onup_profile]</onup>
+				<onup condition="$PARAM[onup_none_condition]">$PARAM[onup_none]</onup>
+				<onup condition="!$PARAM[onup_profile_condition] + !$PARAM[onup_none_condition]">$PARAM[onup]</onup>
 				<onclick>$PARAM[onclick]</onclick>
 				<onclick>$PARAM[onclick_2]</onclick>
 				<font></font>

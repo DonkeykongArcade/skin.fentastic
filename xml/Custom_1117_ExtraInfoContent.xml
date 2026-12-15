@@ -2,6 +2,9 @@
 <includes>
   <include name="Changelog">
     <label>[B][COLOR accent_color]Version $INFO[System.AddonVersion(skin.fentastic)][/COLOR][/B]
+- Reworked Profile handling and setting
+
+[B][COLOR accent_color]Version 1.0.32[/COLOR][/B]
 - Added remove search history to search window
 - Fixed widget refresh after leaving search window
 

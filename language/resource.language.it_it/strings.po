@@ -1068,6 +1068,11 @@ msgstr ""
 "Quando abilitato, l'apertura della guida TV o dei gruppi di canali di "
 "commutazione sposta l'attenzione della guida all'ora corrente."
 
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "Quando è attiva, seleziona il nome o l’avatar del profilo nella schermata iniziale per aprire le opzioni del profilo."
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1397,3 +1402,8 @@ msgstr "YouTube"
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr "[B]Guida all'installazione[/B]"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "Rendi selezionabile il profilo"

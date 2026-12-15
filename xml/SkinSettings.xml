@@ -565,8 +565,15 @@
 				<control type="button" id="709">
 					<label>$LOCALIZE[31164]</label>
 					<include>DefaultSettingButton</include>
-					<onclick>Skin.SelectBool(31164, 31165|show_profilename, 31166|show_profileavatar, 16018|show_none)</onclick>
+					<onclick>Skin.SelectBool(31164, 31166|show_profileavatar, 31165|show_profilename, 16018|show_none)</onclick>
 					<label2>$VAR[ProfileIdentificationLabel2Var]</label2>
+				</control>
+				<control type="radiobutton" id="711">
+					<label>   - $LOCALIZE[31740]</label>
+					<include>DefaultSettingButton</include>
+					<selected>Skin.HasSetting(MakeProfileSelectable)</selected>
+					<onclick>Skin.ToggleSetting(MakeProfileSelectable)</onclick>
+					<visible>Skin.HasSetting(show_profileavatar) | Skin.HasSetting(show_profilename)</visible>
 				</control>
 			</control>
 
