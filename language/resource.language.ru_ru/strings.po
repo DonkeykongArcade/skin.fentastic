@@ -1050,6 +1050,11 @@ msgstr ""
 "При включении открытие телевизионного руководства или переключение групп "
 "каналов перемещает фокус гида в текущее время."
 
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "Если функция включена, выберите имя или аватар профиля на главном экране, чтобы открыть параметры профиля."
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1379,3 +1384,8 @@ msgstr "YouTube"
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr "[B]Руководство по установке[/B]"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "Разрешить выбор профиля"

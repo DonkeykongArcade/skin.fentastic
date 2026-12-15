@@ -8,6 +8,12 @@
 
 CRT 4:3 support for all viewtypes, including WideWall and WideInfoWall. This will allow you to use the skin on a low resolution 4:3 display without any stretching or distortion.
 
+**Version 1.0.34**
+Reworked Profile handling and setting
+![Viewtypes Widelist](resources/images/ProfileSettings.jpg)
+![Viewtypes Widelist](resources/images/ProfileAvatar.jpg)
+![Viewtypes Widelist](resources/images/ProfileOptions.jpg)
+
 **Version 1.0.33**
 
 Added remove search history to search window <br>

@@ -746,6 +746,11 @@ msgstr "Sistem"
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "Informații de procesare player"
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "Când este activată, selectează numele sau avatarul profilului afișat pe ecranul principal pentru a deschide opțiunile profilului."
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1075,3 +1080,8 @@ msgstr ""
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr ""
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "Permite selectarea profilului"

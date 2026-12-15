@@ -778,14 +778,14 @@ msgstr "Choose kind of profile identification"
 #. Label for the kind of profile identification
 #: /xml/SkinSettings.xml
 msgctxt "#31165"
-msgid "Profile name"
-msgstr "Profile name"
+msgid "Profile Avatar + Name"
+msgstr "Profile Avatar + Name"
 
 #. Label for the kind of profile identification
 #: /xml/SkinSettings.xml
 msgctxt "#31166"
-msgid "Profile avatar"
-msgstr "Profile avatar"
+msgid "Profile Avatar"
+msgstr "Profile Avatar"
 
 #. Label of a setting
 #: /xml/SkinSettings.xml
@@ -1162,6 +1162,11 @@ msgctxt "#31671"
 msgid "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."
 msgstr "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."
 
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1491,3 +1496,8 @@ msgstr "YouTube"
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr "[B]Setup Guide[/B]"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "Make profile selectable"

@@ -860,7 +860,7 @@
 								<textcolor>darkgrey</textcolor>
 								<label>$INFO[ListItem.Label]</label>
 								<shadowcolor>text_shadow</shadowcolor>
-								<visible>ControlGroup(700).HasFocus</visible>
+								<visible>ControlGroup(700).HasFocus + !Control.HasFocus(809) + !Skin.HasSetting(ProfileOptionsOpen) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml)</visible>
 							</control>
 							<control type="label">
 								<include>FocusBounce</include>
@@ -873,7 +873,33 @@
 								<label>$INFO[ListItem.Label]</label>
 								<textcolor>unfocused_text</textcolor>
 								<shadowcolor>text_shadow</shadowcolor>
-								<visible>!ControlGroup(700).HasFocus</visible>
+								<visible>!ControlGroup(700).HasFocus + !Control.HasFocus(809)</visible>
+							</control>
+							<control type="label">
+								<include>FocusBounce</include>
+								<left>65</left>
+								<top>0</top>
+								<height>95</height>
+								<width>315</width>
+								<aligny>center</aligny>
+								<font>font52_title</font>
+								<label>$INFO[ListItem.Label]</label>
+								<textcolor>unfocused_text</textcolor>
+								<shadowcolor>text_shadow</shadowcolor>
+								<visible>ControlGroup(700).HasFocus + (Skin.HasSetting(ProfileOptionsOpen) | Window.IsActive(shutdownmenu) | Window.IsActive(DialogSelect.xml)) + !Control.HasFocus(809)</visible>
+							</control>
+							<control type="label">
+								<include>FocusBounce</include>
+								<left>65</left>
+								<top>0</top>
+								<height>95</height>
+								<width>315</width>
+								<aligny>center</aligny>
+								<font>font45</font>
+								<textcolor>darkgrey</textcolor>
+								<label>$INFO[ListItem.Label]</label>
+								<shadowcolor>text_shadow</shadowcolor>
+								<visible>Control.HasFocus(809)</visible>
 							</control>
 						</focusedlayout>
 						<itemlayout height="90">
@@ -1007,12 +1033,18 @@
 							<param name="onclick" value="Quit()" />
 							<param name="icon" value="icons/power.png" />
 							<param name="label" value="$LOCALIZE[33060]" />
+							<param name="onup_profile" value="SetFocus(809)" />
+							<param name="onup_profile_condition" value="!Skin.HasSetting(show_none) + Skin.HasSetting(MakeProfileSelectable) + [Skin.HasSetting(show_profileavatar) | Skin.HasSetting(show_profilename)]" />
+							<param name="onup_none_condition" value="!Skin.HasSetting(MakeProfileSelectable) | Skin.HasSetting(show_none)" />
 						</include>
 						<include content="IconButton" condition="!Skin.HasSetting(OneClickClose)">
 							<param name="control_id" value="802" />
 							<param name="onclick" value="ActivateWindow(shutdownmenu)" />
 							<param name="icon" value="icons/power.png" />
 							<param name="label" value="$LOCALIZE[33060]" />
+							<param name="onup_profile" value="SetFocus(809)" />
+							<param name="onup_profile_condition" value="!Skin.HasSetting(show_none) + Skin.HasSetting(MakeProfileSelectable) + [Skin.HasSetting(show_profileavatar) | Skin.HasSetting(show_profilename)]" />
+							<param name="onup_none_condition" value="!Skin.HasSetting(MakeProfileSelectable) | Skin.HasSetting(show_none)" />
 						</include>
 						<include content="IconButton">
 							<param name="control_id" value="803" />
@@ -1169,6 +1201,7 @@
           <width>130</width>
           <height>56</height>
           <texture colordiffuse="accent_color">special://skin/media/logos/K-logo.png</texture>
+          <visible>!Skin.HasSetting(show_profileavatar) + !Skin.HasSetting(show_profilename)</visible>
         </control>
         <control type="image">
           <left>59</left>
@@ -1177,6 +1210,75 @@
           <width>192</width>
           <height>56</height>
           <texture colordiffuse="unfocused_text">special://skin/media/logos/letters.png</texture>
+          <visible>!Skin.HasSetting(show_profileavatar) + !Skin.HasSetting(show_profilename)</visible>
+        </control>
+        <control type="image">
+          <left>20</left>
+          <top>0</top>
+          <width>330</width>
+          <height>84</height>
+          <texture colordiffuse="button_focus">masks/focus.png</texture>
+          <visible>Control.HasFocus(809) + Skin.HasSetting(show_profilename)</visible>
+        </control>
+        <control type="image">
+          <left>20</left>
+          <top>0</top>
+          <width>104</width>
+          <height>84</height>
+          <texture colordiffuse="button_focus">masks/focus.png</texture>
+          <visible>Control.HasFocus(809) + Skin.HasSetting(show_profileavatar) + !Skin.HasSetting(show_profilename)</visible>
+        </control>
+        <control type="button">
+          <description>Profile menu button</description>
+          <id>809</id>
+          <left>20</left>
+          <top>0</top>
+          <width>330</width>
+          <height>84</height>
+          <texturefocus />
+          <texturenofocus />
+          <label></label>
+          <onleft condition="Skin.HasSetting(OneClickClose)">SetFocus(801)</onleft>
+          <onleft condition="!Skin.HasSetting(OneClickClose)">SetFocus(802)</onleft>
+          <ondown condition="Skin.HasSetting(OneClickClose)">SetFocus(801)</ondown>
+          <ondown condition="!Skin.HasSetting(OneClickClose)">SetFocus(802)</ondown>
+          <onclick>RunScript(script.fentastic.helper,mode=actions.show_profile_context_menu)</onclick>
+          <visible>Skin.HasSetting(MakeProfileSelectable) + [Skin.HasSetting(show_profileavatar) | Skin.HasSetting(show_profilename)]</visible>
+        </control>
+        <control type="image">
+          <left>30</left>
+          <top>0</top>
+          <width>84</width>
+          <height>84</height>
+          <texture>$INFO[System.ProfileThumb]</texture>
+          <aspectratio>scale</aspectratio>
+          <visible>Skin.HasSetting(show_profileavatar) | Skin.HasSetting(show_profilename)</visible>
+        </control>
+        <control type="label">
+          <left>126</left>
+          <top>0</top>
+          <width>600</width>
+          <height>84</height>
+          <aligny>center</aligny>
+          <font>font30_title</font>
+          <textcolor>unfocused_text</textcolor>
+          <shadowcolor>text_shadow</shadowcolor>
+          <label>$INFO[System.ProfileName]</label>
+          <scroll>true</scroll>
+          <visible>Skin.HasSetting(show_profilename) + !Control.HasFocus(809)</visible>
+        </control>
+        <control type="label">
+          <left>126</left>
+          <top>0</top>
+          <width>600</width>
+          <height>84</height>
+          <aligny>center</aligny>
+          <font>font30_title</font>
+          <textcolor>focused_text</textcolor>
+          <shadowcolor>text_shadow</shadowcolor>
+          <label>$INFO[System.ProfileName]</label>
+          <scroll>true</scroll>
+          <visible>Skin.HasSetting(show_profilename) + Control.HasFocus(809)</visible>
         </control>
 			</control>
 		</control>

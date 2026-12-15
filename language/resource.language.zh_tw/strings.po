@@ -1009,6 +1009,11 @@ msgid ""
 "guide focus to the current time."
 msgstr "啟用時,開啟電視指南或切換頻道組會將引導焦點移動到當前時間."
 
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "啟用後，可選取主畫面上顯示的個人資料名稱或頭像，以開啟個人資料選項。"
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1338,3 +1343,8 @@ msgstr "YouTube (英语)."
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr "[B]设置指南[/B]"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "允許選取個人資料"

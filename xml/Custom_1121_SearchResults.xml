@@ -14,7 +14,7 @@
 			<animation effect="fade" start="100" end="0" time="300">WindowClose</animation>
 			<animation effect="fade" time="400">VisibleChange</animation>
 			<imagepath background="true" colordiffuse="bg_overlay">$VAR[HomeFanartVar]</imagepath>
-			<visible>!Player.HasMedia</visible>
+			<visible>String.IsEmpty(Window(Home).Property(fentastic.search_loading)) + !Player.HasMedia</visible>
 		</control>
 		<control type="group">
 			<animation effect="fade" start="100" end="0" time="200" tween="sine" condition="$EXP[infodialog_active]">Conditional</animation>
@@ -28,6 +28,7 @@
 						<param name="id" value="movies"/>
 					</include>
 					<control type="grouplist" id="27001">
+					<animation effect="fade" start="100" end="0" time="0" condition="!String.IsEmpty(Window(Home).Property(fentastic.search_loading))">Conditional</animation>
 					<visible allowhiddenfocus="true">!String.IsEmpty(Skin.String(SearchInput)) + String.IsEmpty(Skin.String(DatabaseStatus))</visible>
 						<include>WidgetGroupListCommon</include>
 						<pagecontrol>27099</pagecontrol>
@@ -125,6 +126,26 @@
 					<include content="WidgetScrollbar" condition="Skin.HasSetting(touchmode)">
 						<param name="scrollbar_id" value="27099"/>
 					</include>
+					<control type="group">
+						<left>689</left>
+						<top>500</top>
+						<width>80</width>
+						<height>80</height>
+						<visible>!String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
+						<control type="image">
+							<width>80</width>
+							<height>80</height>
+							<aspectratio aligny="center">keep</aspectratio>
+							<texture colordiffuse="button_focus2">dialogs/extendedprogress/loading-back.png</texture>
+						</control>
+						<control type="image">
+							<width>80</width>
+							<height>80</height>
+							<aspectratio aligny="center">keep</aspectratio>
+							<texture colordiffuse="unfocused_text">dialogs/extendedprogress/loading.png</texture>
+							<animation effect="rotate" center="auto" start="360" end="0" time="1500" loop="true" condition="true">Conditional</animation>
+						</control>
+					</control>
 				</control>
 			</control>
 			<include content="TopBar">
@@ -139,7 +160,7 @@
 				</include>
 				<control type="group">
 					<animation effect="slide" time="300" start="-492,0" end="0,0" tween="sine" easing="inout">VisibleChange</animation>
-					<visible allowhiddenfocus="true">![String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,season) | String.IsEqual(ListItem.DBtype,episode)] + String.IsEmpty(Skin.String(DatabaseStatus))</visible>
+					<visible allowhiddenfocus="true">[!String.IsEmpty(Window(Home).Property(fentastic.search_loading)) | ![String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,season) | String.IsEqual(ListItem.DBtype,episode)]] + String.IsEmpty(Skin.String(DatabaseStatus))</visible>
 					<control type="fixedlist" id="9000">
 						<left>19</left>
 						<top>230</top>
@@ -151,6 +172,7 @@
 						<onup>700</onup>
 						<ondown>700</ondown>
 						<scrolltime tween="cubic" easing="out">500</scrolltime>
+						<onclick>RunScript(script.fentastic.helper,mode=re_search)</onclick>
 						<focusedlayout height="83">
 							<control type="group">
 								<animation effect="fade" start="100" end="0" time="0">UnFocus</animation>
@@ -196,10 +218,27 @@
 								<shadowcolor>text_shadow</shadowcolor>
 							</control>
 						</itemlayout>
-						<content>
-							<!-- SEARCH HISTORY -->
-							<include content="SearchHistory" />
-						</content>
+						<content>plugin://script.fentastic.helper/?mode=search_history&amp;ts=$INFO[Window(Home).Property(fentastic.search_history_ts)]</content>
+					</control>
+					<control type="group">
+						<left>225</left>
+						<top>380</top>
+						<width>80</width>
+						<height>80</height>
+						<visible>Container(9000).IsUpdating + !Integer.IsGreater(Container(9000).NumItems,0) + !String.IsEmpty(Window(Home).Property(fentastic.has_search_history))</visible>
+						<control type="image">
+							<width>80</width>
+							<height>80</height>
+							<aspectratio aligny="center">keep</aspectratio>
+							<texture colordiffuse="button_focus2">dialogs/extendedprogress/loading-back.png</texture>
+						</control>
+						<control type="image">
+							<width>80</width>
+							<height>80</height>
+							<aspectratio aligny="center">keep</aspectratio>
+							<texture colordiffuse="unfocused_text">dialogs/extendedprogress/loading.png</texture>
+							<animation effect="rotate" center="auto" start="360" end="0" time="1500" loop="true" condition="true">Conditional</animation>
+						</control>
 					</control>
 					<control type="grouplist" id="700">
 						<visible>String.IsEmpty(Skin.String(DatabaseStatus))</visible>
@@ -244,7 +283,7 @@
 				<control type="group">
 					<animation effect="slide" time="300" start="-492,0" end="0,0" tween="sine" easing="inout">VisibleChange</animation>
 					<width>550</width>
-					<visible allowhiddenfocus="true">[String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,season) | String.IsEqual(ListItem.DBtype,episode)]</visible>
+					<visible allowhiddenfocus="true">String.IsEmpty(Window(Home).Property(fentastic.search_loading)) + [String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,season) | String.IsEqual(ListItem.DBtype,episode)]</visible>
 					<control type="image">
 						<left>30</left>
 						<top>50</top>
@@ -326,7 +365,7 @@
 			<control type="group">
         <animation effect="slide" time="300" start="-492,0" end="0,0" tween="sine" easing="inout">VisibleChange</animation>
 				<include>OpenClose_Left</include>
-        <visible allowhiddenfocus="true">![String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,season) | String.IsEqual(ListItem.DBtype,episode)] + String.IsEmpty(Skin.String(DatabaseStatus))</visible>
+        <visible allowhiddenfocus="true">[!String.IsEmpty(Window(Home).Property(fentastic.search_loading)) | ![String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,season) | String.IsEqual(ListItem.DBtype,episode)]] + String.IsEmpty(Skin.String(DatabaseStatus))</visible>
 				<depth>DepthBars</depth>
 				<animation effect="slide" end="0,-90" time="300" tween="sine" easing="inout" condition="$EXP[infodialog_active]">conditional</animation>
 				<animation effect="fade" start="0" end="100" time="300">WindowOpen</animation>

@@ -752,6 +752,11 @@ msgctxt "#31611"
 msgid "System"
 msgstr "प्रणाली"
 
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "चालू होने पर, प्रोफ़ाइल विकल्प खोलने के लिए होम स्क्रीन पर दिखाए गए प्रोफ़ाइल नाम या अवतार को चुनें।"
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1081,3 +1086,8 @@ msgstr "यूट्यूब"
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr "[B]सेटअप गाइड[/B]"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "प्रोफ़ाइल को चयन योग्य बनाएं"

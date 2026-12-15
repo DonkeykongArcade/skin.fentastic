@@ -1009,6 +1009,11 @@ msgid ""
 "guide focus to the current time."
 msgstr "有効にすると、テレビガイドを開くか、チャンネルグループを切り替えると、ガイドが現在の時刻にフォーカスします."
 
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "有効にすると、ホーム画面に表示されたプロフィール名またはアバターを選択して、プロフィールのオプションを開けます。"
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1338,3 +1343,8 @@ msgstr "ツイート"
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr "[B]セットアップガイド[/B]"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "プロフィールを選択可能にする"

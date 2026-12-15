@@ -1047,6 +1047,11 @@ msgstr "Quando ativado, abrir o guia de TV ou alternar grupos de canais move o f
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "Informação do processo do reprodutor"
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "Quando ativada, selecione o nome ou avatar do perfil apresentado no ecrã inicial para abrir as opções do perfil."
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1376,3 +1381,8 @@ msgstr "YouTube"
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr "[B]Guia de Configuração[/B]"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "Permitir selecionar o perfil"

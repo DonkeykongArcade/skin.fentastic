@@ -746,6 +746,11 @@ msgstr "מערכת"
 #~ msgctxt "#31138"
 #~ msgid "Player process info"
 #~ msgstr "מידע על תהליך הנגן"
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "כאשר האפשרות מופעלת, אפשר לבחור את שם הפרופיל או את תמונת הדמות שמוצגים במסך הבית כדי לפתוח את אפשרויות הפרופיל."
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1075,3 +1080,8 @@ msgstr ""
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr ""
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "אפשר לבחור בפרופיל"

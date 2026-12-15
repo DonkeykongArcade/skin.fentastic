@@ -986,6 +986,11 @@ msgctxt "#31671"
 msgid "When enabled, opening the TV guide or switching channel groups moves the guide focus to the current time."
 msgstr "Ne zaman etkinleştirilirse, televizyon kılavuzunu açın veya kanal gruplarının açılması, rehberin mevcut zamana odaklanmasını sağlar."
 
+#: /xml/SkinSettings.xml
+msgctxt "#31672"
+msgid "When enabled, the profile name or avatar shown on the home screen can be selected to open profile options."
+msgstr "Etkinleştirildiğinde, profil seçeneklerini açmak için ana ekranda gösterilen profil adını veya avatarı seçin."
+
 #: /xml/Custom_1107_SearchDialog.xml, /xml/SkinSettings.xml
 msgctxt "#31673"
 msgid "Actors/Actresses"
@@ -1315,3 +1320,8 @@ msgstr "YouTube YouTube YouTube"
 msgctxt "#31739"
 msgid "[B]Setup Guide[/B]"
 msgstr "[B]Kurulum Kılavuzu[/B]"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31740"
+msgid "Make profile selectable"
+msgstr "Profil seçilebilir olsun"
