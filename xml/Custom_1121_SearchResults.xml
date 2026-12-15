@@ -14,13 +14,14 @@
 			<animation effect="fade" start="100" end="0" time="300">WindowClose</animation>
 			<animation effect="fade" time="400">VisibleChange</animation>
 			<imagepath background="true" colordiffuse="bg_overlay">$VAR[HomeFanartVar]</imagepath>
-			<visible>String.IsEmpty(Window(Home).Property(fentastic.search_loading)) + !Player.HasMedia</visible>
+			<visible>!String.IsEmpty(Skin.String(SearchInput)) + String.IsEmpty(Window(Home).Property(fentastic.search_loading)) + !Player.HasMedia</visible>
 		</control>
 		<control type="group">
 			<animation effect="fade" start="100" end="0" time="200" tween="sine" condition="$EXP[infodialog_active]">Conditional</animation>
 			<!-- WIDGETS GROUP -->
 			<control type="group" id="2000">
 				<left>462</left>
+				<visible>!String.IsEmpty(Skin.String(SearchInput)) + String.IsEmpty(Skin.String(DatabaseStatus))</visible>
 				<include>OpenClose_Right</include>
 				<!-- SEARCH RESULTS -->
 				<control type="group" id="27000">
@@ -44,7 +45,7 @@
               <param name="widget_target" value="videos"/>
               <param name="list_id" value="27012"/>
             </include>       
-            <include content="WidgetListBigPoster" condition="!Skin.HasSetting(HideAnimeResults)">
+            <include content="WidgetListBigPoster" condition="!Skin.HasSetting(HideAnimeResults) + [String.IsEqual(Skin.String(current_search_provider),0) | String.IsEqual(Skin.String(current_search_provider),1) | String.IsEqual(Skin.String(current_search_provider),2) | String.IsEqual(Skin.String(current_search_provider),3) | String.IsEqual(Skin.String(current_search_provider),4)]">
               <param name="content_path" value="$VAR[SearchProviderAnimeVar]"/>
               <param name="widget_header" value="Anime" />
               <param name="widget_target" value="videos" />
@@ -168,7 +169,8 @@
 						<bottom>-10</bottom>
 						<movement>7</movement>
 						<focusposition>0</focusposition>
-						<onright>SetFocus(2000)</onright>
+						<onright condition="String.IsEmpty(Skin.String(SearchInput))">SetFocus(803)</onright>
+						<onright condition="!String.IsEmpty(Skin.String(SearchInput))">SetFocus(2000)</onright>
 						<onup>700</onup>
 						<ondown>700</ondown>
 						<scrolltime tween="cubic" easing="out">500</scrolltime>
@@ -250,7 +252,8 @@
 						<top>15</top>
 						<onup>SetFocus(9000,99,absolute)</onup>
 						<ondown>SetFocus(9000,0,absolute)</ondown>
-						<onright>SetFocus(2000)</onright>
+						<onright condition="Control.HasFocus(803)">SetFocus(802)</onright>
+						<onright condition="!Control.HasFocus(803)">SetFocus(2000)</onright>
 						<align>justify</align>
 						<include content="IconButton">
 							<param name="control_id" value="802" />
@@ -283,7 +286,7 @@
 				<control type="group">
 					<animation effect="slide" time="300" start="-492,0" end="0,0" tween="sine" easing="inout">VisibleChange</animation>
 					<width>550</width>
-					<visible allowhiddenfocus="true">String.IsEmpty(Window(Home).Property(fentastic.search_loading)) + [String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,season) | String.IsEqual(ListItem.DBtype,episode)]</visible>
+					<visible allowhiddenfocus="true">!String.IsEmpty(Skin.String(SearchInput)) + String.IsEmpty(Window(Home).Property(fentastic.search_loading)) + [String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,season) | String.IsEqual(ListItem.DBtype,episode)]</visible>
 					<control type="image">
 						<left>30</left>
 						<top>50</top>
