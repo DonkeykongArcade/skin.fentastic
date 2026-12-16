@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <window type="SearchResults" id="1121">
-	<defaultcontrol>2000</defaultcontrol>
+	<defaultcontrol always="true">803</defaultcontrol>
+	<onload>SetFocus(803)</onload>
 	<backgroundcolor>background</backgroundcolor>
 	<controls>
 		<include>DefaultBackground</include>
@@ -191,7 +192,7 @@
 								<textcolor>unfocused_text</textcolor>
 								<shadowcolor>text_shadow</shadowcolor>
 								<scroll>$PARAM[focused]</scroll>
-								<visible>ControlGroup(700).HasFocus</visible>
+								<visible>Window.IsActive(virtualkeyboard) | ![Control.HasFocus(9000) | [ControlGroup(2000).HasFocus + String.IsEqual(Container(9000).ListItemAbsolute(0).Label,Skin.String(SearchInput))]]</visible>
 							</control>
 							<control type="label">
 								<include>FocusBounce</include>
@@ -204,7 +205,7 @@
 								<label>$INFO[ListItem.Label]</label>
 								<shadowcolor>text_shadow</shadowcolor>
 								<scroll>$PARAM[focused]</scroll>
-								<visible>!ControlGroup(700).HasFocus</visible>
+								<visible>!Window.IsActive(virtualkeyboard) + [Control.HasFocus(9000) | [ControlGroup(2000).HasFocus + String.IsEqual(Container(9000).ListItemAbsolute(0).Label,Skin.String(SearchInput))]]</visible>
 							</control>
 						</focusedlayout>
 						<itemlayout height="83">
@@ -252,7 +253,8 @@
 						<top>15</top>
 						<onup>SetFocus(9000,99,absolute)</onup>
 						<ondown>SetFocus(9000,0,absolute)</ondown>
-						<onright condition="Control.HasFocus(803)">SetFocus(802)</onright>
+						<onright condition="Control.HasFocus(803) + Control.IsVisible(2000) + [Integer.IsGreater(Container(27011).NumItems,0) | Integer.IsGreater(Container(27012).NumItems,0) | Integer.IsGreater(Container(27020).NumItems,0) | Integer.IsGreater(Container(27013).NumItems,0) | Integer.IsGreater(Container(27014).NumItems,0) | Integer.IsGreater(Container(27015).NumItems,0) | Integer.IsGreater(Container(27016).NumItems,0) | Integer.IsGreater(Container(27017).NumItems,0) | Integer.IsGreater(Container(270171).NumItems,0) | Integer.IsGreater(Container(27018).NumItems,0) | Integer.IsGreater(Container(270181).NumItems,0) | Integer.IsGreater(Container(27019).NumItems,0) | Integer.IsGreater(Container(270191).NumItems,0)]">SetFocus(2000)</onright>
+						<onright condition="Control.HasFocus(803) + ![Control.IsVisible(2000) + [Integer.IsGreater(Container(27011).NumItems,0) | Integer.IsGreater(Container(27012).NumItems,0) | Integer.IsGreater(Container(27020).NumItems,0) | Integer.IsGreater(Container(27013).NumItems,0) | Integer.IsGreater(Container(27014).NumItems,0) | Integer.IsGreater(Container(27015).NumItems,0) | Integer.IsGreater(Container(27016).NumItems,0) | Integer.IsGreater(Container(27017).NumItems,0) | Integer.IsGreater(Container(270171).NumItems,0) | Integer.IsGreater(Container(27018).NumItems,0) | Integer.IsGreater(Container(270181).NumItems,0) | Integer.IsGreater(Container(27019).NumItems,0) | Integer.IsGreater(Container(270191).NumItems,0)]]">SetFocus(802)</onright>
 						<onright condition="!Control.HasFocus(803)">SetFocus(2000)</onright>
 						<align>justify</align>
 						<include content="IconButton">
