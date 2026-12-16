@@ -1251,7 +1251,7 @@
           <width>84</width>
           <height>84</height>
           <texture>$INFO[System.ProfileThumb]</texture>
-          <aspectratio>scale</aspectratio>
+          <aspectratio>keep</aspectratio>
           <visible>Skin.HasSetting(show_profileavatar) | Skin.HasSetting(show_profilename)</visible>
         </control>
         <control type="label">
