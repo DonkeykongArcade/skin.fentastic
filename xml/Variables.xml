@@ -776,7 +776,7 @@
 
 	<variable name="HomePowerActionVar">
     <value condition="Skin.HasSetting(OneClickClose)">Quit()</value>
-    <value>ActivateWindow(shutdownmenu)</value>
+    <value>RunScript(script.fentastic.helper,mode=actions.show_power_menu)</value>
 	</variable>
 
 	<variable name="HomeSearchActionVar">
