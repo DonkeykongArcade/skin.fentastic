@@ -860,7 +860,7 @@
 								<textcolor>darkgrey</textcolor>
 								<label>$INFO[ListItem.Label]</label>
 								<shadowcolor>text_shadow</shadowcolor>
-								<visible>ControlGroup(700).HasFocus + !Control.HasFocus(809) + !Skin.HasSetting(ProfileOptionsOpen) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml)</visible>
+								<visible>ControlGroup(700).HasFocus + !Control.HasFocus(809) + !Skin.HasSetting(ProfileOptionsOpen) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml) + String.IsEmpty(Window(Home).Property(fentastic.dialog_focus_suppressed))</visible>
 							</control>
 							<control type="label">
 								<include>FocusBounce</include>
@@ -871,22 +871,9 @@
 								<aligny>center</aligny>
 								<font>font52_title</font>
 								<label>$INFO[ListItem.Label]</label>
-								<textcolor>unfocused_text</textcolor>
+								<textcolor>darkgrey</textcolor>
 								<shadowcolor>text_shadow</shadowcolor>
-								<visible>!ControlGroup(700).HasFocus + !Control.HasFocus(809)</visible>
-							</control>
-							<control type="label">
-								<include>FocusBounce</include>
-								<left>65</left>
-								<top>0</top>
-								<height>95</height>
-								<width>315</width>
-								<aligny>center</aligny>
-								<font>font52_title</font>
-								<label>$INFO[ListItem.Label]</label>
-								<textcolor>unfocused_text</textcolor>
-								<shadowcolor>text_shadow</shadowcolor>
-								<visible>ControlGroup(700).HasFocus + (Skin.HasSetting(ProfileOptionsOpen) | Window.IsActive(shutdownmenu) | Window.IsActive(DialogSelect.xml)) + !Control.HasFocus(809)</visible>
+								<visible>!ControlGroup(700).HasFocus + !Control.HasFocus(809) + !Skin.HasSetting(ProfileOptionsOpen) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml) + String.IsEmpty(Window(Home).Property(fentastic.dialog_focus_suppressed))</visible>
 							</control>
 							<control type="label">
 								<include>FocusBounce</include>
@@ -899,7 +886,19 @@
 								<textcolor>darkgrey</textcolor>
 								<label>$INFO[ListItem.Label]</label>
 								<shadowcolor>text_shadow</shadowcolor>
-								<visible>Control.HasFocus(809)</visible>
+								<visible>Control.HasFocus(809) + !Skin.HasSetting(ProfileOptionsOpen) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml) + String.IsEmpty(Window(Home).Property(fentastic.dialog_focus_suppressed))</visible>
+							</control>
+							<control type="label">
+								<left>65</left>
+								<top>0</top>
+								<height>95</height>
+								<width>315</width>
+								<aligny>center</aligny>
+								<font>font45</font>
+								<textcolor>darkgrey</textcolor>
+								<label>$INFO[ListItem.Label]</label>
+								<shadowcolor>text_shadow</shadowcolor>
+								<visible>Skin.HasSetting(ProfileOptionsOpen) | Window.IsActive(shutdownmenu) | Window.IsActive(DialogSelect.xml) | !String.IsEmpty(Window(Home).Property(fentastic.dialog_focus_suppressed))</visible>
 							</control>
 						</focusedlayout>
 						<itemlayout height="90">
