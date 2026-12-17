@@ -1028,18 +1028,9 @@
 						<ondown>SetFocus(9000,0,absolute)</ondown>
 						<onright>2000</onright>
 						<align>justify</align>
-						<include content="IconButton" condition="Skin.HasSetting(OneClickClose)">
+						<include content="IconButton">
 							<param name="control_id" value="801" />
-							<param name="onclick" value="Quit()" />
-							<param name="icon" value="icons/power.png" />
-							<param name="label" value="$LOCALIZE[33060]" />
-							<param name="onup_profile" value="SetFocus(809)" />
-							<param name="onup_profile_condition" value="!Skin.HasSetting(show_none) + Skin.HasSetting(MakeProfileSelectable) + [Skin.HasSetting(show_profileavatar) | Skin.HasSetting(show_profilename)]" />
-							<param name="onup_none_condition" value="!Skin.HasSetting(MakeProfileSelectable) | Skin.HasSetting(show_none)" />
-						</include>
-						<include content="IconButton" condition="!Skin.HasSetting(OneClickClose)">
-							<param name="control_id" value="802" />
-							<param name="onclick" value="ActivateWindow(shutdownmenu)" />
+							<param name="onclick" value="$VAR[HomePowerActionVar]" />
 							<param name="icon" value="icons/power.png" />
 							<param name="label" value="$LOCALIZE[33060]" />
 							<param name="onup_profile" value="SetFocus(809)" />
@@ -1051,24 +1042,18 @@
 							<param name="onclick" value="ActivateWindow(settings)" />
 							<param name="icon" value="icons/settings.png" />
 							<param name="label" value="$LOCALIZE[21417]" />
+							<param name="onup_profile" value="SetFocus(809)" />
+							<param name="onup_profile_condition" value="!Skin.HasSetting(show_none) + Skin.HasSetting(MakeProfileSelectable) + [Skin.HasSetting(show_profileavatar) | Skin.HasSetting(show_profilename)]" />
+							<param name="onup_none_condition" value="!Skin.HasSetting(MakeProfileSelectable) | Skin.HasSetting(show_none)" />
 						</include>
-						<include content="IconButton" condition="Skin.HasSetting(NoSearchResultsWindow)">
+						<include content="IconButton">
 							<param name="control_id" value="804" />
-							<param name="onclick" value="ActivateWindow(1107)" />
+							<param name="onclick" value="$VAR[HomeSearchActionVar]" />
 							<param name="icon" value="icons/search.png" />
 							<param name="label" value="$LOCALIZE[137]" />
-						</include>
-						<include content="IconButton" condition="!Skin.HasSetting(NoSearchResultsWindow) + Skin.HasSetting(DefaultSearchWindowBehavior)">
-							<param name="control_id" value="805" />
-							<param name="onclick" value="RunScript(script.fentastic.helper,mode=search_input)" />
-							<param name="icon" value="icons/search.png" />
-							<param name="label" value="$LOCALIZE[137]" />
-						</include>
-						<include content="IconButton" condition="!Skin.HasSetting(NoSearchResultsWindow) + !Skin.HasSetting(DefaultSearchWindowBehavior)">
-							<param name="control_id" value="806" />
-							<param name="onclick" value="RunScript(script.fentastic.helper,mode=open_search_window)" />
-							<param name="icon" value="icons/search.png" />
-							<param name="label" value="$LOCALIZE[137]" />
+							<param name="onup_profile" value="SetFocus(809)" />
+							<param name="onup_profile_condition" value="!Skin.HasSetting(show_none) + Skin.HasSetting(MakeProfileSelectable) + [Skin.HasSetting(show_profileavatar) | Skin.HasSetting(show_profilename)]" />
+							<param name="onup_none_condition" value="!Skin.HasSetting(MakeProfileSelectable) | Skin.HasSetting(show_none)" />
 						</include>
 						<include content="IconButton">
 							<param name="control_id" value="807" />
@@ -1238,10 +1223,9 @@
           <texturefocus />
           <texturenofocus />
           <label></label>
-          <onleft condition="Skin.HasSetting(OneClickClose)">SetFocus(801)</onleft>
-          <onleft condition="!Skin.HasSetting(OneClickClose)">SetFocus(802)</onleft>
-          <ondown condition="Skin.HasSetting(OneClickClose)">SetFocus(801)</ondown>
-          <ondown condition="!Skin.HasSetting(OneClickClose)">SetFocus(802)</ondown>
+          <onup>SetFocus(9000,99,absolute)</onup>
+          <onleft>SetFocus(801)</onleft>
+          <ondown>SetFocus(801)</ondown>
           <onclick>RunScript(script.fentastic.helper,mode=actions.show_profile_context_menu)</onclick>
           <visible>Skin.HasSetting(MakeProfileSelectable) + [Skin.HasSetting(show_profileavatar) | Skin.HasSetting(show_profilename)]</visible>
         </control>
