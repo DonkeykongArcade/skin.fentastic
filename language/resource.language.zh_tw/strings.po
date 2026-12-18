@@ -1348,3 +1348,13 @@ msgstr "[B]设置指南[/B]"
 msgctxt "#31740"
 msgid "Make profile selectable"
 msgstr "允許選取個人資料"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31741"
+msgid "Show watched episode indicator"
+msgstr "Xianshi yi guankan juji zhishiqi"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31742"
+msgid "Show the watched episode count and eye icon on TV show widgets."
+msgstr "Zai dianshiju xiaozujian xianshi yi guankan juji shuliang he yanjing tubiao."

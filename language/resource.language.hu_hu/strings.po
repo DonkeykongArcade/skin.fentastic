@@ -1085,3 +1085,13 @@ msgstr ""
 msgctxt "#31740"
 msgid "Make profile selectable"
 msgstr "Profil kiválaszthatóvá tétele"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31741"
+msgid "Show watched episode indicator"
+msgstr "Megnezett epizodok jelzojenek megjelenitese"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31742"
+msgid "Show the watched episode count and eye icon on TV show widgets."
+msgstr "Megjeleniti a megnezett epizodok szamat es a szem ikont a sorozatok widgetjeiben."

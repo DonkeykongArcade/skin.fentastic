@@ -1085,3 +1085,13 @@ msgstr ""
 msgctxt "#31740"
 msgid "Make profile selectable"
 msgstr "Permite selectarea profilului"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31741"
+msgid "Show watched episode indicator"
+msgstr "Afiseaza indicatorul episoadelor vizionate"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31742"
+msgid "Show the watched episode count and eye icon on TV show widgets."
+msgstr "Afiseaza numarul episoadelor vizionate si pictograma ochiului in widgeturile serialelor."

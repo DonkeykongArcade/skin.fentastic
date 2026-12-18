@@ -1898,24 +1898,24 @@
 				<bottom>70</bottom>
 				<label>$VAR[InfoPanelBottom]</label>
 				<textcolor>unfocused_text</textcolor>
-				<autoscroll delay="7000" time="2000" repeat="7000">Skin.HasSetting(autoscroll)</autoscroll>
-				<visible>!Skin.HasSetting(Enable.AlternateInfo)</visible>
+				<autoscroll delay="7000" time="2000" repeat="7000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
+				<visible>Skin.HasSetting(Disable.AlternateInfo)</visible>
 			</control>
 			<control type="textbox">
 				<height max="$PARAM[height_alt_movie]">auto</height>
 				<bottom>70</bottom>
 				<label>$VAR[InfoPanelBottom]</label>
 				<textcolor>unfocused_text</textcolor>
-				<autoscroll delay="5000" time="2000" repeat="5000">Skin.HasSetting(autoscroll)</autoscroll>
-				<visible>Skin.HasSetting(Enable.AlternateInfo) + [String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,episode) | String.IsEqual(ListItem.DBtype,season)]</visible>
+				<autoscroll delay="5000" time="2000" repeat="5000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
+				<visible>!Skin.HasSetting(Disable.AlternateInfo) + [String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,episode) | String.IsEqual(ListItem.DBtype,season)]</visible>
 			</control>
 			<control type="textbox">
 				<height max="$PARAM[height_alt_tvshow]">auto</height>
 				<bottom>70</bottom>
 				<label>$VAR[InfoPanelBottom]</label>
 				<textcolor>unfocused_text</textcolor>
-				<autoscroll delay="5000" time="2000" repeat="5000">Skin.HasSetting(autoscroll)</autoscroll>
-				<visible>Skin.HasSetting(Enable.AlternateInfo) + String.IsEqual(ListItem.DBtype,tvshow)</visible>
+				<autoscroll delay="5000" time="2000" repeat="5000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
+				<visible>!Skin.HasSetting(Disable.AlternateInfo) + String.IsEqual(ListItem.DBtype,tvshow)</visible>
 			</control>
 		</control>
 	</include>

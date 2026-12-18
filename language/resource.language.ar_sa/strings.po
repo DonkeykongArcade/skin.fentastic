@@ -1097,3 +1097,13 @@ msgstr "[B]دليل التأسيس[/B]"
 msgctxt "#31740"
 msgid "Make profile selectable"
 msgstr "اجعل الملف الشخصي قابلاً للاختيار"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31741"
+msgid "Show watched episode indicator"
+msgstr "Izhar moashir al halaqat almushahada"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31742"
+msgid "Show the watched episode count and eye icon on TV show widgets."
+msgstr "Yuzhir adad al halaqat almushahada wa ayna al ain fi widget al musalsalat."

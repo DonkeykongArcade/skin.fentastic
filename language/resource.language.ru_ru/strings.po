@@ -1389,3 +1389,13 @@ msgstr "[B]Руководство по установке[/B]"
 msgctxt "#31740"
 msgid "Make profile selectable"
 msgstr "Разрешить выбор профиля"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31741"
+msgid "Show watched episode indicator"
+msgstr "Pokazyvat indikator prosmotrennykh seriy"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31742"
+msgid "Show the watched episode count and eye icon on TV show widgets."
+msgstr "Pokazyvaet chislo prosmotrennykh seriy i znachok glaza v vidzhetakh serialov."

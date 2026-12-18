@@ -1085,3 +1085,13 @@ msgstr "[B]설정 가이드[/B]"
 msgctxt "#31740"
 msgid "Make profile selectable"
 msgstr "프로필 선택 가능"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31741"
+msgid "Show watched episode indicator"
+msgstr "Sicheonghan episode pyosi"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31742"
+msgid "Show the watched episode count and eye icon on TV show widgets."
+msgstr "TV widget-e sicheonghan episode suwa nun aikon-eul pyosihamnida."

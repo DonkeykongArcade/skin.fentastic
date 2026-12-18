@@ -1263,6 +1263,9 @@
 
 	<include name="WidgetListCategoryStacked">
 		<param name="icon">$INFO[ListItem.Icon]</param>
+		<param name="category_mode"></param>
+		<param name="category_opacity"></param>
+		<param name="category_selectable">CategoryWidgetNeverDisabled</param>
 		<param name="icon_height">72</param>
 		<param name="additional_movie_items">false</param>
 		<param name="additional_tvshow_items">false</param>
@@ -1284,6 +1287,7 @@
 				<include content="WidgetListCommonStacked">
 					<param name="list_id" value="$PARAM[list_id]" />
 				</include>
+				<onclick condition="Skin.HasSetting($PARAM[category_selectable])">noop</onclick>
 				<movement>3</movement>
 				<visible>$PARAM[visible]</visible>
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
@@ -1302,8 +1306,17 @@
 							<width>120</width>
 							<height>$PARAM[icon_height]</height>
 							<texture colordiffuse="dialog_bg2" fallback="DefaultFolder.png">$PARAM[icon]</texture>
-							<aspectratio>scale</aspectratio>
-							<visible>!Skin.HasSetting(NoIconSilhouettes)</visible>
+							<aspectratio>keep</aspectratio>
+							<visible>String.IsEmpty(Skin.String($PARAM[category_opacity])) + [!Skin.HasSetting(NoIconSilhouettes) | !String.IsEmpty(Skin.String($PARAM[category_mode]))]</visible>
+						</control>
+						<control type="image">
+							<top>23</top>
+							<left>113.5</left>
+							<width>120</width>
+							<height>$PARAM[icon_height]</height>
+							<texture colordiffuse="$INFO[Skin.String($PARAM[category_opacity])]" fallback="DefaultFolder.png">$PARAM[icon]</texture>
+							<aspectratio>keep</aspectratio>
+							<visible>!String.IsEmpty(Skin.String($PARAM[category_opacity])) + [!Skin.HasSetting(NoIconSilhouettes) | !String.IsEmpty(Skin.String($PARAM[category_mode]))]</visible>
 						</control>
 						<control type="textbox">
 							<left>47</left>
@@ -1316,6 +1329,7 @@
 							<shadowcolor>text_shadow</shadowcolor>
 							<align>center</align>
 							<aligny>center</aligny>
+							<visible>String.IsEmpty(Skin.String($PARAM[category_mode])) | String.IsEqual(Skin.String($PARAM[category_mode]),icon_name)</visible>
 						</control>
 					</control>
 				</itemlayout>
@@ -1344,8 +1358,17 @@
 							<width>120</width>
 							<height>$PARAM[icon_height]</height>
 							<texture colordiffuse="dialog_bg2" fallback="DefaultFolder.png">$PARAM[icon]</texture>
-							<aspectratio>scale</aspectratio>
-							<visible>!Skin.HasSetting(NoIconSilhouettes)</visible>
+							<aspectratio>keep</aspectratio>
+							<visible>String.IsEmpty(Skin.String($PARAM[category_opacity])) + [!Skin.HasSetting(NoIconSilhouettes) | !String.IsEmpty(Skin.String($PARAM[category_mode]))]</visible>
+						</control>
+						<control type="image">
+							<top>23</top>
+							<left>113.5</left>
+							<width>120</width>
+							<height>$PARAM[icon_height]</height>
+							<texture colordiffuse="$INFO[Skin.String($PARAM[category_opacity])]" fallback="DefaultFolder.png">$PARAM[icon]</texture>
+							<aspectratio>keep</aspectratio>
+							<visible>!String.IsEmpty(Skin.String($PARAM[category_opacity])) + [!Skin.HasSetting(NoIconSilhouettes) | !String.IsEmpty(Skin.String($PARAM[category_mode]))]</visible>
 						</control>
 						<control type="textbox">
 							<left>47</left>
@@ -1358,6 +1381,7 @@
 							<shadowcolor>text_shadow</shadowcolor>
 							<align>center</align>
 							<aligny>center</aligny>
+							<visible>String.IsEmpty(Skin.String($PARAM[category_mode])) | String.IsEqual(Skin.String($PARAM[category_mode]),icon_name)</visible>
 							<autoscroll delay="1300" time="1500" repeat="2000">$PARAM[focused]</autoscroll>
 						</control>
 					</control>

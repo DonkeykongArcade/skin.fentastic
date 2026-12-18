@@ -232,8 +232,8 @@
 				<control type="radiobutton" id="63702">
 					<label>$LOCALIZE[31691]</label>
 					<include>DefaultSettingButton</include>
-					<selected>Skin.HasSetting(Enable.AlternateInfo)</selected>
-					<onclick>Skin.ToggleSetting(Enable.AlternateInfo)</onclick>
+					<selected>!Skin.HasSetting(Disable.AlternateInfo)</selected>
+					<onclick>Skin.ToggleSetting(Disable.AlternateInfo)</onclick>
 				</control>
 				<!-- RAINDROP BACKGROUND -->
 				<control type="radiobutton" id="63703">
@@ -270,13 +270,11 @@
 					<selected>!Skin.HasSetting(NoIconSilhouettes)</selected>
 					<onclick>Skin.ToggleSetting(NoIconSilhouettes)</onclick>
 				</control>
-				<!-- STUDIO LOGOS -->
-				<control type="radiobutton" id="63708">
-					<label>$LOCALIZE[31690]</label>
+				<control type="radiobutton" id="63709">
+					<label>$LOCALIZE[31741]</label>
 					<include>DefaultSettingButton</include>
-					<onclick condition="!System.HasAddon(resource.images.studios.coloured)">InstallAddon(resource.images.studios.coloured)</onclick>
-					<onclick>Skin.ToggleSetting(Disable.ColorStudio)</onclick>
-					<selected>!Skin.HasSetting(Disable.ColorStudio)</selected>
+					<selected>!Skin.HasSetting(HideWatchedEpisodeIndicator)</selected>
+					<onclick>Skin.ToggleSetting(HideWatchedEpisodeIndicator)</onclick>
 				</control>
 			</control>
 
@@ -520,8 +518,8 @@
 				<control type="radiobutton" id="703">
 					<label>$LOCALIZE[20189]</label>
 					<include>DefaultSettingButton</include>
-					<onclick>Skin.ToggleSetting(autoscroll)</onclick>
-					<selected>Skin.HasSetting(autoscroll)</selected>
+					<onclick>Skin.ToggleSetting(Disable.AutoScroll)</onclick>
+					<selected>!Skin.HasSetting(Disable.AutoScroll)</selected>
 				</control>
 				<control type="radiobutton" id="704">
 					<label>$LOCALIZE[31158]</label>
@@ -553,8 +551,17 @@
 				<control type="radiobutton" id="706">
 					<label>$LOCALIZE[31160]</label>
 					<include>DefaultSettingButton</include>
-					<onclick>Skin.ToggleSetting(hide_mediaflags)</onclick>
-					<selected>!Skin.HasSetting(hide_mediaflags)</selected>
+					<onclick>Skin.ToggleSetting(show_mediaflags)</onclick>
+					<selected>Skin.HasSetting(show_mediaflags)</selected>
+				</control>
+				<control type="radiobutton" id="712">
+					<label>   - $LOCALIZE[31690]</label>
+					<include>DefaultSettingButton</include>
+					<onclick condition="!Skin.HasSetting(Disable.ColorStudio) + !System.HasAddon(resource.images.studios.coloured)">InstallAddon(resource.images.studios.coloured)</onclick>
+					<onclick condition="Skin.HasSetting(Disable.ColorStudio) + !System.HasAddon(resource.images.studios.white)">InstallAddon(resource.images.studios.white)</onclick>
+					<onclick>Skin.ToggleSetting(Disable.ColorStudio)</onclick>
+					<selected>!Skin.HasSetting(Disable.ColorStudio)</selected>
+					<enable>Skin.HasSetting(show_mediaflags)</enable>
 				</control>
 				<control type="button" id="708">
 					<label>$LOCALIZE[31024]</label>

@@ -112,7 +112,7 @@
 						<top>600</top>
 						<width>540</width>
 						<bottom>70</bottom>
-						<autoscroll time="3000" delay="7000" repeat="5000">!System.HasModalDialog + Skin.HasSetting(AutoScroll)</autoscroll>
+						<autoscroll time="3000" delay="7000" repeat="5000">!System.HasModalDialog + !Skin.HasSetting(Disable.AutoScroll)</autoscroll>
 						<label>[COLOR button_focus][B]$LOCALIZE[31000]: [/COLOR]$INFO[musicplayer.Playlistposition,]$INFO[musicplayer.Playlistlength,/][/B][CR]$VAR[NowPlayingInfoVar]</label>
 					</control>
 					<control type="textbox" id="15599">
@@ -121,7 +121,7 @@
 						<top>640</top>
 						<width>540</width>
 						<bottom>70</bottom>
-						<autoscroll time="3000" delay="7000" repeat="5000">!System.HasModalDialog + Skin.HasSetting(AutoScroll)</autoscroll>
+						<autoscroll time="3000" delay="7000" repeat="5000">!System.HasModalDialog + !Skin.HasSetting(Disable.AutoScroll)</autoscroll>
 						<label>[COLOR button_focus][B]$LOCALIZE[31000]: [/COLOR]$LOCALIZE[36623][/B]</label>
 					</control>
 				</control>
@@ -458,8 +458,8 @@
 						<bottom>70</bottom>
 						<label>$VAR[InfoPanelBottom]</label>
 						<textcolor>unfocused_text</textcolor>
-						<autoscroll delay="7000" time="2000" repeat="7000">Skin.HasSetting(autoscroll)</autoscroll>
-						<visible>!Skin.HasSetting(Enable.AlternateInfo) + Skin.HasSetting(UseLandscape) + [Container.Content(movies) | Container.Content(tvshows) | Container.Content(seasons) | Container.Content(episodes)]</visible>
+						<autoscroll delay="7000" time="2000" repeat="7000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
+						<visible>Skin.HasSetting(Disable.AlternateInfo) + Skin.HasSetting(UseLandscape) + [Container.Content(movies) | Container.Content(tvshows) | Container.Content(seasons) | Container.Content(episodes)]</visible>
 					</control>
 					<!-- CLEARLOGO -->
 					<control type="textbox">
@@ -467,16 +467,16 @@
 						<bottom>70</bottom>
 						<label>$VAR[InfoPanelBottom]</label>
 						<textcolor>unfocused_text</textcolor>
-						<autoscroll delay="7000" time="2000" repeat="7000">Skin.HasSetting(autoscroll)</autoscroll>
-						<visible>!Skin.HasSetting(Enable.AlternateInfo) + !Skin.HasSetting(UseLandscape) + [Container.Content(movies) | Container.Content(tvshows) | Container.Content(seasons)]</visible>
+						<autoscroll delay="7000" time="2000" repeat="7000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
+						<visible>Skin.HasSetting(Disable.AlternateInfo) + !Skin.HasSetting(UseLandscape) + [Container.Content(movies) | Container.Content(tvshows) | Container.Content(seasons)]</visible>
 					</control>
 					<control type="textbox">
 						<height max="335">auto</height>
 						<bottom>70</bottom>
 						<label>$VAR[InfoPanelBottom]</label>
 						<textcolor>unfocused_text</textcolor>
-						<autoscroll delay="7000" time="2000" repeat="7000">Skin.HasSetting(autoscroll)</autoscroll>
-						<visible>!Skin.HasSetting(Enable.AlternateInfo) + !Skin.HasSetting(UseLandscape) + Container.Content(episodes)</visible>
+						<autoscroll delay="7000" time="2000" repeat="7000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
+						<visible>Skin.HasSetting(Disable.AlternateInfo) + !Skin.HasSetting(UseLandscape) + Container.Content(episodes)</visible>
 					</control>
 					<!-- ALTERNATE INFOPANEL PLOT -->
 					<!-- LANDSCAPE -->
@@ -485,24 +485,24 @@
 						<bottom>70</bottom>
 						<label>$VAR[InfoPanelBottom]</label>
 						<textcolor>unfocused_text</textcolor>
-						<autoscroll delay="5000" time="2000" repeat="5000">Skin.HasSetting(autoscroll)</autoscroll>
-						<visible>Skin.HasSetting(Enable.AlternateInfo) + Skin.HasSetting(UseLandscape) + [Container.Content(movies) | Container.Content(seasons)]</visible>
+						<autoscroll delay="5000" time="2000" repeat="5000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
+						<visible>!Skin.HasSetting(Disable.AlternateInfo) + Skin.HasSetting(UseLandscape) + [Container.Content(movies) | Container.Content(seasons)]</visible>
 					</control>
 					<control type="textbox">
 						<height max="90">auto</height>
 						<bottom>70</bottom>
 						<label>$VAR[InfoPanelBottom]</label>
 						<textcolor>unfocused_text</textcolor>
-						<autoscroll delay="5000" time="2000" repeat="5000">Skin.HasSetting(autoscroll)</autoscroll>
-						<visible>Skin.HasSetting(Enable.AlternateInfo) + Skin.HasSetting(UseLandscape) + Container.Content(tvshows)</visible>
+						<autoscroll delay="5000" time="2000" repeat="5000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
+						<visible>!Skin.HasSetting(Disable.AlternateInfo) + Skin.HasSetting(UseLandscape) + Container.Content(tvshows)</visible>
 					</control>
 					<control type="textbox">
 						<height max="210">auto</height>
 						<bottom>70</bottom>
 						<label>$VAR[InfoPanelBottom]</label>
 						<textcolor>unfocused_text</textcolor>
-						<autoscroll delay="5000" time="2000" repeat="5000">Skin.HasSetting(autoscroll)</autoscroll>
-						<visible>Skin.HasSetting(Enable.AlternateInfo) + Skin.HasSetting(UseLandscape) + Container.Content(episodes)</visible>
+						<autoscroll delay="5000" time="2000" repeat="5000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
+						<visible>!Skin.HasSetting(Disable.AlternateInfo) + Skin.HasSetting(UseLandscape) + Container.Content(episodes)</visible>
 					</control>
 					<!-- CLEARLOGO -->
 					<control type="textbox">
@@ -510,16 +510,16 @@
 						<bottom>70</bottom>
 						<label>$VAR[InfoPanelBottom]</label>
 						<textcolor>unfocused_text</textcolor>
-						<autoscroll delay="5000" time="2000" repeat="5000">Skin.HasSetting(autoscroll)</autoscroll>
-						<visible>Skin.HasSetting(Enable.AlternateInfo) + !Skin.HasSetting(UseLandscape) + [Container.Content(movies) | Container.Content(seasons)]</visible>
+						<autoscroll delay="5000" time="2000" repeat="5000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
+						<visible>!Skin.HasSetting(Disable.AlternateInfo) + !Skin.HasSetting(UseLandscape) + [Container.Content(movies) | Container.Content(seasons)]</visible>
 					</control>
 					<control type="textbox">
 						<height max="210">auto</height>
 						<bottom>70</bottom>
 						<label>$VAR[InfoPanelBottom]</label>
 						<textcolor>unfocused_text</textcolor>
-						<autoscroll delay="5000" time="2000" repeat="5000">Skin.HasSetting(autoscroll)</autoscroll>
-						<visible>Skin.HasSetting(Enable.AlternateInfo) + !Skin.HasSetting(UseLandscape) + [Container.Content(tvshows) | Container.Content(episodes)]</visible>
+						<autoscroll delay="5000" time="2000" repeat="5000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
+						<visible>!Skin.HasSetting(Disable.AlternateInfo) + !Skin.HasSetting(UseLandscape) + [Container.Content(tvshows) | Container.Content(episodes)]</visible>
 					</control>
 				</control>
 				<!-- image control -->
@@ -631,7 +631,7 @@
 							<bottom>80</bottom>
 							<label>$VAR[InfoPanel]</label>
 							<textcolor>unfocused_text</textcolor>
-							<autoscroll time="3000" delay="10000" repeat="10000">!System.HasModalDialog + Skin.HasSetting(AutoScroll)</autoscroll>
+							<autoscroll time="3000" delay="10000" repeat="10000">!System.HasModalDialog + !Skin.HasSetting(Disable.AutoScroll)</autoscroll>
 							<visible>Skin.HasSetting(UseLandscape)</visible>
 						</control>
 						<control type="textbox">
@@ -640,7 +640,7 @@
 							<bottom>115</bottom>
 							<label>$VAR[InfoPanel]</label>
 							<textcolor>unfocused_text</textcolor>
-							<autoscroll delay="10000" time="3000" repeat="10000">Skin.HasSetting(autoscroll)</autoscroll>
+							<autoscroll delay="10000" time="3000" repeat="10000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
 							<visible>!Skin.HasSetting(UseLandscape)</visible>
 						</control>
 					</control>
@@ -648,7 +648,7 @@
 						<top>600</top>
 						<width>540</width>
 						<bottom>70</bottom>
-						<autoscroll time="3000" delay="7000" repeat="5000">!System.HasModalDialog + Skin.HasSetting(AutoScroll)</autoscroll>
+						<autoscroll time="3000" delay="7000" repeat="5000">!System.HasModalDialog + !Skin.HasSetting(Disable.AutoScroll)</autoscroll>
 						<label>$VAR[ListBoxInfoVar]</label>
 						<textcolor>unfocused_text</textcolor>
 						<visible>!String.IsEqual(ListItem.DbType,movie) + !String.IsEqual(ListItem.DbType,tvshow) + !String.IsEqual(ListItem.DbType,season) + !String.IsEqual(ListItem.DbType,episode) + !String.IsEqual(ListItem.DBType,song)</visible>
@@ -660,7 +660,7 @@
 							<top>503</top>
 							<width>540</width>
 							<bottom>80</bottom>
-							<autoscroll time="3000" delay="7000" repeat="5000">!System.HasModalDialog + Skin.HasSetting(AutoScroll)</autoscroll>
+							<autoscroll time="3000" delay="7000" repeat="5000">!System.HasModalDialog + !Skin.HasSetting(Disable.AutoScroll)</autoscroll>
 							<label>$VAR[InfoPanelEpisode]</label>
 							<textcolor>unfocused_text</textcolor>
 						</control>
@@ -679,7 +679,7 @@
 						<top>600</top>
 						<width>540</width>
 						<bottom>70</bottom>
-						<autoscroll time="3000" delay="3000" repeat="5000">!System.HasModalDialog + Skin.HasSetting(AutoScroll)</autoscroll>
+						<autoscroll time="3000" delay="3000" repeat="5000">!System.HasModalDialog + !Skin.HasSetting(Disable.AutoScroll)</autoscroll>
 						<label>$VAR[ListBoxInfoVar]</label>
 						<textcolor>unfocused_text</textcolor>
 						<visible>String.IsEqual(ListItem.DBType,song)</visible>
