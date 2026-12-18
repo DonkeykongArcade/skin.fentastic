@@ -116,7 +116,7 @@
 						<height>295</height>
 						<label fallback="19055">$INFO[ListItem.Plot]</label>
 						<textcolor>unfocused_text</textcolor>
-						<autoscroll delay="10000" time="5000" repeat="10000">Skin.HasSetting(AutoScroll)</autoscroll>
+						<autoscroll delay="10000" time="5000" repeat="10000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
 						<visible>Integer.IsGreater(Container(4000).NumItems,0)</visible>
 						<visible>!Control.HasFocus(138)</visible>
 					</control>
@@ -127,7 +127,7 @@
 						<height>295</height>
 						<label fallback="19055">$INFO[ListItem.Plot]</label>
 						<textcolor>focused_text</textcolor>
-						<autoscroll delay="10000" time="5000" repeat="10000">Skin.HasSetting(AutoScroll)</autoscroll>
+						<autoscroll delay="10000" time="5000" repeat="10000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
 						<visible>Integer.IsGreater(Container(4000).NumItems,0)</visible>
 						<visible>Control.HasFocus(138)</visible>
 					</control>
@@ -137,7 +137,7 @@
 						<width>1125</width>
 						<height>295</height>
 						<label fallback="19055">$INFO[ListItem.Plot]</label>
-						<autoscroll delay="10000" time="5000" repeat="10000">Skin.HasSetting(AutoScroll)</autoscroll>
+						<autoscroll delay="10000" time="5000" repeat="10000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
 						<visible>!Integer.IsGreater(Container(4000).NumItems,0)</visible>
 					</control>
 				</control>
@@ -680,7 +680,7 @@
 			<width>1920</width>
 			<bottom>0</bottom>
 			<height>70</height>
-			<include>MediaFlags</include>
+			<include condition="Skin.HasSetting(show_mediaflags)">MediaFlags</include>
 			<control type="group">
 				<visible>Control.HasFocus(50) + !String.IsEqual(ListItem.DBType,set)</visible>
 				<animation effect="fade" time="200">VisibleChange</animation>

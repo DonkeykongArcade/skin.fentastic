@@ -1348,3 +1348,13 @@ msgstr "[B]セットアップガイド[/B]"
 msgctxt "#31740"
 msgid "Make profile selectable"
 msgstr "プロフィールを選択可能にする"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31741"
+msgid "Show watched episode indicator"
+msgstr "Shicho-zumi episodo-suu o hyouji"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31742"
+msgid "Show the watched episode count and eye icon on TV show widgets."
+msgstr "TV bangumi widget ni shicho-zumi episodo-suu to me no aikon o hyouji shimasu."

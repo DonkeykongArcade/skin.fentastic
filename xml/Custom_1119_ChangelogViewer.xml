@@ -72,7 +72,7 @@
 				<textcolor>unfocused_text</textcolor>
 				<include>Changelog</include>
 				<visible>!String.IsEmpty(Window(skinsettings).Property(Changelog))</visible>
-				<autoscroll delay="10000" time="3000" repeat="10000">Skin.HasSetting(autoscroll)</autoscroll>
+				<autoscroll delay="10000" time="3000" repeat="10000">!Skin.HasSetting(Disable.AutoScroll)</autoscroll>
 			</control>
 			<control type="scrollbar" id="61">
 				<left>1393</left>

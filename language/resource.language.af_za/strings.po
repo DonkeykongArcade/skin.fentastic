@@ -1085,3 +1085,13 @@ msgstr ""
 msgctxt "#31740"
 msgid "Make profile selectable"
 msgstr "Maak profiel kiesbaar"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31741"
+msgid "Show watched episode indicator"
+msgstr "Wys episode-aanwyser"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31742"
+msgid "Show the watched episode count and eye icon on TV show widgets."
+msgstr "Wys die aantal gekykte episodes en oogikoon in TV-programlegstukke."

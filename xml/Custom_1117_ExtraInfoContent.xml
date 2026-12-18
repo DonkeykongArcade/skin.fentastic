@@ -2,9 +2,12 @@
 <includes>
   <include name="Changelog">
     <label>[B][COLOR accent_color]Version $INFO[System.AddonVersion(skin.fentastic)][/COLOR][/B]
+      -Added new stacked category widget options to customize opacity of icon, style of category visualization or click behavior
+
+[B][COLOR accent_color]Version 1.0.34[/COLOR][/B]
 - Reworked Profile handling and setting
 
-[B][COLOR accent_color]Version 1.0.32[/COLOR][/B]
+[B][COLOR accent_color]Version 1.0.33[/COLOR][/B]
 - Added remove search history to search window
 - Fixed widget refresh after leaving search window
 

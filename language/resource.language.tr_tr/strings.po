@@ -1325,3 +1325,13 @@ msgstr "[B]Kurulum Kılavuzu[/B]"
 msgctxt "#31740"
 msgid "Make profile selectable"
 msgstr "Profil seçilebilir olsun"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31741"
+msgid "Show watched episode indicator"
+msgstr "Izlenen bolum gostergesini goster"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31742"
+msgid "Show the watched episode count and eye icon on TV show widgets."
+msgstr "TV widgetlarinda izlenen bolum sayisini ve goz simgesini gosterir."

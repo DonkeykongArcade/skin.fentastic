@@ -1325,3 +1325,13 @@ msgstr "[B]Hulplijn instellen[/B]"
 msgctxt "#31740"
 msgid "Make profile selectable"
 msgstr "Profiel selecteerbaar maken"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31741"
+msgid "Show watched episode indicator"
+msgstr "Indicator bekeken afleveringen weergeven"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31742"
+msgid "Show the watched episode count and eye icon on TV show widgets."
+msgstr "Toont het aantal bekeken afleveringen en het oogpictogram in widgets voor tv-series."

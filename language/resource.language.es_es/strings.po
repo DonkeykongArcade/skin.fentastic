@@ -1386,3 +1386,13 @@ msgstr "[B]Guía de configuración[/B]"
 msgctxt "#31740"
 msgid "Make profile selectable"
 msgstr "Permitir seleccionar el perfil"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31741"
+msgid "Show watched episode indicator"
+msgstr "Mostrar indicador de episodios vistos"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31742"
+msgid "Show the watched episode count and eye icon on TV show widgets."
+msgstr "Muestra el numero de episodios vistos y el icono del ojo en widgets de series."
