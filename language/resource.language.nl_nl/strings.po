@@ -1335,3 +1335,28 @@ msgstr "Indicator bekeken afleveringen weergeven"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "Toont het aantal bekeken afleveringen en het oogpictogram in widgets voor tv-series."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "Uiterlijk en gevoel"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "Widget"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "Algemeen uiterlijk en gevoel van de skin instellen"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "Hoofdmenu-items van het startscherm instellen"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "Algemeen gedrag van widgets instellen"

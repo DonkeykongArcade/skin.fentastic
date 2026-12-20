@@ -1095,3 +1095,28 @@ msgstr "Show watched episode indicator"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "Show the watched episode count and eye icon on TV show widgets."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "Itxura eta erabilera"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "Widgeta"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "Konfiguratu azalaren itxura eta erabilera orokorra"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "Konfiguratu hasierako pantailako menu nagusiko elementuak"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "Konfiguratu widgeten portaera orokorra"

@@ -1095,3 +1095,28 @@ msgstr "Pokazvane indikator gledani epizodi"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "Pokazva broya gledani epizodi i ikonata oko v widgetite za seriali."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "Визия и усещане"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "Уиджет"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "Настройване на цялостната визия на облика"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "Настройване на елементите от главното меню на началния екран"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "Настройване на общото поведение на уиджетите"

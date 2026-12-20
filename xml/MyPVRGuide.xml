@@ -16,6 +16,7 @@
 				<include>Visible_Right</include>
 				<control type="group">
 					<top>140</top>
+					<width>100%</width>
 					<depth>DepthContentPanel</depth>
 					<control type="image">
 						<left>0</left>
@@ -55,10 +56,11 @@
 					</control>
 					<control type="fixedlist" id="11">
 						<top>0</top>
-						<left>40</left>
-						<right>40</right>
-						<onleft>noop</onleft>
-						<onright>noop</onright>
+						<left>2%</left>
+						<width>96%</width>
+						<height>50</height>
+						<onleft condition="!Skin.HasSetting(touchmode)">noop</onleft>
+						<onright condition="!Skin.HasSetting(touchmode)">noop</onright>
 						<onup>63</onup>
 						<ondown>63</ondown>
 						<orientation>horizontal</orientation>
@@ -83,7 +85,7 @@
 								<height>50</height>
 								<texture colordiffuse="button_focus">colors/white.png</texture>
 								<animation effect="fade" end="30" condition="true">Conditional</animation>
-								<visible>!Control.HasFocus(11)</visible>
+							<visible>!Control.HasFocus(11)</visible>
 							</control>
 							<control type="label">
 								<left>5</left>

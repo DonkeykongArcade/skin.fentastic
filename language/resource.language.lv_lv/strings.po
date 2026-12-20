@@ -1099,3 +1099,28 @@ msgstr "Show watched episode indicator"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "Show the watched episode count and eye icon on TV show widgets."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "Izskats un darbība"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "Logrīks"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "Konfigurēt ādas kopējo izskatu un darbību"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "Konfigurēt sākuma ekrāna galvenās izvēlnes vienumus"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "Konfigurēt logrīku vispārējo darbību"

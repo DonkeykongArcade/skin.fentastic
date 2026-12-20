@@ -1335,3 +1335,28 @@ msgstr "Pokaz wskaznik obejrzanych odcinkow"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "Pokazuje liczbe obejrzanych odcinkow i ikone oka w widzetach seriali."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "Wygląd i działanie"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "Widżet"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "Konfiguruj ogólny wygląd i działanie skóry"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "Konfiguruj pozycje menu głównego ekranu głównego"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "Konfiguruj ogólne działanie widżetów"

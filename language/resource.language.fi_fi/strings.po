@@ -1095,3 +1095,28 @@ msgstr "Nayta katsottujen jaksojen ilmaisin"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "Nayttaa katsottujen jaksojen maaran ja silmakuvakkeen tv-sarjojen widgeteissa."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "Ulkoasu ja tuntuma"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "Widget"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "Määritä skinin yleinen ulkoasu ja tuntuma"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "Määritä aloitusnäytön päävalikon kohteet"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "Määritä widgettien yleinen toiminta"

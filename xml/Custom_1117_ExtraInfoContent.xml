@@ -2,7 +2,10 @@
 <includes>
   <include name="Changelog">
     <label>[B][COLOR accent_color]Version $INFO[System.AddonVersion(skin.fentastic)][/COLOR][/B]
-      -Added new stacked category widget options to customize opacity of icon, style of category visualization or click behavior
+      -Reorganized and improved the settings menu for better usability and easier navigation
+
+[B][COLOR accent_color]Version 1.0.34[/COLOR][/B]
+-Added new stacked category widget options to customize opacity of icon, style of category visualization or click behavior
 
 [B][COLOR accent_color]Version 1.0.34[/COLOR][/B]
 - Reworked Profile handling and setting

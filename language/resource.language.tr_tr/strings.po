@@ -1335,3 +1335,28 @@ msgstr "Izlenen bolum gostergesini goster"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "TV widgetlarinda izlenen bolum sayisini ve goz simgesini gosterir."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "Görünüm ve his"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "Araç takımı"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "Temanın genel görünümünü yapılandırın"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "Ana ekranın ana menü öğelerini yapılandırın"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "Araç takımlarının genel davranışını yapılandırın"

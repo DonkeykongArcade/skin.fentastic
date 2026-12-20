@@ -1095,3 +1095,28 @@ msgstr "Hien thi chi bao tap da xem"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "Hien thi so tap da xem va bieu tuong con mat trong widget chuong trinh TV."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "Giao diện và cảm nhận"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "Tiện ích"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "Cấu hình giao diện tổng thể của skin"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "Cấu hình các mục menu chính trên màn hình chính"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "Cấu hình hoạt động chung của tiện ích"

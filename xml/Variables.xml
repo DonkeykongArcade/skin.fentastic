@@ -415,12 +415,14 @@
 		<value condition="Control.HasFocus(6067)">$LOCALIZE[31664]</value>
 		<value condition="Control.HasFocus(6220)">$LOCALIZE[31665]</value>
 		<value condition="Control.HasFocus(6221)">$LOCALIZE[31666]</value>
-		<value condition="Container(9000).HasFocus(1)">$LOCALIZE[31129]</value>
-		<value condition="Container(9000).HasFocus(2)">$LOCALIZE[31667]</value>
+		<value condition="Container(9000).HasFocus(1)">$LOCALIZE[31746]</value>
+		<value condition="Container(9000).HasFocus(5)">$LOCALIZE[31129]</value>
+		<value condition="Container(9000).HasFocus(2)">$LOCALIZE[31745]</value>
 		<value condition="Container(9000).HasFocus(3)">$LOCALIZE[31668]</value>
 		<value condition="Container(9000).HasFocus(4)">$LOCALIZE[31669]</value>
 		<value condition="Container(9000).HasFocus(6)">$LOCALIZE[31169]</value>
 		<value condition="Container(9000).HasFocus(7)">$LOCALIZE[31171]</value>
+		<value condition="Container(9000).HasFocus(9)">$LOCALIZE[31747]</value>
 	</variable>
 	<variable name="SkinSettingOSDAutoCloseTime">
 		<value condition="!String.IsEmpty(Skin.String(OSDAutoCloseTime))">$INFO[Skin.String(OSDAutoCloseTime)]</value>

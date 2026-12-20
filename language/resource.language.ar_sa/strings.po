@@ -1107,3 +1107,28 @@ msgstr "Izhar moashir al halaqat almushahada"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "Yuzhir adad al halaqat almushahada wa ayna al ain fi widget al musalsalat."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "المظهر والتصميم"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "أداة واجهة"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "ضبط المظهر العام للواجهة"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "ضبط عناصر القائمة الرئيسية للشاشة الرئيسية"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "ضبط السلوك العام لأدوات الواجهة"

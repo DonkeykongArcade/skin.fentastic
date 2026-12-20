@@ -1095,3 +1095,28 @@ msgstr "Megnezett epizodok jelzojenek megjelenitese"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "Megjeleniti a megnezett epizodok szamat es a szem ikont a sorozatok widgetjeiben."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "Megjelenés és működés"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "Widget"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "A felület általános megjelenésének és működésének beállítása"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "A kezdőképernyő főmenüelemeinek beállítása"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "A widgetek általános működésének beállítása"

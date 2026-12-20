@@ -1101,3 +1101,28 @@ msgstr "Show watched episode indicator"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "Show the watched episode count and eye icon on TV show widgets."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "രൂപവും അനുഭവവും"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "വിജറ്റ്"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "സ്കിന്നിന്റെ പൊതുവായ രൂപവും അനുഭവവും ക്രമീകരിക്കുക"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "ഹോം സ്ക്രീനിലെ പ്രധാന മെനു ഇനങ്ങൾ ക്രമീകരിക്കുക"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "വിജറ്റുകളുടെ പൊതുവായ പ്രവർത്തനം ക്രമീകരിക്കുക"

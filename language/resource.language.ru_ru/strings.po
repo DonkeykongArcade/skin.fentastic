@@ -1399,3 +1399,28 @@ msgstr "Pokazyvat indikator prosmotrennykh seriy"
 msgctxt "#31742"
 msgid "Show the watched episode count and eye icon on TV show widgets."
 msgstr "Pokazyvaet chislo prosmotrennykh seriy i znachok glaza v vidzhetakh serialov."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31743"
+msgid "Look and Feel"
+msgstr "Внешний вид и оформление"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31744"
+msgid "Widget"
+msgstr "Виджет"
+
+#: /xml/Variables.xml
+msgctxt "#31745"
+msgid "Configure general skin look and feel"
+msgstr "Настроить общий внешний вид и оформление темы"
+
+#: /xml/Variables.xml
+msgctxt "#31746"
+msgid "Configure home screen main menu items"
+msgstr "Настроить пункты главного меню домашнего экрана"
+
+#: /xml/Variables.xml
+msgctxt "#31747"
+msgid "Configure general widget behavior"
+msgstr "Настроить общее поведение виджетов"
