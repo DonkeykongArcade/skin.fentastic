@@ -1116,6 +1116,19 @@ msgctxt "#31746"
 msgid "Configure home screen main menu items"
 msgstr "Configurar os elementos do menú principal da pantalla de inicio"
 
+#: /xml/Includes_Home.xml
+msgctxt "#31748"
+msgid "Clear"
+msgstr "Limpar"
+
+msgctxt "#31749"
+msgid "Filter"
+msgstr "Filtrar"
+
+msgctxt "#31750"
+msgid "No matching results"
+msgstr "Non hai resultados coincidentes"
+
 #: /xml/Variables.xml
 msgctxt "#31747"
 msgid "Configure general widget behavior"

@@ -1356,6 +1356,19 @@ msgctxt "#31746"
 msgid "Configure home screen main menu items"
 msgstr "Ana ekranın ana menü öğelerini yapılandırın"
 
+#: /xml/Includes_Home.xml
+msgctxt "#31748"
+msgid "Clear"
+msgstr "Temizle"
+
+msgctxt "#31749"
+msgid "Filter"
+msgstr "Filtrele"
+
+msgctxt "#31750"
+msgid "No matching results"
+msgstr "Eşleşen sonuç yok"
+
 #: /xml/Variables.xml
 msgctxt "#31747"
 msgid "Configure general widget behavior"

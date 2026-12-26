@@ -1379,6 +1379,19 @@ msgctxt "#31746"
 msgid "Configure home screen main menu items"
 msgstr "ホーム画面のメインメニュー項目を設定します"
 
+#: /xml/Includes_Home.xml
+msgctxt "#31748"
+msgid "Clear"
+msgstr "消去"
+
+msgctxt "#31749"
+msgid "Filter"
+msgstr "フィルター"
+
+msgctxt "#31750"
+msgid "No matching results"
+msgstr "一致する結果がありません"
+
 #: /xml/Variables.xml
 msgctxt "#31747"
 msgid "Configure general widget behavior"

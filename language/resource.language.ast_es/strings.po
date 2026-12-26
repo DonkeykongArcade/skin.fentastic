@@ -1122,6 +1122,19 @@ msgctxt "#31746"
 msgid "Configure home screen main menu items"
 msgstr "Configurar los elementos del menú principal de la pantalla d’aniciu"
 
+#: /xml/Includes_Home.xml
+msgctxt "#31748"
+msgid "Clear"
+msgstr "Llimpiar"
+
+msgctxt "#31749"
+msgid "Filter"
+msgstr "Filtrar"
+
+msgctxt "#31750"
+msgid "No matching results"
+msgstr "Nun hai resultaos coincidentes"
+
 #: /xml/Variables.xml
 msgctxt "#31747"
 msgid "Configure general widget behavior"

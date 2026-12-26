@@ -1116,6 +1116,19 @@ msgctxt "#31746"
 msgid "Configure home screen main menu items"
 msgstr "Määritä aloitusnäytön päävalikon kohteet"
 
+#: /xml/Includes_Home.xml
+msgctxt "#31748"
+msgid "Clear"
+msgstr "Tyhjennä"
+
+msgctxt "#31749"
+msgid "Filter"
+msgstr "Suodata"
+
+msgctxt "#31750"
+msgid "No matching results"
+msgstr "Ei vastaavia tuloksia"
+
 #: /xml/Variables.xml
 msgctxt "#31747"
 msgid "Configure general widget behavior"

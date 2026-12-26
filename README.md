@@ -10,6 +10,8 @@ CRT 4:3 support for all viewtypes, including WideWall and WideInfoWall. This wil
 
 **Version 1.0.36**
 Reorganized and improved the settings menu for better usability and easier navigation
+Added filter options to the stacked category widgets
+Improved touch recognition for better usability
 
 **Version 1.0.35**
 Added new stacked category widget options to customize opacity of icon, style of category visualization or click behavior

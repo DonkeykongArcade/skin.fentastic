@@ -1116,6 +1116,19 @@ msgctxt "#31746"
 msgid "Configure home screen main menu items"
 msgstr "กำหนดรายการเมนูหลักของหน้าจอหลัก"
 
+#: /xml/Includes_Home.xml
+msgctxt "#31748"
+msgid "Clear"
+msgstr "ล้าง"
+
+msgctxt "#31749"
+msgid "Filter"
+msgstr "ตัวกรอง"
+
+msgctxt "#31750"
+msgid "No matching results"
+msgstr "ไม่มีผลลัพธ์ที่ตรงกัน"
+
 #: /xml/Variables.xml
 msgctxt "#31747"
 msgid "Configure general widget behavior"

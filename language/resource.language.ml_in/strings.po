@@ -1122,6 +1122,19 @@ msgctxt "#31746"
 msgid "Configure home screen main menu items"
 msgstr "ഹോം സ്ക്രീനിലെ പ്രധാന മെനു ഇനങ്ങൾ ക്രമീകരിക്കുക"
 
+#: /xml/Includes_Home.xml
+msgctxt "#31748"
+msgid "Clear"
+msgstr "മായ്ക്കുക"
+
+msgctxt "#31749"
+msgid "Filter"
+msgstr "ഫിൽട്ടർ"
+
+msgctxt "#31750"
+msgid "No matching results"
+msgstr "പൊരുത്തപ്പെടുന്ന ഫലങ്ങളൊന്നുമില്ല"
+
 #: /xml/Variables.xml
 msgctxt "#31747"
 msgid "Configure general widget behavior"

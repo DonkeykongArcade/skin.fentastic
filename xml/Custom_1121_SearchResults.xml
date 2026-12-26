@@ -33,7 +33,6 @@
 					<animation effect="fade" start="100" end="0" time="0" condition="!String.IsEmpty(Window(Home).Property(fentastic.search_loading))">Conditional</animation>
 					<visible allowhiddenfocus="true">!String.IsEmpty(Skin.String(SearchInput)) + String.IsEmpty(Skin.String(DatabaseStatus))</visible>
 						<include>WidgetGroupListCommon</include>
-						<pagecontrol>27099</pagecontrol>
 						<include content="WidgetListBigPoster" condition="!Skin.HasSetting(HideMovieResults)">
               <param name="content_path" value="$VAR[SearchProviderMoviesVar]"/>
               <param name="widget_header" value="$LOCALIZE[342]"/>
@@ -125,9 +124,6 @@
 							<param name="list_id" value="270191"/>
 						</include>
 					</control>
-					<include content="WidgetScrollbar" condition="Skin.HasSetting(touchmode)">
-						<param name="scrollbar_id" value="27099"/>
-					</include>
 					<control type="group">
 						<left>689</left>
 						<top>500</top>

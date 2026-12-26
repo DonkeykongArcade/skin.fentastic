@@ -1122,6 +1122,19 @@ msgctxt "#31746"
 msgid "Configure home screen main menu items"
 msgstr "Whirihorahia ngā tūemi tahua matua o te mata kāinga"
 
+#: /xml/Includes_Home.xml
+msgctxt "#31748"
+msgid "Clear"
+msgstr "Whakawātea"
+
+msgctxt "#31749"
+msgid "Filter"
+msgstr "Tātari"
+
+msgctxt "#31750"
+msgid "No matching results"
+msgstr "Kāore he hua e hāngai ana"
+
 #: /xml/Variables.xml
 msgctxt "#31747"
 msgid "Configure general widget behavior"

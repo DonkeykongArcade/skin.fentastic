@@ -1117,6 +1117,19 @@ msgctxt "#31746"
 msgid "Configure home screen main menu items"
 msgstr "Поставете ги ставките од главното мени на почетниот екран"
 
+#: /xml/Includes_Home.xml
+msgctxt "#31748"
+msgid "Clear"
+msgstr "Исчисти"
+
+msgctxt "#31749"
+msgid "Filter"
+msgstr "Филтер"
+
+msgctxt "#31750"
+msgid "No matching results"
+msgstr "Нема соодветни резултати"
+
 #: /xml/Variables.xml
 msgctxt "#31747"
 msgid "Configure general widget behavior"

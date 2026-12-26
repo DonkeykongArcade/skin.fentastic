@@ -246,6 +246,7 @@
 				<height>90</height>
 				<width>1350</width>
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,$PARAM[item_treshold]) | [Container($PARAM[list_id]).IsUpdating + Integer.IsEqual(Container($PARAM[list_id]).NumItems,0)] | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
+				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
 				<visible>$PARAM[visible]</visible>
 				<control type="grouplist">
 					<width>1350</width>
@@ -481,7 +482,7 @@
 				<param name="posy" value="240"/>
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>72</left>
 				<top>115</top>
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
@@ -489,13 +490,15 @@
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
 				<right>0</right>
 				<height>410</height>
+				<hitrect x="86" y="138" w="2474" h="288" />
 				<onclick condition="$PARAM[onclick_condition]">$PARAM[onclick_action]</onclick>
 				<include content="WidgetListCommon">
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
 				<itemlayout width="225" height="393">
 					<control type="group">
-						<left>68</left>
+						<left>-4</left>
+						<width>157</width>
 						<top>15</top>
 						<include content="InfoWallMovieLayout">
 						<param name="focused" value="false" />
@@ -506,7 +509,8 @@
 				<focusedlayout width="225" height="393">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>68</left>
+						<left>-4</left>
+						<width>157</width>
 						<top>15</top>
 						<include content="InfoWallMovieLayout">
 						<param name="focused" value="true" />
@@ -531,7 +535,7 @@
 				<param name="posy" value="240"/>
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>72</left>
 				<top>115</top>
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
@@ -539,13 +543,15 @@
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<right>0</right>
 				<height>465</height>
+				<hitrect x="86" y="138" w="2474" h="343" />
 				<onclick condition="$PARAM[onclick_condition]">$PARAM[onclick_action]</onclick>
 				<include content="WidgetListCommon">
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
 				<itemlayout width="269" height="393">
 					<control type="group">
-						<left>68</left>
+						<left>-4</left>
+						<width>201</width>
 						<top>15</top>
 						<include content="BigInfoWallMovieLayout">
 						<param name="focused" value="false" />
@@ -556,7 +562,8 @@
 				<focusedlayout width="269" height="393">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>68</left>
+						<left>-4</left>
+						<width>201</width>
 						<top>15</top>
 						<include content="BigInfoWallMovieLayout">
 						<param name="focused" value="true" />
@@ -575,14 +582,16 @@
         <param name="label">$PARAM[widget_header]</param>
         <param name="list_id" value="$PARAM[list_id]" />
       </include>
-			<include content="BusyListSpinnerWidget">
+			<include content="BusyListSpinner">
 				<param name="list_id" value="$PARAM[list_id]" />
+				<param name="posy" value="240" />
 			</include>
       <control type="fixedlist" id="$PARAM[list_id]">
-        <left>0</left>
+        <left>72</left>
         <top>115</top> 
         <right>0</right>
         <height>410</height>
+        <hitrect x="86" y="138" w="2474" h="288" />
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>5</movement>
@@ -591,7 +600,8 @@
         </include>
         <itemlayout width="225" height="393">
           <control type="group">
-            <left>68</left>
+            <left>-4</left>
+            <width>157</width>
             <top>15</top>
             <include content="InfoWallMovieLayout">
             <param name="focused" value="false" />
@@ -602,7 +612,8 @@
         <focusedlayout width="225" height="393">
           <control type="group">
             <depth>DepthContentPopout</depth>
-            <left>68</left>
+            <left>-4</left>
+            <width>157</width>
             <top>15</top>
             <include content="InfoWallMovieLayout">
             <param name="focused" value="true" />
@@ -621,14 +632,18 @@
         <param name="label">$PARAM[widget_header]</param>
         <param name="list_id" value="$PARAM[list_id]" />
       </include>
-			<include content="BusyListSpinnerWidget">
+			<include content="BusyListSpinner">
 				<param name="list_id" value="$PARAM[list_id]" />
+				<param name="posy" value="240" />
 			</include>
       <control type="fixedlist" id="$PARAM[list_id]">
-        <left>0</left>
+        <left>72</left>
         <top>115</top> 
         <right>0</right>
         <height>465</height>
+        <hitrect x="86" y="138" w="2474" h="343" />
+				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
+				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
@@ -638,7 +653,8 @@
         </include>
         <itemlayout width="269" height="393">
           <control type="group">
-            <left>68</left>
+            <left>-4</left>
+            <width>201</width>
             <top>15</top>
             <include content="BigInfoWallMovieLayout">
             <param name="focused" value="false" />
@@ -649,7 +665,8 @@
         <focusedlayout width="269" height="393">
           <control type="group">
             <depth>DepthContentPopout</depth>
-            <left>68</left>
+            <left>-4</left>
+            <width>201</width>
             <top>15</top>
             <include content="BigInfoWallMovieLayout">
             <param name="focused" value="true" />
@@ -674,7 +691,7 @@
 				<param name="posy" value="185"/>
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>72</left>
 				<top>115</top>
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
@@ -682,13 +699,15 @@
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
 				<right>0</right>
 				<height>307</height>
+				<hitrect x="86" y="138" w="2474" h="186" />
 				<onclick condition="$PARAM[onclick_condition]">$PARAM[onclick_action]</onclick>
 				<include content="WidgetListCommon">
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
 				<itemlayout width="337" height="347">
 					<control type="group">
-						<left>68</left>
+						<left>-4</left>
+						<width>269</width>
 						<top>15</top>
 						<include content="WideInfoWallMovieLayout">
 						<param name="focused" value="false" />
@@ -699,7 +718,8 @@
 				<focusedlayout width="337" height="347">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>68</left>
+						<left>-4</left>
+						<width>269</width>
 						<top>15</top>
 						<include content="WideInfoWallMovieLayout">
 						<param name="focused" value="true" />
@@ -724,7 +744,7 @@
 				<param name="posy" value="185"/>
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>72</left>
 				<top>115</top>
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
@@ -732,13 +752,15 @@
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
 				<right>0</right>
 				<height>366</height>
+				<hitrect x="86" y="138" w="2474" h="245" />
 				<onclick condition="$PARAM[onclick_condition]">$PARAM[onclick_action]</onclick>
 				<include content="WidgetListCommon">
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
 				<itemlayout width="448" height="347">
 					<control type="group">
-						<left>68</left>
+						<left>-4</left>
+						<width>380</width>
 						<top>15</top>
 						<include content="BigWideInfoWallMovieLayout">
 						<param name="focused" value="false" />
@@ -749,7 +771,8 @@
 				<focusedlayout width="448" height="347">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>68</left>
+						<left>-4</left>
+						<width>380</width>
 						<top>15</top>
 						<include content="BigWideInfoWallMovieLayout">
 						<param name="focused" value="true" />
@@ -769,24 +792,27 @@
 				<param name="label">$PARAM[widget_header]</param>
 				<param name="list_id" value="$PARAM[list_id]"/>
 			</include>
-			<include content="BusyListSpinnerWidget">
+			<include content="BusyListSpinner">
 				<param name="list_id" value="$PARAM[list_id]" />
+				<param name="posy" value="185" />
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>72</left>
 				<top>115</top>
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>3</movement>
 				<right>0</right>
 				<height>307</height>
+				<hitrect x="86" y="138" w="2474" h="186" />
 				<include content="WidgetListCommonStacked">
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
 				<onclick condition="$PARAM[onclick_condition]">$PARAM[onclick_action]</onclick>
 				<itemlayout width="337" height="347">
 					<control type="group">
-						<left>68</left>
+						<left>-4</left>
+						<width>269</width>
 						<top>15</top>
 						<include content="WideInfoWallMovieLayout">
 						<param name="focused" value="false" />
@@ -797,7 +823,8 @@
 				<focusedlayout width="337" height="347">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>68</left>
+						<left>-4</left>
+						<width>269</width>
 						<top>15</top>
 						<include content="WideInfoWallMovieLayout">
 						<param name="focused" value="true" />
@@ -817,24 +844,27 @@
 				<param name="label">$PARAM[widget_header]</param>
 				<param name="list_id" value="$PARAM[list_id]"/>
 			</include>
-			<include content="BusyListSpinnerWidget">
+			<include content="BusyListSpinner">
 				<param name="list_id" value="$PARAM[list_id]" />
+				<param name="posy" value="185" />
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>72</left>
 				<top>115</top>
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>2</movement>
 				<right>0</right>
 				<height>366</height>
+				<hitrect x="86" y="138" w="2474" h="245" />
 				<include content="WidgetListCommonStacked">
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
 				<onclick condition="$PARAM[onclick_condition]">$PARAM[onclick_action]</onclick>
 				<itemlayout width="448" height="347">
 					<control type="group">
-						<left>68</left>
+						<left>-4</left>
+						<width>380</width>
 						<top>15</top>
 						<include content="BigWideInfoWallMovieLayout">
 						<param name="focused" value="false" />
@@ -845,7 +875,8 @@
 				<focusedlayout width="448" height="347">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>68</left>
+						<left>-4</left>
+						<width>380</width>
 						<top>15</top>
 						<include content="BigWideInfoWallMovieLayout">
 						<param name="focused" value="true" />
@@ -878,11 +909,14 @@
 			</include>
 			<!-- Widget Height Spacing -->
 			<control type="fixedlist" id="$PARAM[list_id]">
+				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
+				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
-				<left>0</left>
+				<left>74</left>
 				<top>101</top>
 				<right>0</right>
 				<height>381</height>
+				<hitrect x="88" y="134" w="2472" h="247" />
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>3</movement>
@@ -893,7 +927,8 @@
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
 				<itemlayout width="337" height="550">
 					<control type="group">
-						<left>70</left>
+						<left>-4</left>
+						<width>267</width>
 						<top>5</top>
 						<include content="InfoWallEpisodeLayout">
 							<param name="focused" value="false" />
@@ -908,7 +943,8 @@
 				<focusedlayout width="337" height="550">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>70</left>
+						<left>-4</left>
+						<width>267</width>
 						<top>5</top>
 						<include content="InfoWallEpisodeLayout">
 							<param name="focused" value="true" />
@@ -946,10 +982,11 @@
 			<!-- Widget Height Spacing -->
 			<control type="fixedlist" id="$PARAM[list_id]">
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
-				<left>0</left>
+				<left>74</left>
 				<top>106</top>
 				<right>0</right>
 				<height>441</height>
+				<hitrect x="88" y="139" w="2472" h="305" />
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>2</movement>
@@ -960,7 +997,8 @@
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
 				<itemlayout width="448" height="550">
 					<control type="group">
-						<left>70</left>
+						<left>-4</left>
+						<width>378</width>
 						<top>5</top>
 						<include content="BigInfoWallEpisodeLayout">
 							<param name="focused" value="false" />
@@ -975,7 +1013,8 @@
 				<focusedlayout width="448" height="550">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>70</left>
+						<left>-4</left>
+						<width>378</width>
 						<top>5</top>
 						<include content="BigInfoWallEpisodeLayout">
 							<param name="focused" value="true" />
@@ -1006,25 +1045,29 @@
 				<param name="label">$PARAM[widget_header]</param>
 				<param name="list_id" value="$PARAM[list_id]"/>
 			</include>
-			<include content="BusyListSpinnerWidget">
+			<include content="BusyListSpinner">
 				<param name="list_id" value="$PARAM[list_id]" />
+				<param name="posy" value="210" />
 			</include>
 			<!-- Widget Height Spacing -->
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>74</left>
 				<top>101</top>
 				<right>0</right>
 				<height>381</height>
+				<hitrect x="88" y="134" w="2472" h="247" />
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>3</movement>
 				<include content="WidgetListCommonStacked">
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
+				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
 				<visible>$PARAM[visible]</visible>
 				<itemlayout width="337" height="550">
 					<control type="group">
-						<left>70</left>
+						<left>-4</left>
+						<width>267</width>
 						<top>5</top>
 						<include content="InfoWallEpisodeLayout">
 							<param name="focused" value="false" />
@@ -1039,7 +1082,8 @@
 				<focusedlayout width="337" height="550">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>70</left>
+						<left>-4</left>
+						<width>267</width>
 						<top>5</top>
 						<include content="InfoWallEpisodeLayout">
 							<param name="focused" value="true" />
@@ -1070,25 +1114,29 @@
 				<param name="label">$PARAM[widget_header]</param>
 				<param name="list_id" value="$PARAM[list_id]"/>
 			</include>
-			<include content="BusyListSpinnerWidget">
+			<include content="BusyListSpinner">
 				<param name="list_id" value="$PARAM[list_id]" />
+				<param name="posy" value="210" />
 			</include>
 			<!-- Widget Height Spacing -->
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>74</left>
 				<top>106</top>
 				<right>0</right>
 				<height>441</height>
+				<hitrect x="88" y="139" w="2472" h="305" />
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>2</movement>
 				<include content="WidgetListCommonStacked">
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
+				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
 				<visible>$PARAM[visible]</visible>
 				<itemlayout width="448" height="550">
 					<control type="group">
-						<left>70</left>
+						<left>-4</left>
+						<width>378</width>
 						<top>5</top>
 						<include content="BigInfoWallEpisodeLayout">
 							<param name="focused" value="false" />
@@ -1103,7 +1151,8 @@
 				<focusedlayout width="448" height="550">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>70</left>
+						<left>-4</left>
+						<width>378</width>
 						<top>5</top>
 						<include content="BigInfoWallEpisodeLayout">
 							<param name="focused" value="true" />
@@ -1136,13 +1185,16 @@
 			<include content="BusyListSpinner">
 				<param name="list_id" value="$PARAM[list_id]"/>
 				<param name="visible" value="$PARAM[visible]"/>
-				<param name="posy" value="140"/>
+				<param name="posy" value="155"/>
+				<param name="posx" value="195" />
+				<param name="size" value="50" />
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>74</left>
 				<top>110</top>
 				<right>0</right>
 				<height>195</height>
+				<hitrect x="88" y="128" w="2472" h="84" />
 				<onright>$PARAM[list_id]</onright>
 				<movement>3</movement>
 				<onfocus>Control.Move($PARAM[list_id],-$INFO[Container($PARAM[list_id]).Position])</onfocus>
@@ -1154,7 +1206,8 @@
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
 				<itemlayout width="337" height="340">
 					<control type="group">
-						<left>70</left>
+						<left>-4</left>
+						<width>267</width>
 						<control type="image">
 							<width>347</width>
 							<height>120</height>
@@ -1201,7 +1254,8 @@
 				<focusedlayout width="337" height="340">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>70</left>
+						<left>-4</left>
+						<width>267</width>
 						<control type="image">
 							<include>FocusBounce</include>
 							<width>347</width>
@@ -1271,29 +1325,111 @@
 		<param name="additional_tvshow_items">false</param>
 		<param name="visible">true</param>
 		<definition>
-			<include content="CategoryLabelWidget">
-				<param name="label">$PARAM[widget_header]</param>
-				<param name="list_id" value="$PARAM[list_id]"/>
-				<param name="visible" value="$PARAM[visible]"/>
-			</include>
-			<include content="BusyListSpinnerWidget">
+			<control type="label" id="$PARAM[list_id]683">
+				<height>160</height>
+				<width>1</width>
+				<label></label>
+			</control>
+			<control type="group" id="$PARAM[list_id]680">
+				<left>75</left>
+				<top>80</top>
+				<width>1350</width>
+				<height>90</height>
+				<visible>$PARAM[visible]</visible>
+				<!-- The widget list overwrites the navigation of its direct children, so the
+				     row sits one level down, where its Up and Down targets are kept -->
+				<control type="grouplist" id="$PARAM[list_id]689">
+					<width>1350</width>
+					<height>90</height>
+					<orientation>horizontal</orientation>
+				<itemgap>25</itemgap>
+				<onup>$PARAM[list_id]683</onup>
+				<ondown>$PARAM[list_id]</ondown>
+				<onleft>9000</onleft>
+				<onright>$PARAM[list_id]682</onright>
+
+				<control type="label" id="$PARAM[list_id]686">
+					<width max="600">auto</width>
+					<height>48</height>
+					<aligny>center</aligny>
+					<label>$PARAM[widget_header]</label>
+					<textcolor>unfocused_text</textcolor>
+					<shadowcolor>text_shadow</shadowcolor>
+				</control>
+				<control type="button" id="$PARAM[list_id]681">
+					<width>auto</width>
+					<height>48</height>
+					<label>$LOCALIZE[31749]$INFO[Window.Property(fentastic.$PARAM[list_id].filter),: [B],[/B]]</label>
+					<font>font25_narrow</font>
+					<textoffsetx>30</textoffsetx>
+					<align>center</align>
+					<textcolor>unfocused_text</textcolor>
+					<focusedcolor>focused_text</focusedcolor>
+					<texturefocus border="20" colordiffuse="button_focus">buttons/dfo.png</texturefocus>
+					<texturenofocus border="20" colordiffuse="button_focus2">buttons/dnfo.png</texturenofocus>
+					<onback>9000</onback>
+					<onclick>RunScript(script.fentastic.helper,mode=filter_list&amp;list_id=$PARAM[list_id])</onclick>
+				</control>
+				<control type="button" id="$PARAM[list_id]682">
+					<width>auto</width>
+					<height>48</height>
+					<label>$LOCALIZE[31748]</label>
+					<font>font25_narrow</font>
+					<textoffsetx>30</textoffsetx>
+					<align>center</align>
+					<textcolor>unfocused_text</textcolor>
+					<focusedcolor>focused_text</focusedcolor>
+					<texturefocus border="20" colordiffuse="button_focus">buttons/dfo.png</texturefocus>
+					<texturenofocus border="20" colordiffuse="button_focus2">buttons/dnfo.png</texturenofocus>
+					<onback>9000</onback>
+					<onclick>RunScript(script.fentastic.helper,mode=clear_list_filter&amp;list_id=$PARAM[list_id])</onclick>
+					<visible>!String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].filter_prefix))</visible>
+				</control>
+				<control type="label" id="$PARAM[list_id]687">
+					<width max="600">auto</width>
+					<height>48</height>
+					<aligny>center</aligny>
+					<label>$INFO[Container($PARAM[list_id]).ListItem.Label,[B]| [/B]]</label>
+					<textcolor>unfocused_text</textcolor>
+					<shadowcolor>text_shadow</shadowcolor>
+					<visible>Control.HasFocus($PARAM[list_id])</visible>
+				</control>
+			</control>
+			</control>
+			<control type="label" id="$PARAM[list_id]688">
+				<left>75</left>
+				<top>130</top>
+				<width>740</width>
+				<height>30</height>
+				<font>font25_narrow</font>
+				<textcolor>unfocused_text</textcolor>
+				<label>$LOCALIZE[31750]</label>
+				<visible>$PARAM[visible] + !String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].filter_prefix)) + Integer.IsEqual(Container($PARAM[list_id]).NumItems,0) + !Container($PARAM[list_id]).IsUpdating</visible>
+			</control>
+
+			<include content="BusyListSpinner">
 				<param name="list_id" value="$PARAM[list_id]" />
+				<param name="posy" value="155" />
+				<param name="visible" value="$PARAM[visible]" />
+				<param name="posx" value="195" />
+				<param name="size" value="50" />
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>74</left>
 				<top>110</top>
 				<right>0</right>
 				<height>195</height>
+				<hitrect x="88" y="128" w="2472" h="84" />
 				<include content="WidgetListCommonStacked">
 					<param name="list_id" value="$PARAM[list_id]" />
 				</include>
-				<onclick condition="Skin.HasSetting($PARAM[category_selectable])">noop</onclick>
+				<onclick condition="Skin.HasSetting($PARAM[category_selectable])">RunScript(script.fentastic.helper,mode=scroll_category&amp;list_id=$PARAM[list_id])</onclick>
 				<movement>3</movement>
 				<visible>$PARAM[visible]</visible>
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
-				<itemlayout width="337" height="340">
+								<itemlayout width="337" height="340">
 					<control type="group">
-						<left>70</left>
+						<left>-4</left>
+						<width>267</width>
 						<control type="image">
 							<width>347</width>
 							<height>120</height>
@@ -1336,7 +1472,8 @@
 				<focusedlayout width="337" height="340">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>70</left>
+						<left>-4</left>
+						<width>267</width>
 						<control type="image">
 							<include>FocusBounce</include>
 							<width>347</width>
@@ -1386,7 +1523,7 @@
 						</control>
 					</control>
 				</focusedlayout>
-				<content target="$PARAM[widget_target]" sortby="$PARAM[list_id]" limit="$PARAM[item_limit]">$PARAM[content_path]</content>
+				<content target="$PARAM[widget_target]" sortby="$PARAM[list_id]" limit="$PARAM[item_limit]">$INFO[Window.Property(fentastic.$PARAM[list_id].filter_prefix)]$PARAM[content_path]</content>
 			</control>
 		</definition>
 	</include>
@@ -1492,10 +1629,11 @@
 				<param name="visible" value="$PARAM[visible]"/>
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>74</left>
 				<top>120</top>
 				<right>0</right>
 				<height>415</height>
+				<hitrect x="88" y="138" w="2472" h="244" />
 				<movement>4</movement>
 				<onright>$PARAM[list_id]</onright>
 				<onfocus>Control.Move($PARAM[list_id],-$INFO[Container($PARAM[list_id]).Position])</onfocus>
@@ -1508,7 +1646,8 @@
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
 				<itemlayout width="270" height="500">
 					<control type="group">
-						<left>70</left>
+						<left>-4</left>
+						<width>200</width>
 						<include content="InfoWallMusicLayout">
 							<param name="main_label" value="$PARAM[main_label]" />
 							<param name="single_label" value="$PARAM[single_label]" />
@@ -1521,7 +1660,8 @@
 				<focusedlayout width="270" height="500">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>70</left>
+						<left>-4</left>
+						<width>200</width>
 						<include content="InfoWallMusicLayout">
 							<param name="main_label" value="$PARAM[main_label]" />
 							<param name="single_label" value="$PARAM[single_label]" />
@@ -1553,10 +1693,11 @@
 				<param name="posy" value="200"/>
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<left>74</left>
 				<top>120</top>
 				<right>0</right>
 				<height>392</height>
+				<hitrect x="88" y="138" w="2472" h="261" />
 				<movement>4</movement>
 				<onright>$PARAM[list_id]</onright>
 				<include content="WidgetListCommon">
@@ -1565,7 +1706,8 @@
 				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,$PARAM[item_treshold]) | [Container($PARAM[list_id]).IsUpdating + Integer.IsEqual(Container($PARAM[list_id]).NumItems,0)]</visible>
 				<itemlayout width="267" height="500" infoupdate="$PARAM[info_update]">
 					<control type="group">
-						<left>70</left>
+						<left>-4</left>
+						<width>197</width>
 						<control type="image">
 							<!-- 319 -->
 							<width>279</width>
@@ -1638,7 +1780,8 @@
 				<focusedlayout width="267" height="500" infoupdate="$PARAM[info_update]">
 					<control type="group">
 						<depth>DepthContentPopout</depth>
-						<left>70</left>
+						<left>-4</left>
+						<width>197</width>
 						<control type="progress">
 							<left>40</left>
 							<top>249</top>
@@ -2144,6 +2287,7 @@
 		<param name="posy">160</param>
 		<param name="posx">180</param>
 		<param name="visible">true</param>
+		<param name="size">80</param>
 		<definition>
 			<control type="group" id="$PARAM[list_id]599">
 				<height>160</height>
@@ -2152,15 +2296,15 @@
 				<visible>$PARAM[visible]</visible>
 				<control type="image">
 					<top>$PARAM[posy]</top>
-					<width>80</width>
-					<height>80</height>
+					<width>$PARAM[size]</width>
+					<height>$PARAM[size]</height>
 					<aspectratio aligny="center">keep</aspectratio>
 					<texture colordiffuse="button_focus2">dialogs/extendedprogress/loading-back.png</texture>
 				</control>
 				<control type="image">
 					<top>$PARAM[posy]</top>
-					<width>80</width>
-					<height>80</height>
+					<width>$PARAM[size]</width>
+					<height>$PARAM[size]</height>
 					<aspectratio aligny="center">keep</aspectratio>
 					<texture colordiffuse="unfocused_text">dialogs/extendedprogress/loading.png</texture>
 					<animation effect="rotate" center="auto" start="360" end="0" time="1500" loop="true" condition="true">Conditional</animation>
