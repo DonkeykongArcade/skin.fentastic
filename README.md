@@ -8,16 +8,25 @@
 
 CRT 4:3 support for all viewtypes, including WideWall and WideInfoWall. This will allow you to use the skin on a low resolution 4:3 display without any stretching or distortion.
 
+**Version 1.0.37**
+
+Improved stability and performance
+Added Gratis Red search support
+Added People search for TMDB Helper, RedLight
+
 **Version 1.0.36**
+
 Reorganized and improved the settings menu for better usability and easier navigation
 Added filter options to the stacked category widgets
 Improved touch recognition for better usability
 
 **Version 1.0.35**
+
 Added new stacked category widget options to customize opacity of icon, style of category visualization or click behavior
 ![Viewtypes Widelist](resources/images/category_widget_options.jpg)
 
 **Version 1.0.34**
+
 Reworked Profile handling and setting
 ![Viewtypes Widelist](resources/images/ProfileSettings.jpg)
 ![Viewtypes Widelist](resources/images/ProfileAvatar.jpg)

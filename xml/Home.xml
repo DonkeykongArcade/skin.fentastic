@@ -318,7 +318,6 @@
 					</include>
 					<control type="grouplist" id="12001">
 						<include>WidgetGroupListCommon</include>
-						<pagecontrol>12010</pagecontrol>
 						<include content="WidgetListCategory" condition="System.HasPVRAddon + !Skin.HasSetting(home_no_categories_widget)">
 							<param name="content_path" value="pvr://tv/"/>
 							<param name="widget_header" value="$LOCALIZE[31148]"/>
@@ -378,9 +377,6 @@
 						<param name="button_id" value="12400"/>
 						<param name="button2_onclick" value="Skin.SetBool(HomeMenuNoTVButton)"/>
 					</include>
-					<include content="WidgetScrollbar" condition="Skin.HasSetting(touchmode)">
-						<param name="scrollbar_id" value="12010"/>
-					</include>
 				</control>
 				<control type="group" id="13000">
 					<visible>String.IsEqual(Container(9000).ListItem.Property(id),radio)</visible>
@@ -389,7 +385,6 @@
 					</include>
 					<control type="grouplist" id="13001">
 						<include>WidgetGroupListCommon</include>
-						<pagecontrol>13010</pagecontrol>
 						<include content="WidgetListCategory" condition="System.HasPVRAddon">
 							<param name="content_path" value="pvr://radio/"/>
 							<param name="widget_header" value="$LOCALIZE[31148]"/>
@@ -448,9 +443,6 @@
 						<param name="button_onclick" value="ActivateWindow(addonbrowser,addons://default_binary_addons_source/kodi.pvrclient,return)"/>
 						<param name="button_id" value="13400"/>
 						<param name="button2_onclick" value="Skin.SetBool(HomeMenuNoRadioButton)"/>
-					</include>
-					<include content="WidgetScrollbar" condition="Skin.HasSetting(touchmode)">
-						<param name="scrollbar_id" value="13010"/>
 					</include>
 				</control>
 				<control type="group" id="14000">

@@ -42,7 +42,7 @@
 							<height>30</height>
 							<texture>icons/keyboard/arrowleft.png</texture>
 							<animation effect="fade" start="0" end="100" time="150">VisibleChange</animation>
-							<visible>Control.HasFocus(11) + Container(11).HasPrevious</visible>
+							<visible>!Skin.HasSetting(touchmode) + Control.HasFocus(11) + Container(11).HasPrevious</visible>
 						</control>
 						<control type="image">
 							<right>10</right>
@@ -51,7 +51,7 @@
 							<height>30</height>
 							<texture>icons/keyboard/arrowright.png</texture>
 							<animation effect="fade" start="0" end="100" time="150">VisibleChange</animation>
-							<visible>Control.HasFocus(11) + !String.IsEqual(Container(11).CurrentItem, Container(11).NumItems)</visible>
+							<visible>!Skin.HasSetting(touchmode) + Control.HasFocus(11) + !String.IsEqual(Container(11).CurrentItem, Container(11).NumItems)</visible>
 						</control>
 					</control>
 					<control type="fixedlist" id="11">
@@ -98,6 +98,46 @@
 								<textcolor>focused_text</textcolor>
 							</control>
 						</focusedlayout>
+					</control>
+					<control type="button" id="6101">
+						<left>0</left>
+						<top>0</top>
+						<width>42</width>
+						<height>50</height>
+						<label></label>
+						<texturefocus>-</texturefocus>
+						<texturenofocus>-</texturenofocus>
+						<onclick>SetFocus(11)</onclick>
+						<onclick>Action(left)</onclick>
+						<visible>Skin.HasSetting(touchmode) + [Control.IsVisible(50) | Control.IsVisible(51)]</visible>
+					</control>
+					<control type="image">
+						<left>6</left>
+						<top>4</top>
+						<width>28</width>
+						<height>42</height>
+						<texture>icons/keyboard/arrowleft.png</texture>
+						<visible>Skin.HasSetting(touchmode) + [Control.IsVisible(50) | Control.IsVisible(51)]</visible>
+					</control>
+					<control type="button" id="6102">
+						<right>0</right>
+						<top>0</top>
+						<width>42</width>
+						<height>50</height>
+						<label></label>
+						<texturefocus>-</texturefocus>
+						<texturenofocus>-</texturenofocus>
+						<onclick>SetFocus(11)</onclick>
+						<onclick>Action(right)</onclick>
+						<visible>Skin.HasSetting(touchmode) + [Control.IsVisible(50) | Control.IsVisible(51)]</visible>
+					</control>
+					<control type="image">
+						<right>6</right>
+						<top>4</top>
+						<width>28</width>
+						<height>42</height>
+						<texture>icons/keyboard/arrowright.png</texture>
+						<visible>Skin.HasSetting(touchmode) + [Control.IsVisible(50) | Control.IsVisible(51)]</visible>
 					</control>
 					<control type="group" id="63">
 						<include content="EpgGrid">
