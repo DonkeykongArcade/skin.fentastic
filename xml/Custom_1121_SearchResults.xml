@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <window type="SearchResults" id="1121">
 	<defaultcontrol always="true">803</defaultcontrol>
+	<!-- a new search starts without category filters -->
+	<onload condition="String.IsEmpty(Skin.String(SearchInput))">ClearProperty(fentastic.27017.filter,1121)</onload>
+	<onload condition="String.IsEmpty(Skin.String(SearchInput))">ClearProperty(fentastic.27017.filter_prefix,1121)</onload>
+	<onload condition="String.IsEmpty(Skin.String(SearchInput))">ClearProperty(fentastic.270171.hidden,1121)</onload>
+	<onload condition="String.IsEmpty(Skin.String(SearchInput))">ClearProperty(fentastic.27018.filter,1121)</onload>
+	<onload condition="String.IsEmpty(Skin.String(SearchInput))">ClearProperty(fentastic.27018.filter_prefix,1121)</onload>
+	<onload condition="String.IsEmpty(Skin.String(SearchInput))">ClearProperty(fentastic.270181.hidden,1121)</onload>
+	<onload condition="String.IsEmpty(Skin.String(SearchInput))">ClearProperty(fentastic.27019.filter,1121)</onload>
+	<onload condition="String.IsEmpty(Skin.String(SearchInput))">ClearProperty(fentastic.27019.filter_prefix,1121)</onload>
+	<onload condition="String.IsEmpty(Skin.String(SearchInput))">ClearProperty(fentastic.270191.hidden,1121)</onload>
 	<onload>SetFocus(803)</onload>
 	<backgroundcolor>background</backgroundcolor>
 	<controls>
@@ -170,9 +180,9 @@
 						<onright condition="!String.IsEmpty(Skin.String(SearchInput))">SetFocus(2000)</onright>
 						<onup>700</onup>
 						<ondown>700</ondown>
-						<scrolltime tween="cubic" easing="out">500</scrolltime>
+						<scrolltime tween="cubic" easing="out">200</scrolltime>
 						<onclick>RunScript(script.fentastic.helper,mode=re_search)</onclick>
-						<focusedlayout height="83">
+						<focusedlayout height="83" infoupdate="100">
 							<control type="group">
 								<animation effect="fade" start="100" end="0" time="0">UnFocus</animation>
 							</control>
@@ -184,11 +194,11 @@
 								<width>355</width>
 								<aligny>center</aligny>
 								<font>font32</font>
-								<label>$INFO[ListItem.Label]</label>
+								<label>$VAR[SearchHistoryLabelVar]</label>
 								<textcolor>unfocused_text</textcolor>
 								<shadowcolor>text_shadow</shadowcolor>
 								<scroll>$PARAM[focused]</scroll>
-								<visible>Window.IsActive(virtualkeyboard) | ![Control.HasFocus(9000) | [ControlGroup(2000).HasFocus + String.IsEqual(Container(9000).ListItemAbsolute(0).Label,Skin.String(SearchInput))]]</visible>
+								<visible>Window.IsActive(virtualkeyboard) | ![Control.HasFocus(9000) | [ControlGroup(2000).HasFocus + String.IsEqual(Window(Home).Property(fentastic.history.1),Skin.String(SearchInput))]]</visible>
 							</control>
 							<control type="label">
 								<include>FocusBounce</include>
@@ -198,13 +208,13 @@
 								<width>355</width>
 								<aligny>center</aligny>
 								<font>font45_title</font>
-								<label>$INFO[ListItem.Label]</label>
+								<label>$VAR[SearchHistoryLabelVar]</label>
 								<shadowcolor>text_shadow</shadowcolor>
 								<scroll>$PARAM[focused]</scroll>
-								<visible>!Window.IsActive(virtualkeyboard) + [Control.HasFocus(9000) | [ControlGroup(2000).HasFocus + String.IsEqual(Container(9000).ListItemAbsolute(0).Label,Skin.String(SearchInput))]]</visible>
+								<visible>!Window.IsActive(virtualkeyboard) + [Control.HasFocus(9000) | [ControlGroup(2000).HasFocus + String.IsEqual(Window(Home).Property(fentastic.history.1),Skin.String(SearchInput))]]</visible>
 							</control>
 						</focusedlayout>
-						<itemlayout height="83">
+						<itemlayout height="83" infoupdate="100">
 							<control type="label">
 								<left>45</left>
 								<top>0</top>
@@ -212,19 +222,21 @@
 								<width>355</width>
 								<aligny>center</aligny>
 								<font>font32</font>
-								<label>$INFO[ListItem.Label]</label>
+								<label>$VAR[SearchHistoryLabelVar]</label>
 								<textcolor>darkgrey</textcolor>
 								<shadowcolor>text_shadow</shadowcolor>
 							</control>
 						</itemlayout>
-						<content>plugin://script.fentastic.helper/?mode=search_history&amp;ts=$INFO[Window(Home).Property(fentastic.search_history_ts)]</content>
+						<content>
+							<include>SearchHistoryItems</include>
+						</content>
 					</control>
 					<control type="group">
 						<left>225</left>
 						<top>380</top>
 						<width>80</width>
 						<height>80</height>
-						<visible>Container(9000).IsUpdating + !Integer.IsGreater(Container(9000).NumItems,0) + !String.IsEmpty(Window(Home).Property(fentastic.has_search_history))</visible>
+						<visible>Container(9000).IsUpdating + !Integer.IsGreater(Container(9000).NumItems,0)</visible>
 						<control type="image">
 							<width>80</width>
 							<height>80</height>

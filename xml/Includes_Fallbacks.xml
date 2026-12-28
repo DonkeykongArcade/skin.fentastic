@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<includes>
+	<!-- script.fentastic.helper only writes a section's file once it is set up.
+	     Kodi keeps the first definition of an include, so a generated file
+	     always replaces the empty one here. -->
+	<include name="MoviesMainMenu">
+		<!-- nothing set up for this section -->
+	</include>
+	<include name="TVShowsMainMenu">
+		<!-- nothing set up for this section -->
+	</include>
+	<include name="Custom1MainMenu">
+		<!-- nothing set up for this section -->
+	</include>
+	<include name="Custom2MainMenu">
+		<!-- nothing set up for this section -->
+	</include>
+	<include name="Custom3MainMenu">
+		<!-- nothing set up for this section -->
+	</include>
+	<include name="MovieWidgets">
+		<!-- nothing set up for this section -->
+	</include>
+	<include name="TVShowWidgets">
+		<!-- nothing set up for this section -->
+	</include>
+	<include name="Custom1Widgets">
+		<!-- nothing set up for this section -->
+	</include>
+	<include name="Custom2Widgets">
+		<!-- nothing set up for this section -->
+	</include>
+	<include name="Custom3Widgets">
+		<!-- nothing set up for this section -->
+	</include>
+</includes>

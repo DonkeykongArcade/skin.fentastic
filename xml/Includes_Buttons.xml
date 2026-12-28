@@ -188,6 +188,7 @@
 		<param name="onup_profile_condition">false</param>
 		<param name="onup_none">SetFocus(9000,99,absolute)</param>
 		<param name="onup_none_condition">false</param>
+		<param name="new_search">false</param>
 		<definition>
 			<control type="radiobutton" id="$PARAM[control_id]">
 				<include>FocusBounce</include>
@@ -198,6 +199,13 @@
 				<onup condition="$PARAM[onup_profile_condition]">$PARAM[onup_profile]</onup>
 				<onup condition="$PARAM[onup_none_condition]">$PARAM[onup_none]</onup>
 				<onup condition="!$PARAM[onup_profile_condition] + !$PARAM[onup_none_condition]">$PARAM[onup]</onup>
+				<!-- forget the previous search before the search window opens -->
+				<onclick condition="$PARAM[new_search]">Skin.Reset(DatabaseStatus)</onclick>
+				<onclick condition="$PARAM[new_search]">Skin.Reset(SearchInput)</onclick>
+				<onclick condition="$PARAM[new_search]">Skin.Reset(SearchInputEncoded)</onclick>
+				<onclick condition="$PARAM[new_search]">Skin.SetString(SearchInputTraktEncoded, 'none')</onclick>
+				<onclick condition="$PARAM[new_search]">ClearProperty(fentastic.search_loading,home)</onclick>
+				<onclick condition="$PARAM[new_search]">ClearProperty(fentastic.search_request_id,home)</onclick>
 				<onclick>$PARAM[onclick]</onclick>
 				<onclick>$PARAM[onclick_2]</onclick>
 				<font></font>

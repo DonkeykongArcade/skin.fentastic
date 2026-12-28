@@ -780,13 +780,13 @@
 
 	<variable name="HomePowerActionVar">
     <value condition="Skin.HasSetting(OneClickClose)">Quit()</value>
-    <value>RunScript(script.fentastic.helper,mode=actions.show_power_menu)</value>
+    <value>ActivateWindow(shutdownmenu)</value>
 	</variable>
 
 	<variable name="HomeSearchActionVar">
     <value condition="Skin.HasSetting(NoSearchResultsWindow)">ActivateWindow(1107)</value>
     <value condition="Skin.HasSetting(DefaultSearchWindowBehavior)">RunScript(script.fentastic.helper,mode=search_input)</value>
-    <value>RunScript(script.fentastic.helper,mode=open_search_window)</value>
+    <value>ActivateWindow(1121)</value>
 	</variable>
 
 	<variable name="LandscapeSwitchVar">

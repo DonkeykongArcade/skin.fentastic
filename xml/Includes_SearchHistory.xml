@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<includes>
+	<!-- Kodi refreshes a static item's own label only once a second, so the
+	     rows read the property directly -->
+	<variable name="SearchHistoryLabelVar">
+		<value condition="String.IsEqual(ListItem.Property(slot),h1)">$INFO[Window(Home).Property(fentastic.history.1)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h2)">$INFO[Window(Home).Property(fentastic.history.2)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h3)">$INFO[Window(Home).Property(fentastic.history.3)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h4)">$INFO[Window(Home).Property(fentastic.history.4)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h5)">$INFO[Window(Home).Property(fentastic.history.5)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h6)">$INFO[Window(Home).Property(fentastic.history.6)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h7)">$INFO[Window(Home).Property(fentastic.history.7)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h8)">$INFO[Window(Home).Property(fentastic.history.8)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h9)">$INFO[Window(Home).Property(fentastic.history.9)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h10)">$INFO[Window(Home).Property(fentastic.history.10)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h11)">$INFO[Window(Home).Property(fentastic.history.11)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h12)">$INFO[Window(Home).Property(fentastic.history.12)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h13)">$INFO[Window(Home).Property(fentastic.history.13)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h14)">$INFO[Window(Home).Property(fentastic.history.14)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h15)">$INFO[Window(Home).Property(fentastic.history.15)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h16)">$INFO[Window(Home).Property(fentastic.history.16)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h17)">$INFO[Window(Home).Property(fentastic.history.17)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h18)">$INFO[Window(Home).Property(fentastic.history.18)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h19)">$INFO[Window(Home).Property(fentastic.history.19)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h20)">$INFO[Window(Home).Property(fentastic.history.20)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h21)">$INFO[Window(Home).Property(fentastic.history.21)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h22)">$INFO[Window(Home).Property(fentastic.history.22)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h23)">$INFO[Window(Home).Property(fentastic.history.23)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h24)">$INFO[Window(Home).Property(fentastic.history.24)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h25)">$INFO[Window(Home).Property(fentastic.history.25)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h26)">$INFO[Window(Home).Property(fentastic.history.26)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h27)">$INFO[Window(Home).Property(fentastic.history.27)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h28)">$INFO[Window(Home).Property(fentastic.history.28)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h29)">$INFO[Window(Home).Property(fentastic.history.29)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h30)">$INFO[Window(Home).Property(fentastic.history.30)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h31)">$INFO[Window(Home).Property(fentastic.history.31)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h32)">$INFO[Window(Home).Property(fentastic.history.32)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h33)">$INFO[Window(Home).Property(fentastic.history.33)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h34)">$INFO[Window(Home).Property(fentastic.history.34)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h35)">$INFO[Window(Home).Property(fentastic.history.35)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h36)">$INFO[Window(Home).Property(fentastic.history.36)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h37)">$INFO[Window(Home).Property(fentastic.history.37)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h38)">$INFO[Window(Home).Property(fentastic.history.38)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h39)">$INFO[Window(Home).Property(fentastic.history.39)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h40)">$INFO[Window(Home).Property(fentastic.history.40)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h41)">$INFO[Window(Home).Property(fentastic.history.41)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h42)">$INFO[Window(Home).Property(fentastic.history.42)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h43)">$INFO[Window(Home).Property(fentastic.history.43)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h44)">$INFO[Window(Home).Property(fentastic.history.44)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h45)">$INFO[Window(Home).Property(fentastic.history.45)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h46)">$INFO[Window(Home).Property(fentastic.history.46)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h47)">$INFO[Window(Home).Property(fentastic.history.47)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h48)">$INFO[Window(Home).Property(fentastic.history.48)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h49)">$INFO[Window(Home).Property(fentastic.history.49)]</value>
+		<value condition="String.IsEqual(ListItem.Property(slot),h50)">$INFO[Window(Home).Property(fentastic.history.50)]</value>
+	</variable>
+	<!-- One slot per history entry, filled by script.fentastic.helper -->
+	<include name="SearchHistoryItems">
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.1)]</label>
+			<property name="slot">h1</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.1))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.2)]</label>
+			<property name="slot">h2</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.2))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.3)]</label>
+			<property name="slot">h3</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.3))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.4)]</label>
+			<property name="slot">h4</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.4))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.5)]</label>
+			<property name="slot">h5</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.5))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.6)]</label>
+			<property name="slot">h6</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.6))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.7)]</label>
+			<property name="slot">h7</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.7))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.8)]</label>
+			<property name="slot">h8</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.8))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.9)]</label>
+			<property name="slot">h9</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.9))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.10)]</label>
+			<property name="slot">h10</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.10))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.11)]</label>
+			<property name="slot">h11</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.11))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.12)]</label>
+			<property name="slot">h12</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.12))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.13)]</label>
+			<property name="slot">h13</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.13))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.14)]</label>
+			<property name="slot">h14</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.14))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.15)]</label>
+			<property name="slot">h15</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.15))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.16)]</label>
+			<property name="slot">h16</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.16))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.17)]</label>
+			<property name="slot">h17</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.17))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.18)]</label>
+			<property name="slot">h18</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.18))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.19)]</label>
+			<property name="slot">h19</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.19))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.20)]</label>
+			<property name="slot">h20</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.20))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.21)]</label>
+			<property name="slot">h21</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.21))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.22)]</label>
+			<property name="slot">h22</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.22))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.23)]</label>
+			<property name="slot">h23</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.23))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.24)]</label>
+			<property name="slot">h24</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.24))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.25)]</label>
+			<property name="slot">h25</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.25))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.26)]</label>
+			<property name="slot">h26</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.26))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.27)]</label>
+			<property name="slot">h27</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.27))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.28)]</label>
+			<property name="slot">h28</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.28))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.29)]</label>
+			<property name="slot">h29</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.29))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.30)]</label>
+			<property name="slot">h30</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.30))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.31)]</label>
+			<property name="slot">h31</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.31))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.32)]</label>
+			<property name="slot">h32</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.32))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.33)]</label>
+			<property name="slot">h33</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.33))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.34)]</label>
+			<property name="slot">h34</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.34))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.35)]</label>
+			<property name="slot">h35</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.35))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.36)]</label>
+			<property name="slot">h36</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.36))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.37)]</label>
+			<property name="slot">h37</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.37))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.38)]</label>
+			<property name="slot">h38</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.38))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.39)]</label>
+			<property name="slot">h39</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.39))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.40)]</label>
+			<property name="slot">h40</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.40))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.41)]</label>
+			<property name="slot">h41</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.41))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.42)]</label>
+			<property name="slot">h42</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.42))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.43)]</label>
+			<property name="slot">h43</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.43))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.44)]</label>
+			<property name="slot">h44</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.44))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.45)]</label>
+			<property name="slot">h45</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.45))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.46)]</label>
+			<property name="slot">h46</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.46))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.47)]</label>
+			<property name="slot">h47</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.47))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.48)]</label>
+			<property name="slot">h48</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.48))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.49)]</label>
+			<property name="slot">h49</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.49))</visible>
+		</item>
+		<item>
+			<label>$INFO[Window(Home).Property(fentastic.history.50)]</label>
+			<property name="slot">h50</property>
+			<visible>!String.IsEmpty(Window(Home).Property(fentastic.history.50))</visible>
+		</item>
+	</include>
+</includes>

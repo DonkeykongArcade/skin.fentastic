@@ -805,7 +805,7 @@
 								<textcolor>darkgrey</textcolor>
 								<label>$INFO[ListItem.Label]</label>
 								<shadowcolor>text_shadow</shadowcolor>
-								<visible>ControlGroup(700).HasFocus + !Control.HasFocus(809) + !Skin.HasSetting(ProfileOptionsOpen) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml) + String.IsEmpty(Window(Home).Property(fentastic.dialog_focus_suppressed))</visible>
+								<visible>ControlGroup(700).HasFocus + !Control.HasFocus(809) + !Window.IsActive(1122) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml)</visible>
 							</control>
 							<control type="label">
 								<include>FocusBounce</include>
@@ -818,7 +818,7 @@
 								<label>$INFO[ListItem.Label]</label>
 								<textcolor>darkgrey</textcolor>
 								<shadowcolor>text_shadow</shadowcolor>
-								<visible>!ControlGroup(700).HasFocus + !Control.HasFocus(809) + !Skin.HasSetting(ProfileOptionsOpen) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml) + String.IsEmpty(Window(Home).Property(fentastic.dialog_focus_suppressed))</visible>
+								<visible>!ControlGroup(700).HasFocus + !Control.HasFocus(809) + !Window.IsActive(1122) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml)</visible>
 							</control>
 							<control type="label">
 								<include>FocusBounce</include>
@@ -831,7 +831,7 @@
 								<textcolor>darkgrey</textcolor>
 								<label>$INFO[ListItem.Label]</label>
 								<shadowcolor>text_shadow</shadowcolor>
-								<visible>Control.HasFocus(809) + !Skin.HasSetting(ProfileOptionsOpen) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml) + String.IsEmpty(Window(Home).Property(fentastic.dialog_focus_suppressed))</visible>
+								<visible>Control.HasFocus(809) + !Window.IsActive(1122) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml)</visible>
 							</control>
 							<control type="label">
 								<left>65</left>
@@ -843,7 +843,7 @@
 								<textcolor>darkgrey</textcolor>
 								<label>$INFO[ListItem.Label]</label>
 								<shadowcolor>text_shadow</shadowcolor>
-								<visible>Skin.HasSetting(ProfileOptionsOpen) | Window.IsActive(shutdownmenu) | Window.IsActive(DialogSelect.xml) | !String.IsEmpty(Window(Home).Property(fentastic.dialog_focus_suppressed))</visible>
+								<visible>Window.IsActive(1122) | Window.IsActive(shutdownmenu) | Window.IsActive(DialogSelect.xml)</visible>
 							</control>
 						</focusedlayout>
 						<itemlayout height="90">
@@ -1016,6 +1016,7 @@
 						<include content="IconButton">
 							<param name="control_id" value="804" />
 							<param name="onclick" value="$VAR[HomeSearchActionVar]" />
+							<param name="new_search" value="!Skin.HasSetting(NoSearchResultsWindow) + !Skin.HasSetting(DefaultSearchWindowBehavior)" />
 							<param name="icon" value="icons/search.png" />
 							<param name="label" value="$LOCALIZE[137]" />
 							<param name="onup_profile" value="SetFocus(809)" />
@@ -1193,7 +1194,7 @@
           <onup>SetFocus(9000,99,absolute)</onup>
           <onleft>SetFocus(801)</onleft>
           <ondown>SetFocus(801)</ondown>
-          <onclick>RunScript(script.fentastic.helper,mode=actions.show_profile_context_menu)</onclick>
+          <onclick>ActivateWindow(1122)</onclick>
           <visible>Skin.HasSetting(MakeProfileSelectable) + [Skin.HasSetting(show_profileavatar) | Skin.HasSetting(show_profilename)]</visible>
         </control>
         <control type="image">
