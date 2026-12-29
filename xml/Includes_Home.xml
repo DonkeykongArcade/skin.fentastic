@@ -587,6 +587,7 @@
 				<param name="posy" value="240" />
 			</include>
       <control type="fixedlist" id="$PARAM[list_id]">
+        <visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
         <left>72</left>
         <top>115</top> 
         <right>0</right>
@@ -797,6 +798,7 @@
 				<param name="posy" value="185" />
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
+				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
 				<left>72</left>
 				<top>115</top>
 				<onright>$PARAM[list_id]</onright>
@@ -849,6 +851,7 @@
 				<param name="posy" value="185" />
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
+				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
 				<left>72</left>
 				<top>115</top>
 				<onright>$PARAM[list_id]</onright>
@@ -2311,55 +2314,6 @@
 				</control>
 			</control>
 		</definition>
-	</include>
-
-	<include name="BusyListSpinnerWidget">
-		<param name="posy">75</param>
-		<param name="visible">true</param>
-		<definition>
-			<control type="group" id="$PARAM[list_id]599">
-				<height>160</height>
-				<left>55</left>
-				<visible>Container($PARAM[list_id]).IsUpdating</visible>
-				<control type="image">
-					<top>$PARAM[posy]</top>
-					<width>50</width>
-					<height>50</height>
-					<aspectratio aligny="center">keep</aspectratio>
-					<texture colordiffuse="button_focus2">dialogs/extendedprogress/loading-back.png</texture>
-				</control>
-				<control type="image">
-					<top>$PARAM[posy]</top>
-					<width>50</width>
-					<height>50</height>
-					<aspectratio aligny="center">keep</aspectratio>
-					<texture colordiffuse="unfocused_text">dialogs/extendedprogress/loading.png</texture>
-					<animation effect="rotate" center="auto" start="360" end="0" time="1500" loop="true" condition="true">Conditional</animation>
-				</control>
-			</control>
-		</definition>
-	</include>
-
-	<include name="WidgetScrollbar">
-		<control type="group">
-			<right>0</right>
-			<top>80</top>
-			<bottom>80</bottom>
-			<width>60</width>
-			<control type="scrollbar" id="$PARAM[scrollbar_id]">
-				<right>0</right>
-				<top>0</top>
-				<bottom>0</bottom>
-				<width>48</width>
-				<onleft>50</onleft>
-				<onright>50</onright>
-				<orientation>vertical</orientation>
-				<texturesliderbackground />
-				<animation effect="fade" start="0" end="100" time="200" delay="300">Visible</animation>
-				<animation effect="fade" start="100" end="0" time="200">Hidden</animation>
-				<animation effect="slide" end="6,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus($PARAM[scrollbar_id])">conditional</animation>
-			</control>
-		</control>
 	</include>
 
 </includes>
