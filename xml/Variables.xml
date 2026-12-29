@@ -326,12 +326,9 @@
 		<value condition="Control.HasFocus(64703)">$LOCALIZE[31623]</value>
 		<value condition="Control.HasFocus(64704)">$LOCALIZE[31624]</value>
 		<value condition="Control.HasFocus(6470)">$LOCALIZE[31625]</value>
-		<value condition="Control.HasFocus(64705)">$LOCALIZE[31626]</value>
 		<value condition="Control.HasFocus(64706)">$LOCALIZE[31627]</value>
 		<value condition="Control.HasFocus(64707)">$LOCALIZE[31628]</value>
 		<value condition="Control.HasFocus(64708)">$LOCALIZE[31629]</value>
-		<value condition="Control.HasFocus(64709)">$LOCALIZE[31630]</value>
-		<value condition="Control.HasFocus(64710)">$LOCALIZE[31631]</value>
 		<value condition="Control.HasFocus(64711)">$LOCALIZE[31632]</value>
 		<value condition="Control.HasFocus(64712)">$LOCALIZE[31633]</value>
 		<value condition="Control.HasFocus(64713)">$LOCALIZE[31634]</value>
@@ -768,15 +765,7 @@
 		<value>Skin.SetString(current_search_provider,0)</value>
 	</variable>
 
-	<variable name="KeywordMoviesLabelVar">
-    <value condition="String.IsEqual(Skin.String(current_search_provider),3)">IMDb Keywords (Movies)</value>
-    <value condition="String.IsEqual(Skin.String(current_search_provider),1)">TMDb Keywords (Movies)</value>
-	</variable>
 
-	<variable name="KeywordTVShowsLabelVar">
-    <value condition="String.IsEqual(Skin.String(current_search_provider),3)">IMDb Keywords (TV Shows)</value>
-    <value condition="String.IsEqual(Skin.String(current_search_provider),1)">TMDb Keywords (TV Shows)</value>
-	</variable>
 
 	<!-- SEARCH PROVIDER VARIABLES -->
 	<variable name="SearchProviderMoviesVar">
@@ -798,30 +787,21 @@
 	<variable name="SearchProviderAnimeVar">
     <value condition="String.IsEqual(Skin.String(current_search_provider),1)">plugin://plugin.video.fenlight/?mode=build_tvshow_list&amp;action=tmdb_tv_search&amp;is_anime_list=true&amp;query=$INFO[Skin.String(SearchInputEncoded)]&amp;key_id=$INFO[Skin.String(SearchInputEncoded)]</value>
 	<value condition="String.IsEqual(Skin.String(current_search_provider),2)">plugin://plugin.video.umbrella/?action=tvSearchterm&amp;name=$INFO[Skin.String(SearchInputEncoded)]</value>
-    <value condition="String.IsEqual(Skin.String(current_search_provider),3)">plugin://plugin.video.pov/?mode=build_tvshow_list&amp;action=tmdb_tv_search&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
+    <!-- <value condition="String.IsEqual(Skin.String(current_search_provider),3)">plugin://plugin.video.pov/?mode=build_tvshow_list&amp;action=tmdb_tv_search&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value> -->
 	<value condition="String.IsEqual(Skin.String(current_search_provider),4)">plugin://plugin.video.redlight/?mode=build_tvshow_list&amp;action=tmdb_tv_search&amp;is_anime_list=true&amp;query=$INFO[Skin.String(SearchInputEncoded)]&amp;key_id=$INFO[Skin.String(SearchInputEncoded)]</value>
 	<!-- <value condition="String.IsEqual(Skin.String(current_search_provider),5)">plugin://plugin.video.themoviedb.helper/?info=search&amp;tmdb_id=None&amp;tmdb_type=tv&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value> -->
 	</variable>
-	<variable name="SearchProviderCollectionsVar">
-    <value condition="String.IsEqual(Skin.String(current_search_provider),3)">plugin://plugin.video.pov/?mode=build_movie_list&amp;action=tmdb_movies_search_collections&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
-	</variable>
 	<variable name="SearchProviderPeopleVar">
 		<value condition="String.IsEqual(Skin.String(current_search_provider),1)">plugin://plugin.video.fenlight/?mode=person_direct.search&amp;key_id=$INFO[Skin.String(SearchInputEncoded)]</value>
-		<value condition="String.IsEqual(Skin.String(current_search_provider),3)">plugin://plugin.video.pov/?mode=get_search_term&amp;search_type=people&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
+		<value condition="String.IsEqual(Skin.String(current_search_provider),3)">plugin://plugin.video.pov/?mode=person_search&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
 		<value condition="String.IsEqual(Skin.String(current_search_provider),4)">plugin://plugin.video.redlight/?mode=person_direct.search&amp;key_id=$INFO[Skin.String(SearchInputEncoded)]</value>
 		<value condition="String.IsEqual(Skin.String(current_search_provider),5)">plugin://plugin.video.themoviedb.helper/?info=search&amp;type=person&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
-	</variable>
-	<variable name="SearchProviderKeywordMoviesVar">
-    <value condition="String.IsEqual(Skin.String(current_search_provider),1)">plugin://plugin.video.fenlight/?mode=build_movie_list&amp;action=tmdb_movie_keyword_results_direct&amp;key_id=$INFO[Skin.String(SearchInputEncoded)]</value>
-    <value condition="String.IsEqual(Skin.String(current_search_provider),3)">plugin://plugin.video.pov/?mode=imdb_build_keyword_results&amp;media_type=movie&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
-	</variable>
-	<variable name="SearchProviderKeywordTVShowsVar">
-    <value condition="String.IsEqual(Skin.String(current_search_provider),1)">plugin://plugin.video.fenlight/?mode=build_tvshow_list&amp;action=tmdb_tv_keyword_results_direct&amp;key_id=$INFO[Skin.String(SearchInputEncoded)]</value>
-    <value condition="String.IsEqual(Skin.String(current_search_provider),3)">plugin://plugin.video.pov/?mode=imdb_build_keyword_results&amp;media_type=tvshow&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
 	</variable>
 	<variable name="SearchProviderTRAKTListsVar">
     <value condition="String.IsEqual(Skin.String(current_search_provider),1)">plugin://plugin.video.fenlight/?mode=trakt.list.search_trakt_lists&amp;query=$INFO[Skin.String(SearchInputTraktEncoded)]</value>
     <value condition="String.IsEqual(Skin.String(current_search_provider),3)">plugin://plugin.video.pov/?mode=build_trakt_list.search_trakt_lists&amp;search_title=$INFO[Skin.String(SearchInputTraktEncoded)]</value>
+    <value condition="String.IsEqual(Skin.String(current_search_provider),4)">plugin://plugin.video.redlight/?mode=trakt.list.search_trakt_lists&amp;query=$INFO[Skin.String(SearchInputTraktEncoded)]</value>
+    <value condition="String.IsEqual(Skin.String(current_search_provider),5)">plugin://plugin.video.themoviedb.helper/?info=trakt_searchlists&amp;type=both&amp;query=$INFO[Skin.String(SearchInputTraktEncoded)]</value>
 	</variable>
 
 	<!-- RATINGS INFOPANEL VARIABLES -->

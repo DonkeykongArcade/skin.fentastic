@@ -49,12 +49,6 @@
 						<visible>String.IsEqual(Skin.String(current_search_provider),1) | String.IsEqual(Skin.String(current_search_provider),2) | String.IsEqual(Skin.String(current_search_provider),3) | String.IsEqual(Skin.String(current_search_provider),4) | String.IsEqual(Skin.String(current_search_provider),5)</visible>
 					</item>
 					<item>
-						<label>$LOCALIZE[31708]</label>
-						<onclick>Dialog.Close(all)</onclick>
-						<onclick condition="String.IsEqual(Skin.String(current_search_provider),3)">ActivateWindow(Videos,"plugin://plugin.video.pov/?action=tmdb_collections&amp;mode=search_history",return)</onclick>
-						<visible>String.IsEqual(Skin.String(current_search_provider),3)</visible>
-					</item>
-					<item>
 						<label>$LOCALIZE[31673]</label>
 						<onclick>Dialog.Close(all)</onclick>
 						<onclick condition="String.IsEqual(Skin.String(current_search_provider),1)">ActivateWindow(Videos,"plugin://plugin.video.fenlight/?action=people&amp;mode=navigator.search_history&amp;name=People",return)</onclick>
@@ -75,20 +69,6 @@
 						<onclick condition="String.IsEqual(Skin.String(current_search_provider),2)">ActivateWindow(Videos,"plugin://plugin.video.umbrella/?action=tools_search",return)</onclick>
 						<visible>String.IsEqual(Skin.String(current_search_provider),2)</visible>
 					</item> -->
-					<item>
-						<label>$VAR[KeywordMoviesLabelVar]</label>
-						<onclick>Dialog.Close(all)</onclick>
-						<onclick condition="String.IsEqual(Skin.String(current_search_provider),1)">ActivateWindow(Videos,"plugin://plugin.video.fenlight/?action=tmdb_keyword_movie&amp;mode=navigator.search_history&amp;name=Keywords%20(Movies)",return)</onclick>
-						<onclick condition="String.IsEqual(Skin.String(current_search_provider),3)">ActivateWindow(Videos,"plugin://plugin.video.pov/?action=imdb_keyword_movie&amp;mode=search_history",return)</onclick>
-						<visible>String.IsEqual(Skin.String(current_search_provider),1) | String.IsEqual(Skin.String(current_search_provider),3)</visible>
-					</item>
-					<item>
-						<label>$VAR[KeywordTVShowsLabelVar]</label>
-						<onclick>Dialog.Close(all)</onclick>
-						<onclick condition="String.IsEqual(Skin.String(current_search_provider),1)">ActivateWindow(Videos,"plugin://plugin.video.fenlight/?action=tmdb_keyword_tvshow&amp;mode=navigator.search_history&amp;name=Keywords%20(TV%20Shows)",return)</onclick>
-						<onclick condition="String.IsEqual(Skin.String(current_search_provider),3)">ActivateWindow(Videos,"plugin://plugin.video.pov/?action=imdb_keyword_tvshow&amp;mode=search_history",return)</onclick>
-						<visible>String.IsEqual(Skin.String(current_search_provider),1) | String.IsEqual(Skin.String(current_search_provider),3)</visible>
-					</item>
 					<item>
 						<label>$LOCALIZE[31676]</label>
 						<onclick>Dialog.Close(all)</onclick>

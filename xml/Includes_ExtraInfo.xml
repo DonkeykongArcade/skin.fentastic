@@ -4,7 +4,7 @@
     <label>[B][COLOR accent_color]Version $INFO[System.AddonVersion(skin.fentastic)][/COLOR][/B]
       -Improved stability and performance
       -Added Gratis Red search support
-      -Added People search for TMDB Helper, RedLight
+      -Added People and Trakt List search for TMDB Helper, RedLight
 
 [B][COLOR accent_color]Version 1.0.36[/COLOR][/B]
 -Reorganized and improved the settings menu for better usability and easier navigation

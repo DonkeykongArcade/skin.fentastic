@@ -12,7 +12,7 @@ CRT 4:3 support for all viewtypes, including WideWall and WideInfoWall. This wil
 
 Improved stability and performance
 Added Gratis Red search support
-Added People search for TMDB Helper, RedLight
+Added People and Trakt List search for TMDB Helper, RedLight
 
 **Version 1.0.36**
 
