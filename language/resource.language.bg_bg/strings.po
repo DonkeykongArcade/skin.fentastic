@@ -1133,3 +1133,13 @@ msgstr "Няма съвпадащи резултати"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Настройване на общото поведение на уиджетите"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Стил на джаджите с резултати от търсенето"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Изберете как изглеждат джаджите с резултати на страницата за търсене. Насложените категории остават насложени."

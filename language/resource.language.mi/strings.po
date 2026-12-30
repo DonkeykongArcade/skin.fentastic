@@ -1139,3 +1139,13 @@ msgstr "Kāore he hua e hāngai ana"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Whirihorahia te whanonga whānui o ngā widget"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Kāhua widget hua rapu"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Kōwhiria te āhua o ngā widget hua i te whārangi rapu. Ka noho tāpae tonu ngā kāwai tāpae."

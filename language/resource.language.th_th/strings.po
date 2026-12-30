@@ -1133,3 +1133,13 @@ msgstr "ไม่มีผลลัพธ์ที่ตรงกัน"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "กำหนดการทำงานทั่วไปของวิดเจ็ต"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "รูปแบบวิดเจ็ตผลการค้นหา"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "เลือกรูปแบบการแสดงวิดเจ็ตผลลัพธ์ในหน้าค้นหา หมวดหมู่ที่ซ้อนกันจะยังคงซ้อนกันอยู่"

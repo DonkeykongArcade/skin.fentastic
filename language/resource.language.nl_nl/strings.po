@@ -1373,3 +1373,13 @@ msgstr "Geen overeenkomende resultaten"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Algemeen gedrag van widgets instellen"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Widgetstijl voor zoekresultaten"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Kies hoe resultaatwidgets eruitzien op de zoekpagina. Gestapelde categorieën blijven gestapeld."

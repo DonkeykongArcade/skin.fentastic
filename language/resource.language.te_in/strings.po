@@ -1139,3 +1139,13 @@ msgstr "సరిపోలే ఫలితాలు లేవు"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "విడ్జెట్ల సాధారణ ప్రవర్తనను అమర్చండి"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "శోధన ఫలితాల విడ్జెట్ శైలి"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "శోధన పేజీలో ఫలితాల విడ్జెట్‌లు ఎలా కనిపించాలో ఎంచుకోండి. పేర్చబడిన వర్గాలు పేర్చబడినట్లే ఉంటాయి."

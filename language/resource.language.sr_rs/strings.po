@@ -1133,3 +1133,13 @@ msgstr "Нема одговарајућих резултата"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Подесите опште понашање виџета"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Стил виџета резултата претраге"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Изаберите како виџети резултата изгледају на страници претраге. Сложене категорије остају сложене."

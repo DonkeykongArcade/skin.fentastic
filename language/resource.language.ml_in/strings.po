@@ -1139,3 +1139,13 @@ msgstr "പൊരുത്തപ്പെടുന്ന ഫലങ്ങളൊ�
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "വിജറ്റുകളുടെ പൊതുവായ പ്രവർത്തനം ക്രമീകരിക്കുക"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "തിരയൽ ഫലങ്ങളുടെ വിജറ്റ് ശൈലി"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "തിരയൽ പേജിൽ ഫല വിജറ്റുകൾ എങ്ങനെ കാണപ്പെടുമെന്ന് തിരഞ്ഞെടുക്കുക. അടുക്കിയിരിക്കുന്ന വിഭാഗങ്ങൾ അടുക്കിത്തന്നെ തുടരും."

@@ -1133,3 +1133,13 @@ msgstr "Ei vastaavia tuloksia"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Määritä widgettien yleinen toiminta"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Hakutulosten widget-tyyli"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Valitse, miltä tuloswidgetit näyttävät hakusivulla. Pinottuina olevat kategoriat pysyvät pinottuina."

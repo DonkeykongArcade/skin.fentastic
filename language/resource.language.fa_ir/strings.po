@@ -1144,3 +1144,13 @@ msgstr "نتیجهٔ منطبقی پیدا نشد"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "پیکربندی رفتار کلی ابزارک‌ها"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "سبک ویجت نتایج جستجو"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "نحوه نمایش ویجت‌های نتایج در صفحه جستجو را انتخاب کنید. دسته‌های انباشته همچنان انباشته می‌مانند."

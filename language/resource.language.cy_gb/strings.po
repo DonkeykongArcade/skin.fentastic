@@ -1145,3 +1145,13 @@ msgstr "Dim canlyniadau cyfatebol"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Ffurfweddu ymddygiad cyffredinol teclynnau"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Arddull teclyn canlyniadau chwilio"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Dewiswch sut mae teclynnau canlyniadau yn edrych ar y dudalen chwilio. Mae categorïau wedi'u pentyrru yn aros wedi'u pentyrru."

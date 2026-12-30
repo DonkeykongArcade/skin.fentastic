@@ -1396,3 +1396,13 @@ msgstr "沒有相符的結果"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "設定小工具的一般行為"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "搜尋結果小工具樣式"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "選擇搜尋頁面上結果小工具的外觀。堆疊分類會保持堆疊狀態。"

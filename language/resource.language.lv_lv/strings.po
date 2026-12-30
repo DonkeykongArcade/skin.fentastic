@@ -1137,3 +1137,13 @@ msgstr "Nav atbilstošu rezultātu"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Konfigurēt logrīku vispārējo darbību"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Meklēšanas rezultātu logrīka stils"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Izvēlieties, kā rezultātu logrīki izskatās meklēšanas lapā. Sakrautās kategorijas paliek sakrautas."

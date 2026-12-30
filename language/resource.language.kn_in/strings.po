@@ -1139,3 +1139,13 @@ msgstr "ಹೊಂದಾಣಿಕೆಯ ಫಲಿತಾಂಶಗಳಿಲ್ಲ"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "ವಿಜೆಟ್‌ಗಳ ಸಾಮಾನ್ಯ ನಡವಳಿಕೆಯನ್ನು ಹೊಂದಿಸಿ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳ ವಿಜೆಟ್ ಶೈಲಿ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "ಹುಡುಕಾಟ ಪುಟದಲ್ಲಿ ಫಲಿತಾಂಶ ವಿಜೆಟ್‌ಗಳು ಹೇಗೆ ಕಾಣಿಸುತ್ತವೆ ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಜೋಡಿಸಲಾದ ವರ್ಗಗಳು ಜೋಡಿಸಲ್ಪಟ್ಟಂತೆಯೇ ಇರುತ್ತವೆ."

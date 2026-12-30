@@ -289,7 +289,7 @@
 					<label>$LOCALIZE[31722]</label>
 					<label2>$VAR[CurrentSearchProviderVar]</label2>
 					<include>DefaultSettingButton</include>
-					<onclick>$VAR[CurrentSearchProviderToggleVar]</onclick>
+					<onclick>RunScript(script.fentastic.helper,mode=choose_search_provider)</onclick>
 				</control>
 				<control type="radiobutton" id="64701">
 					<label>$LOCALIZE[31697]</label>
@@ -303,6 +303,13 @@
 					<include>DefaultSettingButton</include>
 					<onclick>Skin.ToggleSetting(DefaultSearchWindowBehavior)</onclick>
 					<selected>Skin.HasSetting(DefaultSearchWindowBehavior)</selected>
+					<visible>!Skin.HasSetting(NoSearchResultsWindow)</visible>
+				</control>
+				<control type="button" id="64715">
+					<label>$LOCALIZE[31751]</label>
+					<label2>$VAR[SearchWidgetStyleVar]</label2>
+					<include>DefaultSettingButton</include>
+					<onclick>RunScript(script.fentastic.helper,mode=choose_search_widget_style)</onclick>
 					<visible>!Skin.HasSetting(NoSearchResultsWindow)</visible>
 				</control>
 				<control type="radiobutton" id="64703">

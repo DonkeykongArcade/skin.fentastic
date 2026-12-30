@@ -1139,3 +1139,13 @@ msgstr "Uyğun nəticə tapılmadı"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Vidcetlərin ümumi davranışını tənzimləyin"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Axtarış nəticələri vidcetinin üslubu"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Axtarış səhifəsində nəticə vidcetlərinin necə göründüyünü seçin. Yığılmış kateqoriyalar yığılmış qalır."

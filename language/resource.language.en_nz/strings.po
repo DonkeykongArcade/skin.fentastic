@@ -1133,3 +1133,13 @@ msgstr "No matching results"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Configure general widget behavior"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Search results widget style"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Choose how result widgets look on the search page. Stacked categories stay stacked."

@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <includes>
+	<variable name="SearchWidgetStyleVar">
+		<value condition="String.IsEqual(Skin.String(search_widget_style),Poster)">Poster</value>
+		<value condition="String.IsEqual(Skin.String(search_widget_style),Landscape)">Landscape</value>
+		<value condition="String.IsEqual(Skin.String(search_widget_style),BigLandscape)">Big Landscape</value>
+		<value condition="String.IsEqual(Skin.String(search_widget_style),LandscapeInfo)">LandscapeInfo</value>
+		<value condition="String.IsEqual(Skin.String(search_widget_style),BigLandscapeInfo)">Big LandscapeInfo</value>
+		<value>Big Poster</value>
+	</variable>
+
 	<variable name="PVRStatusImageVar">
 		<value condition="ListItem.IsRecording">windows/pvr/record.png</value>
 		<value condition="ListItem.HasTimer | ListItem.HasTimerSchedule">windows/pvr/timer.png</value>
@@ -323,6 +332,7 @@
 		<value condition="Control.HasFocus(64700)">$LOCALIZE[31620]</value>
 		<value condition="Control.HasFocus(64701)">$LOCALIZE[31621]</value>
 		<value condition="Control.HasFocus(64702)">$LOCALIZE[31622]</value>
+		<value condition="Control.HasFocus(64715)">$LOCALIZE[31752]</value>
 		<value condition="Control.HasFocus(64703)">$LOCALIZE[31623]</value>
 		<value condition="Control.HasFocus(64704)">$LOCALIZE[31624]</value>
 		<value condition="Control.HasFocus(6470)">$LOCALIZE[31625]</value>
@@ -755,20 +765,11 @@
 		<value>Gratis Red</value>
 	</variable>
 
-	<variable name="CurrentSearchProviderToggleVar">
-    <value condition="String.IsEqual(Skin.String(current_search_provider),0)">Skin.SetString(current_search_provider,1)</value>
-    <value condition="String.IsEqual(Skin.String(current_search_provider),1)">Skin.SetString(current_search_provider,3)</value>
-    <value condition="String.IsEqual(Skin.String(current_search_provider),3)">Skin.SetString(current_search_provider,2)</value>
-    <value condition="String.IsEqual(Skin.String(current_search_provider),2)">Skin.SetString(current_search_provider,4)</value>
-    <value condition="String.IsEqual(Skin.String(current_search_provider),4)">Skin.SetString(current_search_provider,5)</value>
-    <value condition="String.IsEqual(Skin.String(current_search_provider),5)">Skin.SetString(current_search_provider,0)</value>
-		<value>Skin.SetString(current_search_provider,0)</value>
-	</variable>
-
 
 
 	<!-- SEARCH PROVIDER VARIABLES -->
 	<variable name="SearchProviderMoviesVar">
+    <value condition="String.IsEmpty(Skin.String(SearchInput))"></value>
     <value condition="String.IsEqual(Skin.String(current_search_provider),0)">plugin://plugin.video.gratisred/?action=movies_searchterm&amp;select=movies&amp;name=$INFO[Skin.String(SearchInputEncoded)]</value>
     <value condition="String.IsEqual(Skin.String(current_search_provider),1)">plugin://plugin.video.fenlight/?mode=build_movie_list&amp;action=tmdb_movies_search&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
     <value condition="String.IsEqual(Skin.String(current_search_provider),2)">plugin://plugin.video.umbrella/?action=movieSearchterm&amp;name=$INFO[Skin.String(SearchInputEncoded)]</value>
@@ -777,6 +778,7 @@
 	<value condition="String.IsEqual(Skin.String(current_search_provider),5)">plugin://plugin.video.themoviedb.helper/?info=search&amp;tmdb_id=None&amp;tmdb_type=movie&amp;page=1&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
 	</variable>
 	<variable name="SearchProviderTVShowsVar">
+    <value condition="String.IsEmpty(Skin.String(SearchInput))"></value>
     <value condition="String.IsEqual(Skin.String(current_search_provider),0)">plugin://plugin.video.gratisred/?action=tvshows_searchterm&amp;select=tvshow&amp;name=$INFO[Skin.String(SearchInputEncoded)]</value>
     <value condition="String.IsEqual(Skin.String(current_search_provider),1)">plugin://plugin.video.fenlight/?mode=build_tvshow_list&amp;action=tmdb_tv_search&amp;is_anime_list=false&amp;query=$INFO[Skin.String(SearchInputEncoded)]&amp;key_id=$INFO[Skin.String(SearchInputEncoded)]</value>
 	<value condition="String.IsEqual(Skin.String(current_search_provider),2)">plugin://plugin.video.umbrella/?action=tvSearchterm&amp;name=$INFO[Skin.String(SearchInputEncoded)]</value>
@@ -785,6 +787,7 @@
 	<value condition="String.IsEqual(Skin.String(current_search_provider),5)">plugin://plugin.video.themoviedb.helper/?info=search&amp;tmdb_id=None&amp;tmdb_type=tv&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
 	</variable>	
 	<variable name="SearchProviderAnimeVar">
+    <value condition="String.IsEmpty(Skin.String(SearchInput))"></value>
     <value condition="String.IsEqual(Skin.String(current_search_provider),1)">plugin://plugin.video.fenlight/?mode=build_tvshow_list&amp;action=tmdb_tv_search&amp;is_anime_list=true&amp;query=$INFO[Skin.String(SearchInputEncoded)]&amp;key_id=$INFO[Skin.String(SearchInputEncoded)]</value>
 	<value condition="String.IsEqual(Skin.String(current_search_provider),2)">plugin://plugin.video.umbrella/?action=tvSearchterm&amp;name=$INFO[Skin.String(SearchInputEncoded)]</value>
     <!-- <value condition="String.IsEqual(Skin.String(current_search_provider),3)">plugin://plugin.video.pov/?mode=build_tvshow_list&amp;action=tmdb_tv_search&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value> -->
@@ -792,12 +795,24 @@
 	<!-- <value condition="String.IsEqual(Skin.String(current_search_provider),5)">plugin://plugin.video.themoviedb.helper/?info=search&amp;tmdb_id=None&amp;tmdb_type=tv&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value> -->
 	</variable>
 	<variable name="SearchProviderPeopleVar">
+    <value condition="String.IsEmpty(Skin.String(SearchInput))"></value>
 		<value condition="String.IsEqual(Skin.String(current_search_provider),1)">plugin://plugin.video.fenlight/?mode=person_direct.search&amp;key_id=$INFO[Skin.String(SearchInputEncoded)]</value>
 		<value condition="String.IsEqual(Skin.String(current_search_provider),3)">plugin://plugin.video.pov/?mode=person_search&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
 		<value condition="String.IsEqual(Skin.String(current_search_provider),4)">plugin://plugin.video.redlight/?mode=person_direct.search&amp;key_id=$INFO[Skin.String(SearchInputEncoded)]</value>
 		<value condition="String.IsEqual(Skin.String(current_search_provider),5)">plugin://plugin.video.themoviedb.helper/?info=search&amp;type=person&amp;query=$INFO[Skin.String(SearchInputEncoded)]</value>
 	</variable>
+	<variable name="SearchProviderUmbrellaTraktMoviesVar">
+    <value condition="String.IsEmpty(Skin.String(SearchInput))"></value>
+    <value>plugin://plugin.video.umbrella/?action=trakt_search_lists&amp;media_type=movies&amp;name=$INFO[Skin.String(SearchInputTraktEncoded)]</value>
+	</variable>
+
+	<variable name="SearchProviderUmbrellaTraktTVShowsVar">
+    <value condition="String.IsEmpty(Skin.String(SearchInput))"></value>
+    <value>plugin://plugin.video.umbrella/?action=trakt_search_lists&amp;media_type=tvshows&amp;name=$INFO[Skin.String(SearchInputTraktEncoded)]</value>
+	</variable>
+
 	<variable name="SearchProviderTRAKTListsVar">
+    <value condition="String.IsEmpty(Skin.String(SearchInput))"></value>
     <value condition="String.IsEqual(Skin.String(current_search_provider),1)">plugin://plugin.video.fenlight/?mode=trakt.list.search_trakt_lists&amp;query=$INFO[Skin.String(SearchInputTraktEncoded)]</value>
     <value condition="String.IsEqual(Skin.String(current_search_provider),3)">plugin://plugin.video.pov/?mode=build_trakt_list.search_trakt_lists&amp;search_title=$INFO[Skin.String(SearchInputTraktEncoded)]</value>
     <value condition="String.IsEqual(Skin.String(current_search_provider),4)">plugin://plugin.video.redlight/?mode=trakt.list.search_trakt_lists&amp;query=$INFO[Skin.String(SearchInputTraktEncoded)]</value>

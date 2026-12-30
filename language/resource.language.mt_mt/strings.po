@@ -1138,3 +1138,13 @@ msgstr "Ebda riżultat li jaqbel"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Ikkonfigura l-imġiba ġenerali tal-widgets"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Stil tal-widget tar-riżultati tat-tfittxija"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Agħżel kif jidhru l-widgets tar-riżultati fil-paġna tat-tfittxija. Il-kategoriji stivati jibqgħu stivati."

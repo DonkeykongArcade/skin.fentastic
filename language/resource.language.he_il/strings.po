@@ -1133,3 +1133,13 @@ msgstr "אין תוצאות תואמות"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "הגדרת ההתנהגות הכללית של יישומונים"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "סגנון ווידג'ט תוצאות חיפוש"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "בחר כיצד ווידג'טי התוצאות נראים בדף החיפוש. קטגוריות מוערמות נשארות מוערמות."

@@ -1133,3 +1133,13 @@ msgstr "Không có kết quả phù hợp"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Cấu hình hoạt động chung của tiện ích"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Kiểu tiện ích kết quả tìm kiếm"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Chọn cách hiển thị tiện ích kết quả trên trang tìm kiếm. Các danh mục xếp chồng vẫn được xếp chồng."

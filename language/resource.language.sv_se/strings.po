@@ -1133,3 +1133,13 @@ msgstr "Inga matchande resultat"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Anpassa widgetarnas allmänna beteende"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Widgetstil för sökresultat"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Välj hur resultatwidgets ser ut på söksidan. Staplade kategorier förblir staplade."

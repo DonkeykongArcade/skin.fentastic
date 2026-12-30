@@ -1133,3 +1133,13 @@ msgstr "No hi ha resultats coincidents"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Configura el comportament general dels ginys"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Estil dels ginys de resultats de cerca"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Trieu com es veuen els ginys de resultats a la pàgina de cerca. Les categories apilades romanen apilades."

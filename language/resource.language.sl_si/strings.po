@@ -1136,3 +1136,13 @@ msgstr "Ni ustreznih rezultatov"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Nastavi splošno delovanje gradnikov"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Slog gradnikov rezultatov iskanja"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Izberite, kako so videti gradniki rezultatov na strani za iskanje. Složene kategorije ostanejo složene."

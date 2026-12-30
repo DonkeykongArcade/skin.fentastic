@@ -232,6 +232,31 @@
 		</definition>
 	</include>
 
+	<!-- Small spinner for a header line, shown while a list that still has its old
+	     items reloads. An empty list gets BusyListSpinner instead -->
+	<include name="HeaderSpinner">
+		<definition>
+			<control type="group">
+				<width>36</width>
+				<height>48</height>
+				<visible>Container($PARAM[list_id]).IsUpdating + Integer.IsGreater(Container($PARAM[list_id]).NumItems,0)</visible>
+				<control type="image">
+					<width>36</width>
+					<height>48</height>
+					<aspectratio aligny="center">keep</aspectratio>
+					<texture colordiffuse="button_focus2">dialogs/extendedprogress/loading-back.png</texture>
+				</control>
+				<control type="image">
+					<width>36</width>
+					<height>48</height>
+					<aspectratio aligny="center">keep</aspectratio>
+					<texture colordiffuse="unfocused_text">dialogs/extendedprogress/loading.png</texture>
+					<animation effect="rotate" center="auto" start="360" end="0" time="1500" loop="true" condition="true">Conditional</animation>
+				</control>
+			</control>
+		</definition>
+	</include>
+
 	<include name="CategoryLabelWidget">
 		<param name="visible">true</param>
 		<param name="item_treshold">0</param>
@@ -252,6 +277,9 @@
 					<width>1350</width>
 					<orientation>horizontal</orientation>
 					<itemgap>30</itemgap>
+					<include content="HeaderSpinner">
+						<param name="list_id" value="$PARAM[list_id]" />
+					</include>
 					<control type="label" id="$PARAM[list_id]666">
 						<visible>!Container($PARAM[list_id]).IsUpdating</visible>
 						<width max="1350">auto</width>
@@ -470,6 +498,90 @@
 		</definition>
 	</include>
 
+	<!-- A search result row in the layout chosen in Skin Settings (Big Poster if unset) -->
+	<include name="SearchResultRow">
+		<definition>
+			<include content="WidgetListPoster" condition="String.IsEqual(Skin.String(search_widget_style),Poster)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+			<include content="WidgetListBigPoster" condition="String.IsEmpty(Skin.String(search_widget_style)) | String.IsEqual(Skin.String(search_widget_style),BigPoster)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+			<include content="WidgetListLandscape" condition="String.IsEqual(Skin.String(search_widget_style),Landscape)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+			<include content="WidgetListBigLandscape" condition="String.IsEqual(Skin.String(search_widget_style),BigLandscape)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+			<include content="WidgetListEpisodes" condition="String.IsEqual(Skin.String(search_widget_style),LandscapeInfo)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+			<include content="WidgetListBigEpisodes" condition="String.IsEqual(Skin.String(search_widget_style),BigLandscapeInfo)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+		</definition>
+	</include>
+
+	<!-- The row under a stacked category on the search page, in the same chosen layout -->
+	<include name="SearchResultRowStacked">
+		<definition>
+			<include content="WidgetListPosterStacked" condition="String.IsEqual(Skin.String(search_widget_style),Poster)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+			<include content="WidgetListBigPosterStacked" condition="String.IsEmpty(Skin.String(search_widget_style)) | String.IsEqual(Skin.String(search_widget_style),BigPoster)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+			<include content="WidgetListLandscapeStacked" condition="String.IsEqual(Skin.String(search_widget_style),Landscape)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+			<include content="WidgetListBigLandscapeStacked" condition="String.IsEqual(Skin.String(search_widget_style),BigLandscape)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+			<include content="WidgetListEpisodesStacked" condition="String.IsEqual(Skin.String(search_widget_style),LandscapeInfo)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+			<include content="WidgetListBigEpisodesStacked" condition="String.IsEqual(Skin.String(search_widget_style),BigLandscapeInfo)">
+				<param name="content_path" value="$PARAM[content_path]" />
+				<param name="widget_header" value="$PARAM[widget_header]" />
+				<param name="widget_target" value="$PARAM[widget_target]" />
+				<param name="list_id" value="$PARAM[list_id]" />
+			</include>
+		</definition>
+	</include>
+
 	<include name="WidgetListPoster">
 		<param name="onclick_condition">false</param>
 		<definition>
@@ -487,7 +599,7 @@
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>5</movement>
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<right>0</right>
 				<height>410</height>
 				<hitrect x="86" y="138" w="2474" h="288" />
@@ -588,6 +700,7 @@
 			</include>
       <control type="fixedlist" id="$PARAM[list_id]">
         <visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
+        <visible>!Window.IsActive(1121) | Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading)) | !String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].path))</visible>
         <left>72</left>
         <top>115</top> 
         <right>0</right>
@@ -645,7 +758,7 @@
         <hitrect x="86" y="138" w="2474" h="343" />
 				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
 				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading)) | !String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].path))</visible>
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>4</movement>
@@ -697,7 +810,7 @@
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>3</movement>
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<right>0</right>
 				<height>307</height>
 				<hitrect x="86" y="138" w="2474" h="186" />
@@ -750,7 +863,7 @@
 				<onright>$PARAM[list_id]</onright>
 				<orientation>horizontal</orientation>
 				<movement>2</movement>
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<right>0</right>
 				<height>366</height>
 				<hitrect x="86" y="138" w="2474" h="245" />
@@ -799,6 +912,7 @@
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
 				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
+				<visible>!Window.IsActive(1121) | Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading)) | !String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].path))</visible>
 				<left>72</left>
 				<top>115</top>
 				<onright>$PARAM[list_id]</onright>
@@ -852,6 +966,7 @@
 			</include>
 			<control type="fixedlist" id="$PARAM[list_id]">
 				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
+				<visible>!Window.IsActive(1121) | Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading)) | !String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].path))</visible>
 				<left>72</left>
 				<top>115</top>
 				<onright>$PARAM[list_id]</onright>
@@ -914,7 +1029,7 @@
 			<control type="fixedlist" id="$PARAM[list_id]">
 				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
 				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<left>74</left>
 				<top>101</top>
 				<right>0</right>
@@ -927,7 +1042,7 @@
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
 				<visible>$PARAM[visible]</visible>
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<itemlayout width="337" height="550">
 					<control type="group">
 						<left>-4</left>
@@ -984,7 +1099,7 @@
 			</include>
 			<!-- Widget Height Spacing -->
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<left>74</left>
 				<top>106</top>
 				<right>0</right>
@@ -997,7 +1112,7 @@
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
 				<visible>$PARAM[visible]</visible>
-				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating</visible>
+				<visible>Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading))</visible>
 				<itemlayout width="448" height="550">
 					<control type="group">
 						<left>-4</left>
@@ -1066,6 +1181,7 @@
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
 				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
+				<visible>!Window.IsActive(1121) | Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading)) | !String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].path))</visible>
 				<visible>$PARAM[visible]</visible>
 				<itemlayout width="337" height="550">
 					<control type="group">
@@ -1135,6 +1251,7 @@
 					<param name="list_id" value="$PARAM[list_id]"/>
 				</include>
 				<visible>String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].hidden))</visible>
+				<visible>!Window.IsActive(1121) | Integer.IsGreater(Container($PARAM[list_id]).NumItems,0) | Container($PARAM[list_id]).IsUpdating | !String.IsEmpty(Window(Home).Property(fentastic.search_loading)) | !String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].path))</visible>
 				<visible>$PARAM[visible]</visible>
 				<itemlayout width="448" height="550">
 					<control type="group">
@@ -1388,6 +1505,9 @@
 					<onclick>RunScript(script.fentastic.helper,mode=clear_list_filter&amp;list_id=$PARAM[list_id])</onclick>
 					<visible>!String.IsEmpty(Window.Property(fentastic.$PARAM[list_id].filter_prefix))</visible>
 				</control>
+				<include content="HeaderSpinner">
+					<param name="list_id" value="$PARAM[list_id]" />
+				</include>
 				<control type="label" id="$PARAM[list_id]687">
 					<width max="600">auto</width>
 					<height>48</height>

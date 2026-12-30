@@ -1139,3 +1139,13 @@ msgstr "कोई मिलते-जुलते परिणाम नही�
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "विजेट के सामान्य व्यवहार को कॉन्फ़िगर करें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "खोज परिणाम विजेट शैली"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "चुनें कि खोज पृष्ठ पर परिणाम विजेट कैसे दिखते हैं। स्टैक की गई श्रेणियाँ स्टैक ही रहती हैं।"

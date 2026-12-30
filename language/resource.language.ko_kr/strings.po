@@ -1133,3 +1133,13 @@ msgstr "일치하는 결과가 없습니다"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "위젯의 전반적인 동작을 설정합니다"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "검색 결과 위젯 스타일"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "검색 페이지에서 결과 위젯이 표시되는 방식을 선택합니다. 누적 카테고리는 누적된 상태로 유지됩니다."

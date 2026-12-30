@@ -1139,3 +1139,13 @@ msgstr "Тохирох үр дүн алга"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Виджетийн ерөнхий үйлдлийг тохируулах"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Хайлтын үр дүнгийн виджетийн загвар"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Хайлтын хуудсанд үр дүнгийн виджетүүд хэрхэн харагдахыг сонгоно уу. Давхарласан ангиллууд давхарласан хэвээр үлдэнэ."

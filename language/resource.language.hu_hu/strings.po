@@ -1133,3 +1133,13 @@ msgstr "Nincs egyező találat"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "A widgetek általános működésének beállítása"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Keresési eredmények widget stílusa"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Válassza ki, hogyan jelenjenek meg az eredmény widgetek a keresési oldalon. A halmozott kategóriák halmozva maradnak."

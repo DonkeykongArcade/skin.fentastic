@@ -5,6 +5,8 @@
       -Improved stability and performance
       -Added Gratis Red search support
       -Added People and Trakt List search for TMDB Helper, RedLight
+      -Added Search results widget style setting
+      -Replaced provider picker cycling button with pick list
 
 [B][COLOR accent_color]Version 1.0.36[/COLOR][/B]
 -Reorganized and improved the settings menu for better usability and easier navigation

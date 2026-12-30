@@ -1138,3 +1138,13 @@ msgstr "Walang katugmang resulta"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "I-configure ang pangkalahatang gawi ng mga widget"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Istilo ng widget ng resulta ng paghahanap"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Piliin kung paano lumalabas ang mga widget ng resulta sa pahina ng paghahanap. Nananatiling magkakapatong ang mga kategoryang magkakapatong."

@@ -1133,3 +1133,13 @@ msgstr "Δεν υπάρχουν αποτελέσματα που να ταιρι�
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Ρύθμιση της γενικής συμπεριφοράς των γραφικών στοιχείων"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Στυλ γραφικού στοιχείου αποτελεσμάτων αναζήτησης"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Επιλέξτε πώς εμφανίζονται τα γραφικά στοιχεία αποτελεσμάτων στη σελίδα αναζήτησης. Οι στοιβαγμένες κατηγορίες παραμένουν στοιβαγμένες."

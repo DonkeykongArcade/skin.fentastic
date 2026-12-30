@@ -1136,3 +1136,13 @@ msgstr "ምንም ተዛማጅ ውጤቶች የሉም"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "አጠቃላይ የዊጅት ባህሪን ያዋቅሩ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "የፍለጋ ውጤቶች መግብር ዘይቤ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "በፍለጋ ገጹ ላይ የውጤት መግብሮች እንዴት እንደሚታዩ ይምረጡ። የተደረደሩ ምድቦች እንደተደረደሩ ይቆያሉ።"

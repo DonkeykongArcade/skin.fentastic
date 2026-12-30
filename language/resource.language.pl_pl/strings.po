@@ -1373,3 +1373,13 @@ msgstr "Brak pasujących wyników"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Konfiguruj ogólne działanie widżetów"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Styl widżetów wyników wyszukiwania"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Wybierz wygląd widżetów wyników na stronie wyszukiwania. Kategorie ułożone w stos pozostają w stosie."

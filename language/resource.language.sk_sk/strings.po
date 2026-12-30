@@ -1133,3 +1133,13 @@ msgstr "Žiadne zodpovedajúce výsledky"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Nastaviť všeobecné správanie widgetov"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Štýl miniaplikácií výsledkov vyhľadávania"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Vyberte, ako vyzerajú miniaplikácie výsledkov na stránke vyhľadávania. Skladané kategórie zostanú skladané."

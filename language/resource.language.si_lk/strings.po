@@ -1139,3 +1139,13 @@ msgstr "ගැළපෙන ප්‍රතිඵල නැත"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "විජට්වල සාමාන්‍ය හැසිරීම සකසන්න"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "සෙවුම් ප්‍රතිඵල විජට් විලාසය"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "සෙවුම් පිටුවේ ප්‍රතිඵල විජට් දිස්වන ආකාරය තෝරන්න. ගොඩගැසූ කාණ්ඩ ගොඩගැසූ ලෙසම පවතී."

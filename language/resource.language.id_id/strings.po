@@ -1144,3 +1144,13 @@ msgstr "Tidak ada hasil yang cocok"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Atur perilaku widget secara umum"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Gaya widget hasil pencarian"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Pilih tampilan widget hasil di halaman pencarian. Kategori bertumpuk tetap bertumpuk."

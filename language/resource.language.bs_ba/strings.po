@@ -1139,3 +1139,13 @@ msgstr "Nema podudarajućih rezultata"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Podesite opće ponašanje vidžeta"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Stil widgeta rezultata pretrage"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Odaberite kako widgeti rezultata izgledaju na stranici pretrage. Složene kategorije ostaju složene."

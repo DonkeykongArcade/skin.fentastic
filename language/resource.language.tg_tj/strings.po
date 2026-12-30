@@ -1139,3 +1139,13 @@ msgstr "Натиҷаҳои мувофиқ нестанд"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Рафтори умумии виҷетҳоро танзим кунед"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Услуби виджетҳои натиҷаҳои ҷустуҷӯ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Интихоб кунед, ки виджетҳои натиҷаҳо дар саҳифаи ҷустуҷӯ чӣ гуна намоён шаванд. Гурӯҳҳои ҷойгиршуда ҷойгиршуда мемонанд."

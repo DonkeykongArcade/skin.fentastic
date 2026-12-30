@@ -1133,3 +1133,13 @@ msgstr "Geen ooreenstemmende resultate nie"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Stel algemene legstukgedrag in"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Soekresultate-legstukstyl"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Kies hoe resultaatlegstukke op die soekbladsy lyk. Gestapelde kategorieë bly gestapel."

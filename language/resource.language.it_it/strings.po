@@ -1455,3 +1455,13 @@ msgstr "Nessun risultato corrispondente"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Configura il comportamento generale dei widget"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Stile widget risultati di ricerca"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Scegli l'aspetto dei widget dei risultati nella pagina di ricerca. Le categorie impilate restano impilate."

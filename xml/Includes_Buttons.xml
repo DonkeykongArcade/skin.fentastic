@@ -189,7 +189,6 @@
 		<param name="onup_none">SetFocus(9000,99,absolute)</param>
 		<param name="onup_none_condition">false</param>
 		<param name="new_search">false</param>
-		<param name="provider_switch">false</param>
 		<definition>
 			<control type="radiobutton" id="$PARAM[control_id]">
 				<include>FocusBounce</include>
@@ -208,7 +207,6 @@
 				<onclick condition="$PARAM[new_search]">ClearProperty(fentastic.search_loading,home)</onclick>
 				<onclick condition="$PARAM[new_search]">ClearProperty(fentastic.search_request_id,home)</onclick>
 				<onclick>$PARAM[onclick]</onclick>
-				<onclick condition="$PARAM[provider_switch]">RunScript(script.fentastic.helper,mode=reload_search_window)</onclick>
 				<onclick>$PARAM[onclick_2]</onclick>
 				<font></font>
 				<label>$PARAM[label]</label>

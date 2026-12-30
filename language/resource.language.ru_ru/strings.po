@@ -1437,3 +1437,13 @@ msgstr "Нет совпадающих результатов"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Настроить общее поведение виджетов"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Стиль виджетов результатов поиска"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Выберите внешний вид виджетов результатов на странице поиска. Составные категории остаются составными."

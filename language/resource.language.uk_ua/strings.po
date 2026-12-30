@@ -1373,3 +1373,13 @@ msgstr "Немає відповідних результатів"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Налаштувати загальну поведінку віджетів"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Стиль віджетів результатів пошуку"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Виберіть вигляд віджетів результатів на сторінці пошуку. Стосові категорії залишаються в стосі."

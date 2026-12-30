@@ -1139,3 +1139,13 @@ msgstr "பொருந்தும் முடிவுகள் இல்ல�
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "விட்ஜெட்களின் பொதுவான செயல்பாட்டை அமைக்கவும்"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "தேடல் முடிவுகள் விட்ஜெட் பாணி"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "தேடல் பக்கத்தில் முடிவு விட்ஜெட்கள் எவ்வாறு தோன்றும் என்பதைத் தேர்ந்தெடுக்கவும். அடுக்கப்பட்ட வகைகள் அடுக்கப்பட்டபடியே இருக்கும்."

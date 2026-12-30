@@ -1133,3 +1133,13 @@ msgstr "Nu există rezultate potrivite"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Configurează comportamentul general al widgeturilor"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Stilul widgeturilor pentru rezultatele căutării"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Alegeți cum arată widgeturile de rezultate pe pagina de căutare. Categoriile suprapuse rămân suprapuse."

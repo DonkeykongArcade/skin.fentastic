@@ -1139,3 +1139,13 @@ msgstr "Համապատասխան արդյունք չկա"
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "Կարգավորել վիջեթների ընդհանուր վարքը"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "Որոնման արդյունքների վիջեթի ոճը"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "Ընտրեք, թե ինչպես են արդյունքների վիջեթները երևում որոնման էջում։ Կուտակված կատեգորիաները մնում են կուտակված։"

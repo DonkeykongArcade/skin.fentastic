@@ -1139,3 +1139,13 @@ msgstr "ကိုက်ညီသောရလဒ်များမရှိပါ
 msgctxt "#31747"
 msgid "Configure general widget behavior"
 msgstr "ဝစ်ဂျက်များ၏ ယေဘုယျလုပ်ဆောင်ပုံကို သတ်မှတ်ပါ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "Search results widget style"
+msgstr "ရှာဖွေမှုရလဒ် ဝစ်ဂျက်ပုံစံ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
+msgstr "ရှာဖွေမှုစာမျက်နှာတွင် ရလဒ်ဝစ်ဂျက်များ မည်သို့ပေါ်မည်ကို ရွေးချယ်ပါ။ ထပ်ထားသော အမျိုးအစားများသည် ထပ်ထားသည့်အတိုင်း ဆက်ရှိနေမည်။"
