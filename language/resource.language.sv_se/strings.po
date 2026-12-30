@@ -1143,3 +1143,58 @@ msgstr "Widgetstil för sökresultat"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "Välj hur resultatwidgets ser ut på söksidan. Staplade kategorier förblir staplade."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "Säkerhetskopiemapp"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "Exportera säkerhetskopia"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "Importera säkerhetskopia"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "Klarhetskontroll"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "Tillägg som behövs av säkerhetskopian från"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "Allt är inte klart. Importera på egen risk?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "Dina inställningar, widgetar och sökhistorik kommer att ersättas."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "Importera ändå"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "Allt som behövs är installerat."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "Importera"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "ett okänt datum"

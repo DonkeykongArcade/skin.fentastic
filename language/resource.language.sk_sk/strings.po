@@ -1143,3 +1143,58 @@ msgstr "Štýl miniaplikácií výsledkov vyhľadávania"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "Vyberte, ako vyzerajú miniaplikácie výsledkov na stránke vyhľadávania. Skladané kategórie zostanú skladané."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "Priečinok zálohy"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "Exportovať zálohu"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "Importovať zálohu"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "Kontrola pripravenosti"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "Doplnky potrebné pre zálohu z"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "Nie všetko je pripravené. Importovať na vlastné riziko?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "Vaše nastavenia, widgety a história vyhľadávania budú nahradené."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "Aj tak importovať"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "Všetko potrebné je nainštalované."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "Importovať"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "neznámeho dátumu"

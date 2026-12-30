@@ -709,6 +709,22 @@
 					<onclick>SetProperty(TextViewerHeader,[B]Setup Guide[/B],Home)</onclick>
 					<onclick>ActivateWindow(1118)</onclick>
 				</control>
+				<control type="button" id="6232">
+					<include>DefaultSettingButton</include>
+					<label>$LOCALIZE[31753]</label>
+					<label2>$INFO[Skin.String(backup_path)]</label2>
+					<onclick>RunScript(script.fentastic.helper,mode=backup_folder)</onclick>
+				</control>
+				<control type="button" id="6233">
+					<include>DefaultSettingButton</include>
+					<label>   - $LOCALIZE[31754]</label>
+					<onclick>RunScript(script.fentastic.helper,mode=backup_export)</onclick>
+				</control>
+				<control type="button" id="6234">
+					<include>DefaultSettingButton</include>
+					<label>   - $LOCALIZE[31755]</label>
+					<onclick>RunScript(script.fentastic.helper,mode=backup_import)</onclick>
+				</control>
 			</control>
 			<control type="image">
 				<description>Dialog Header image</description>

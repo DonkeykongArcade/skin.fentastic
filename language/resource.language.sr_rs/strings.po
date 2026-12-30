@@ -1143,3 +1143,58 @@ msgstr "Стил виџета резултата претраге"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "Изаберите како виџети резултата изгледају на страници претраге. Сложене категорије остају сложене."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "Фасцикла резервне копије"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "Извези резервну копију"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "Увези резервну копију"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "Провера спремности"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "Додаци потребни за резервну копију од"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "Није све спремно. Увести на сопствени ризик?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "Ваша подешавања, виџети и историја претраге биће замењени."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "Увези свеједно"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "Све потребно је инсталирано."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "Увези"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "непознатог датума"

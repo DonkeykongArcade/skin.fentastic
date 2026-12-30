@@ -1143,3 +1143,58 @@ msgstr "Стыль віджэтаў вынікаў пошуку"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "Выберыце, як выглядаюць віджэты вынікаў на старонцы пошуку. Стосавыя катэгорыі застаюцца ў стосе."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "Папка рэзервовай копіі"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "Экспартаваць рэзервовую копію"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "Імпартаваць рэзервовую копію"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "Праверка гатоўнасці"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "Дапаўненні, неабходныя для рэзервовай копіі ад"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "Не ўсё гатова. Імпартаваць на свой страх і рызыку?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "Вашы налады, віджэты і гісторыя пошуку будуць заменены."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "Усё роўна імпартаваць"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "Усё неабходнае ўсталявана."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "Імпартаваць"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "невядомай даты"

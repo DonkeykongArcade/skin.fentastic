@@ -1149,3 +1149,58 @@ msgstr "Хайлтын үр дүнгийн виджетийн загвар"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "Хайлтын хуудсанд үр дүнгийн виджетүүд хэрхэн харагдахыг сонгоно уу. Давхарласан ангиллууд давхарласан хэвээр үлдэнэ."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "Нөөц хавтас"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "Нөөц хуулбар экспортлох"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "Нөөц хуулбар импортлох"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "Бэлэн байдлын шалгалт"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "Нөөц хуулбарт шаардлагатай нэмэлтүүд:"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "Бүх зүйл бэлэн биш байна. Өөрийн эрсдэлээр импортлох уу?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "Таны тохиргоо, виджет болон хайлтын түүх солигдоно."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "Ямар ч байсан импортлох"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "Шаардлагатай бүх зүйл суусан байна."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "Импортлох"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "тодорхойгүй огноо"

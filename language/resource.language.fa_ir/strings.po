@@ -1154,3 +1154,58 @@ msgstr "سبک ویجت نتایج جستجو"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "نحوه نمایش ویجت‌های نتایج در صفحه جستجو را انتخاب کنید. دسته‌های انباشته همچنان انباشته می‌مانند."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "پوشه پشتیبان"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "خروجی گرفتن از پشتیبان"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "وارد کردن پشتیبان"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "بررسی آمادگی"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "افزونه‌های مورد نیاز پشتیبان از"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "همه چیز آماده نیست. با مسئولیت خودتان وارد شود؟"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "تنظیمات، ویجت‌ها و تاریخچه جستجوی شما جایگزین خواهند شد."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "در هر صورت وارد کن"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "همه موارد مورد نیاز نصب شده است."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "وارد کردن"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "تاریخ نامشخص"

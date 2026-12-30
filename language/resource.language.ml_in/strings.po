@@ -1149,3 +1149,58 @@ msgstr "തിരയൽ ഫലങ്ങളുടെ വിജറ്റ് ശൈ
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "തിരയൽ പേജിൽ ഫല വിജറ്റുകൾ എങ്ങനെ കാണപ്പെടുമെന്ന് തിരഞ്ഞെടുക്കുക. അടുക്കിയിരിക്കുന്ന വിഭാഗങ്ങൾ അടുക്കിത്തന്നെ തുടരും."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "ബാക്കപ്പ് ഫോൾഡർ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "ബാക്കപ്പ് എക്സ്പോർട്ട് ചെയ്യുക"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "ബാക്കപ്പ് ഇംപോർട്ട് ചെയ്യുക"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "തയ്യാറെടുപ്പ് പരിശോധന"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "ബാക്കപ്പിന് ആവശ്യമായ ആഡ്-ഓണുകൾ:"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "എല്ലാം തയ്യാറല്ല. സ്വന്തം ഉത്തരവാദിത്തത്തിൽ ഇംപോർട്ട് ചെയ്യണോ?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "നിങ്ങളുടെ ക്രമീകരണങ്ങളും വിജറ്റുകളും തിരയൽ ചരിത്രവും മാറ്റിസ്ഥാപിക്കപ്പെടും."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "എന്തായാലും ഇംപോർട്ട് ചെയ്യുക"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "ആവശ്യമായവയെല്ലാം ഇൻസ്റ്റാൾ ചെയ്തിട്ടുണ്ട്."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "ഇംപോർട്ട് ചെയ്യുക"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "അജ്ഞാതമായ തീയതി"

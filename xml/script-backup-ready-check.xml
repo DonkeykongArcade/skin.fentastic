@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ready check before a backup is imported, opened by script.fentastic.helper -->
+<window>
+	<defaultcontrol always="true">10</defaultcontrol>
+	<include>Animation_DialogPopupOpenClose</include>
+	<controls>
+		<control type="group">
+			<centerleft>50%</centerleft>
+			<centertop>50%</centertop>
+			<width>1300</width>
+			<height>860</height>
+			<include content="DialogBackgroundCommons">
+				<param name="width" value="1300" />
+				<param name="height" value="860" />
+				<param name="header_label" value="$LOCALIZE[31756]" />
+				<param name="header_id" value="1" />
+				<param name="diffusetexture" value="masks/dialog-bg-large.png" />
+			</include>
+			<control type="textbox" id="5">
+				<left>50</left>
+				<top>110</top>
+				<width>1180</width>
+				<height>500</height>
+				<font>font14</font>
+				<textcolor>unfocused_text</textcolor>
+				<pagecontrol>60</pagecontrol>
+			</control>
+			<control type="scrollbar" id="60">
+				<left>1255</left>
+				<top>110</top>
+				<width>12</width>
+				<height>500</height>
+				<orientation>vertical</orientation>
+				<texturesliderbackground />
+				<texturesliderbar colordiffuse="button_focus2">colors/white.png</texturesliderbar>
+				<texturesliderbarfocus colordiffuse="button_focus">colors/white.png</texturesliderbarfocus>
+				<showonepage>false</showonepage>
+				<onleft>10</onleft>
+				<onright>10</onright>
+			</control>
+			<control type="textbox" id="6">
+				<left>50</left>
+				<top>630</top>
+				<width>1200</width>
+				<height>115</height>
+				<font>font14</font>
+				<align>center</align>
+				<textcolor>unfocused_text</textcolor>
+			</control>
+			<control type="grouplist" id="9000">
+				<orientation>horizontal</orientation>
+				<left>0</left>
+				<top>760</top>
+				<width>1300</width>
+				<align>center</align>
+				<itemgap>dialogbuttons_itemgap</itemgap>
+				<onup>60</onup>
+				<include content="DefaultDialogButton">
+					<param name="id" value="11" />
+					<param name="width" value="320" />
+					<param name="label" value="" />
+				</include>
+				<include content="DefaultDialogButton">
+					<param name="id" value="10" />
+					<param name="width" value="320" />
+					<param name="label" value="$LOCALIZE[222]" />
+				</include>
+			</control>
+		</control>
+	</controls>
+</window>

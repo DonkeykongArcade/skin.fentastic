@@ -1149,3 +1149,58 @@ msgstr "खोज परिणाम विजेट शैली"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "चुनें कि खोज पृष्ठ पर परिणाम विजेट कैसे दिखते हैं। स्टैक की गई श्रेणियाँ स्टैक ही रहती हैं।"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "बैकअप फ़ोल्डर"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "बैकअप निर्यात करें"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "बैकअप आयात करें"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "तैयारी जाँच"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "बैकअप द्वारा आवश्यक ऐड-ऑन दिनांक"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "सब कुछ तैयार नहीं है। क्या अपने जोखिम पर आयात करें?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "आपकी सेटिंग्स, विजेट और खोज इतिहास बदल दिए जाएँगे।"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "फिर भी आयात करें"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "आवश्यक सब कुछ इंस्टॉल है।"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "आयात करें"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "अज्ञात तिथि"

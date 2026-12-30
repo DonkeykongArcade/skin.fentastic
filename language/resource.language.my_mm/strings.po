@@ -1149,3 +1149,58 @@ msgstr "ရှာဖွေမှုရလဒ် ဝစ်ဂျက်ပုံ�
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "ရှာဖွေမှုစာမျက်နှာတွင် ရလဒ်ဝစ်ဂျက်များ မည်သို့ပေါ်မည်ကို ရွေးချယ်ပါ။ ထပ်ထားသော အမျိုးအစားများသည် ထပ်ထားသည့်အတိုင်း ဆက်ရှိနေမည်။"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "အရန်သိမ်းဖိုင်တွဲ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "အရန်သိမ်းထုတ်ယူရန်"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "အရန်သိမ်းတင်သွင်းရန်"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "အဆင်သင့်စစ်ဆေးခြင်း"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "အရန်သိမ်းမှုအတွက် လိုအပ်သော add-on များ"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "အားလုံး အဆင်သင့်မဖြစ်သေးပါ။ ကိုယ့်တာဝန်ဖြင့် တင်သွင်းမလား။"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "သင့်ဆက်တင်များ၊ ဝစ်ဂျက်များနှင့် ရှာဖွေမှုမှတ်တမ်းတို့ အစားထိုးခံရပါမည်။"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "ဘာပဲဖြစ်ဖြစ် တင်သွင်းမည်"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "လိုအပ်သမျှအားလုံး တပ်ဆင်ပြီးပါပြီ။"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "တင်သွင်းမည်"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "မသိရသောရက်စွဲ"

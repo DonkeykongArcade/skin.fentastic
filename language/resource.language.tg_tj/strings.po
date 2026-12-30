@@ -1149,3 +1149,58 @@ msgstr "Услуби виджетҳои натиҷаҳои ҷустуҷӯ"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "Интихоб кунед, ки виджетҳои натиҷаҳо дар саҳифаи ҷустуҷӯ чӣ гуна намоён шаванд. Гурӯҳҳои ҷойгиршуда ҷойгиршуда мемонанд."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "Ҷузвдони нусхаи эҳтиётӣ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "Содир кардани нусхаи эҳтиётӣ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "Ворид кардани нусхаи эҳтиётӣ"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "Санҷиши омодагӣ"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "Иловаҳои зарурӣ барои нусхаи эҳтиётӣ аз"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "Ҳама чиз омода нест. Бо масъулияти худ ворид кунед?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "Танзимот, виҷетҳо ва таърихи ҷустуҷӯи шумо иваз карда мешаванд."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "Дар ҳар сурат ворид кунед"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "Ҳама чизи зарурӣ насб шудааст."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "Ворид кардан"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "санаи номаълум"

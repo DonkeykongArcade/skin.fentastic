@@ -1149,3 +1149,58 @@ msgstr "శోధన ఫలితాల విడ్జెట్ శైలి"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "శోధన పేజీలో ఫలితాల విడ్జెట్‌లు ఎలా కనిపించాలో ఎంచుకోండి. పేర్చబడిన వర్గాలు పేర్చబడినట్లే ఉంటాయి."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "బ్యాకప్ ఫోల్డర్"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "బ్యాకప్ ఎగుమతి చేయండి"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "బ్యాకప్ దిగుమతి చేయండి"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "సిద్ధత తనిఖీ"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "బ్యాకప్‌కు అవసరమైన యాడ్-ఆన్‌లు తేదీ"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "అన్నీ సిద్ధంగా లేవు. మీ స్వంత రిస్క్‌పై దిగుమతి చేయాలా?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "మీ సెట్టింగ్‌లు, విడ్జెట్‌లు మరియు శోధన చరిత్ర భర్తీ చేయబడతాయి."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "ఏదేమైనా దిగుమతి చేయండి"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "అవసరమైనవన్నీ ఇన్‌స్టాల్ చేయబడ్డాయి."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "దిగుమతి చేయండి"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "తెలియని తేదీ"

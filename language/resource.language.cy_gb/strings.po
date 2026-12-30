@@ -1155,3 +1155,58 @@ msgstr "Arddull teclyn canlyniadau chwilio"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "Dewiswch sut mae teclynnau canlyniadau yn edrych ar y dudalen chwilio. Mae categorïau wedi'u pentyrru yn aros wedi'u pentyrru."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "Ffolder copi wrth gefn"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "Allforio copi wrth gefn"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "Mewnforio copi wrth gefn"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "Gwiriad parodrwydd"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "Ychwanegion sy'n angenrheidiol ar gyfer y copi wrth gefn o"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "Nid yw popeth yn barod. Mewnforio ar eich menter eich hun?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "Bydd eich gosodiadau, teclynnau a hanes chwilio yn cael eu disodli."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "Mewnforio beth bynnag"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "Mae popeth sydd ei angen wedi'i osod."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "Mewnforio"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "dyddiad anhysbys"

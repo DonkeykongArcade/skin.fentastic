@@ -1149,3 +1149,58 @@ msgstr "Որոնման արդյունքների վիջեթի ոճը"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "Ընտրեք, թե ինչպես են արդյունքների վիջեթները երևում որոնման էջում։ Կուտակված կատեգորիաները մնում են կուտակված։"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "Պահուստային պանակ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "Արտահանել պահուստային պատճենը"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "Ներմուծել պահուստային պատճենը"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "Պատրաստության ստուգում"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "Պահուստային պատճենի համար անհրաժեշտ հավելումներ՝"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "Ամեն ինչ պատրաստ չէ։ Ներմուծե՞լ ձեր սեփական ռիսկով։"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "Ձեր կարգավորումները, վիջեթները և որոնման պատմությունը կփոխարինվեն։"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "Ամեն դեպքում ներմուծել"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "Անհրաժեշտ ամեն ինչ տեղադրված է։"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "Ներմուծել"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "անհայտ ամսաթիվ"

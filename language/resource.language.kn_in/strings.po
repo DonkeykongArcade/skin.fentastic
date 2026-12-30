@@ -1149,3 +1149,58 @@ msgstr "ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳ ವಿಜೆಟ್ ಶ
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "ಹುಡುಕಾಟ ಪುಟದಲ್ಲಿ ಫಲಿತಾಂಶ ವಿಜೆಟ್‌ಗಳು ಹೇಗೆ ಕಾಣಿಸುತ್ತವೆ ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಜೋಡಿಸಲಾದ ವರ್ಗಗಳು ಜೋಡಿಸಲ್ಪಟ್ಟಂತೆಯೇ ಇರುತ್ತವೆ."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "ಬ್ಯಾಕಪ್ ಫೋಲ್ಡರ್"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "ಬ್ಯಾಕಪ್ ರಫ್ತು ಮಾಡಿ"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "ಬ್ಯಾಕಪ್ ಆಮದು ಮಾಡಿ"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "ಸಿದ್ಧತೆ ಪರಿಶೀಲನೆ"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "ಬ್ಯಾಕಪ್‌ಗೆ ಅಗತ್ಯವಿರುವ ಆಡ್-ಆನ್‌ಗಳು"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "ಎಲ್ಲವೂ ಸಿದ್ಧವಾಗಿಲ್ಲ. ನಿಮ್ಮ ಸ್ವಂತ ಅಪಾಯದಲ್ಲಿ ಆಮದು ಮಾಡುವುದೇ?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "ನಿಮ್ಮ ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ವಿಜೆಟ್‌ಗಳು ಮತ್ತು ಹುಡುಕಾಟ ಇತಿಹಾಸವನ್ನು ಬದಲಾಯಿಸಲಾಗುತ್ತದೆ."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "ಹೇಗಿದ್ದರೂ ಆಮದು ಮಾಡಿ"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "ಅಗತ್ಯವಿರುವ ಎಲ್ಲವೂ ಸ್ಥಾಪಿಸಲ್ಪಟ್ಟಿದೆ."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "ಆಮದು ಮಾಡಿ"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "ಅಜ್ಞಾತ ದಿನಾಂಕ"

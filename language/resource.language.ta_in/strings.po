@@ -1149,3 +1149,58 @@ msgstr "தேடல் முடிவுகள் விட்ஜெட் ப
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "தேடல் பக்கத்தில் முடிவு விட்ஜெட்கள் எவ்வாறு தோன்றும் என்பதைத் தேர்ந்தெடுக்கவும். அடுக்கப்பட்ட வகைகள் அடுக்கப்பட்டபடியே இருக்கும்."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "காப்பு கோப்புறை"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "காப்புநகலை ஏற்றுமதி செய்"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "காப்புநகலை இறக்குமதி செய்"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "தயார்நிலை சரிபார்ப்பு"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "காப்புநகலுக்கு தேவையான துணை நிரல்கள் தேதி"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "அனைத்தும் தயாராக இல்லை. உங்கள் சொந்த பொறுப்பில் இறக்குமதி செய்யவா?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "உங்கள் அமைப்புகள், விட்ஜெட்கள் மற்றும் தேடல் வரலாறு மாற்றப்படும்."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "இருப்பினும் இறக்குமதி செய்"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "தேவையான அனைத்தும் நிறுவப்பட்டுள்ளன."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "இறக்குமதி செய்"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "அறியப்படாத தேதி"

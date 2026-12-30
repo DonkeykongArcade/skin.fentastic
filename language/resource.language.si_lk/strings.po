@@ -1149,3 +1149,58 @@ msgstr "සෙවුම් ප්‍රතිඵල විජට් විලා
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "සෙවුම් පිටුවේ ප්‍රතිඵල විජට් දිස්වන ආකාරය තෝරන්න. ගොඩගැසූ කාණ්ඩ ගොඩගැසූ ලෙසම පවතී."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "උපස්ථ ෆෝල්ඩරය"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "උපස්ථය නිර්යාත කරන්න"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "උපස්ථය ආයාත කරන්න"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "සූදානම් පරීක්ෂාව"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "උපස්ථයට අවශ්‍ය ඇඩෝන දිනය"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "සියල්ල සූදානම් නැත. ඔබේම අවදානමින් ආයාත කරන්නද?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "ඔබේ සැකසීම්, විජට් සහ සෙවුම් ඉතිහාසය ප්‍රතිස්ථාපනය වනු ඇත."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "කෙසේ වෙතත් ආයාත කරන්න"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "අවශ්‍ය සියල්ල ස්ථාපනය කර ඇත."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "ආයාත කරන්න"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "නොදන්නා දිනයක්"

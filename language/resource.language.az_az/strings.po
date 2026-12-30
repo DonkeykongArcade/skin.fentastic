@@ -1149,3 +1149,58 @@ msgstr "Axtarış nəticələri vidcetinin üslubu"
 msgctxt "#31752"
 msgid "Choose how result widgets look on the search page. Stacked categories stay stacked."
 msgstr "Axtarış səhifəsində nəticə vidcetlərinin necə göründüyünü seçin. Yığılmış kateqoriyalar yığılmış qalır."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "Backup folder"
+msgstr "Ehtiyat nüsxə qovluğu"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Export backup"
+msgstr "Ehtiyat nüsxəni ixrac et"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31755"
+msgid "Import backup"
+msgstr "Ehtiyat nüsxəni idxal et"
+
+#: /xml/script-backup-ready-check.xml
+msgctxt "#31756"
+msgid "Ready check"
+msgstr "Hazırlıq yoxlaması"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31757"
+msgid "Add-ons needed by the backup from"
+msgstr "Bu tarixli ehtiyat nüsxə üçün lazım olan əlavələr:"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31758"
+msgid "Not everything is ready. Import at your own risk?"
+msgstr "Hər şey hazır deyil. Öz riskinizlə idxal edilsin?"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31759"
+msgid "Your settings, widgets and search history will be replaced."
+msgstr "Parametrləriniz, vidcetləriniz və axtarış tarixçəniz əvəz olunacaq."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31760"
+msgid "Import anyway"
+msgstr "Yenə də idxal et"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31761"
+msgid "Everything needed is installed."
+msgstr "Lazım olan hər şey quraşdırılıb."
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31762"
+msgid "Import"
+msgstr "İdxal et"
+
+#: /resources/lib/modules/backup.py
+msgctxt "#31763"
+msgid "an unknown date"
+msgstr "naməlum tarix"
