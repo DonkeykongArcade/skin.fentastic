@@ -241,6 +241,8 @@
 				<control type="radiobutton" id="706">
 					<label>$LOCALIZE[31160]</label>
 					<include>DefaultSettingButton</include>
+					<onclick condition="!Skin.HasSetting(show_mediaflags) + !Skin.HasSetting(Disable.ColorStudio) + !System.HasAddon(resource.images.studios.white)">InstallAddon(resource.images.studios.white)</onclick>
+					<onclick condition="!Skin.HasSetting(show_mediaflags) + Skin.HasSetting(Disable.ColorStudio) + !System.HasAddon(resource.images.studios.coloured)">InstallAddon(resource.images.studios.coloured)</onclick>
 					<onclick>Skin.ToggleSetting(show_mediaflags)</onclick>
 					<selected>Skin.HasSetting(show_mediaflags)</selected>
 				</control>
