@@ -703,8 +703,14 @@
 
 	<!-- MY VARIABLES -->
 
+	<variable name="MenuSelectedColorVar">
+		<value condition="String.IsEqual(Skin.CurrentTheme,Halloween)">accent_color</value>
+		<value>darkgrey</value>
+	</variable>
+
 	<variable name="CustomBackgroundImage">
 		<value condition="!String.IsEmpty(Skin.String(CustomBackground))">$INFO[Skin.String(CustomBackground)]</value>
+		<value condition="String.IsEqual(Skin.CurrentTheme,Halloween)">special://skin/extras/themes/halloween/background.jpg</value>
 		<value>special://skin/extras/backgrounds/redblur.jpg</value>
 	</variable>
 

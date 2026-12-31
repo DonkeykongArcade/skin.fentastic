@@ -2,11 +2,14 @@
 <includes>
   <include name="Changelog">
     <label>[B][COLOR accent_color]Version $INFO[System.AddonVersion(skin.fentastic)][/COLOR][/B]
-        -General repo cleanup
-        -Added new fonts
-        -Added skin backup functionality
+        -Added Halloween theme (Settings » Interface » Skin » Theme)
 
-[B][COLOR accent_color]Version 1.0.36[/COLOR][/B]
+[B][COLOR accent_color]Version 1.0.38[/COLOR][/B]
+-General repo cleanup
+-Added new fonts
+-Added skin backup functionality
+
+[B][COLOR accent_color]Version 1.0.37[/COLOR][/B]
 -Improved stability and performance
 -Added Gratis Red search support
 -Added People and Trakt List search for TMDB Helper, RedLight

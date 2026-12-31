@@ -1559,6 +1559,93 @@
 		<animation effect="fade" time="1300">VisibleChange</animation>
 	</include>
 	
+	<!-- Halloween theme (Settings > Interface > Skin > Theme) -->
+	<include name="HalloweenDecorations">
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Halloween) + !Player.HasVideo</visible>
+			<control type="image">
+				<left>1580</left>
+				<top>0</top>
+				<width>340</width>
+				<height>340</height>
+				<texture background="true">special://skin/extras/themes/halloween/web_right.png</texture>
+			</control>
+			<control type="image">
+				<left>560</left>
+				<top>0</top>
+				<width>420</width>
+				<height>120</height>
+				<texture background="true">special://skin/extras/themes/halloween/bats.png</texture>
+			</control>
+			<control type="image">
+				<left>1500</left>
+				<top>8</top>
+				<width>78</width>
+				<height>84</height>
+				<texture background="true">special://skin/extras/themes/halloween/ghost.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="slide" start="0,0" end="0,14" time="2600" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1360</left>
+				<top>30</top>
+				<width>80</width>
+				<height>40</height>
+				<texture background="true">special://skin/extras/themes/halloween/bat.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="slide" start="-40,0" end="40,18" time="4200" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+		</control>
+	</include>
+	<include name="HalloweenSideMenuDecorations">
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Halloween) + !Player.HasVideo</visible>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>260</width>
+				<height>260</height>
+				<texture background="true">special://skin/extras/themes/halloween/web_left.png</texture>
+			</control>
+			<control type="image">
+				<left>40</left>
+				<top>915</top>
+				<width>240</width>
+				<height>136</height>
+				<texture background="true">special://skin/extras/themes/halloween/pumpkins.png</texture>
+				<!-- hidden when a long main menu would run into them -->
+				<visible>Integer.IsLess(Container(9000).NumItems,8)</visible>
+			</control>
+		</control>
+	</include>
+	<include name="HalloweenFocusWeb">
+		<param name="left">0</param>
+		<param name="top">0</param>
+		<definition>
+			<control type="group">
+				<left>$PARAM[left]</left>
+				<top>$PARAM[top]</top>
+				<width>$PARAM[width]</width>
+				<height>$PARAM[height]</height>
+				<visible>String.IsEqual(Skin.CurrentTheme,Halloween) + Control.HasFocus($PARAM[list_id])</visible>
+				<control type="image">
+					<texture border="128,104,70,52">special://skin/extras/themes/halloween/focus_web.png</texture>
+				</control>
+				<control type="image">
+					<right>26</right>
+					<top>13</top>
+					<width>44</width>
+					<height>78</height>
+					<texture>special://skin/extras/themes/halloween/focus_spider.png</texture>
+					<animation type="Conditional" condition="true" reversible="false">
+						<effect type="slide" start="0,-8" end="0,6" time="1800" tween="sine" easing="inout" pulse="true"/>
+					</animation>
+				</control>
+			</control>
+		</definition>
+	</include>
 	<include name="RainDropAnimationBackground">
 		<control type="group">
 			<visible>Skin.HasSetting(HideRainDrops) + ![Player.HasVideo + Player.HasAudio] + Skin.HasSetting(no_fanart)</visible>

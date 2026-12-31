@@ -757,6 +757,7 @@
 					</include>
 				</control>
 			</control>
+			<include>HalloweenDecorations</include>
 			<include content="TopBar">
 				<param name="breadcrumbs_label" value="" />
 			</include>
@@ -769,6 +770,7 @@
 				<include content="ContentPanel">
 					<param name="width" value="900" />
 				</include>
+				<include>HalloweenSideMenuDecorations</include>
 				<control type="group">
 					<animation effect="slide" time="300" start="-492,0" end="0,0" tween="sine" easing="inout">VisibleChange</animation>
 					<visible allowhiddenfocus="true">![String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,season) | String.IsEqual(ListItem.DBtype,episode)]</visible>
@@ -800,7 +802,7 @@
 								<width>315</width>
 								<aligny>center</aligny>
 								<font>font45</font>
-								<textcolor>darkgrey</textcolor>
+								<textcolor>$VAR[MenuSelectedColorVar]</textcolor>
 								<label>$INFO[ListItem.Label]</label>
 								<shadowcolor>text_shadow</shadowcolor>
 								<visible>ControlGroup(700).HasFocus + !Control.HasFocus(809) + !Window.IsActive(1122) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml)</visible>
@@ -814,7 +816,7 @@
 								<aligny>center</aligny>
 								<font>font52_title</font>
 								<label>$INFO[ListItem.Label]</label>
-								<textcolor>darkgrey</textcolor>
+								<textcolor>$VAR[MenuSelectedColorVar]</textcolor>
 								<shadowcolor>text_shadow</shadowcolor>
 								<visible>!ControlGroup(700).HasFocus + !Control.HasFocus(809) + !Window.IsActive(1122) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml)</visible>
 							</control>
@@ -826,7 +828,7 @@
 								<width>315</width>
 								<aligny>center</aligny>
 								<font>font45</font>
-								<textcolor>darkgrey</textcolor>
+								<textcolor>$VAR[MenuSelectedColorVar]</textcolor>
 								<label>$INFO[ListItem.Label]</label>
 								<shadowcolor>text_shadow</shadowcolor>
 								<visible>Control.HasFocus(809) + !Window.IsActive(1122) + !Window.IsActive(shutdownmenu) + !Window.IsActive(DialogSelect.xml)</visible>
@@ -838,7 +840,7 @@
 								<width>315</width>
 								<aligny>center</aligny>
 								<font>font45</font>
-								<textcolor>darkgrey</textcolor>
+								<textcolor>$VAR[MenuSelectedColorVar]</textcolor>
 								<label>$INFO[ListItem.Label]</label>
 								<shadowcolor>text_shadow</shadowcolor>
 								<visible>Window.IsActive(1122) | Window.IsActive(shutdownmenu) | Window.IsActive(DialogSelect.xml)</visible>

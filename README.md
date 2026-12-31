@@ -8,10 +8,14 @@
 
 CRT 4:3 support for all viewtypes, including WideWall and WideInfoWall. This will allow you to use the skin on a low resolution 4:3 display without any stretching or distortion.
 
+**Version 1.0.39**
+
+Added Halloween theme (Settings » Interface » Skin » Theme)<br>
+
 **Version 1.0.38**
 
 General repo cleanup<br>
-Added new fonts<br>
+Added new fonts (Settings » Interface » Skin » Font)<br>
 Added skin backup functionality<br>
 
 **Version 1.0.37**
@@ -72,7 +76,7 @@ Fixed Anime and TV Show search string
 
 Enhanced UI for PVR Guide and Channel selection with tvg-logos<br>
 Added Anime search results and settings entry<br>
-Added more color variety to chose from<br>
+Added more color variety (Settings » Interface » Skin » Color)<br>
 
 
 ## Download and installation
