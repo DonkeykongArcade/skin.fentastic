@@ -758,6 +758,7 @@
 				</control>
 			</control>
 			<include>HalloweenDecorations</include>
+			<include>HalloweenCritters</include>
 			<include content="TopBar">
 				<param name="breadcrumbs_label" value="" />
 			</include>

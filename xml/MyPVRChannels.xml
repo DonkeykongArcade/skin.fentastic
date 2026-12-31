@@ -6,6 +6,8 @@
 	<menucontrol>9000</menucontrol>
 	<controls>
 		<include>DefaultBackground</include>
+		<include>HalloweenDecorations</include>
+		<include>HalloweenPVRCorner</include>
 		<control type="group">
 			<animation effect="fade" start="100" end="0" time="200" tween="sine" condition="$EXP[infodialog_active]">Conditional</animation>
 			<control type="group">
@@ -209,5 +211,6 @@
 			<font></font>
 			<include>HiddenObject</include>
 		</control>
+		<include>HalloweenCritters</include>
 	</controls>
 </window>

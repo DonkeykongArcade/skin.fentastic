@@ -1996,6 +1996,7 @@
 							<height>32</height>
 							<texture colordiffuse="skyblue">$VAR[WallWatchedIconVar]</texture>
 						</control>
+						<include content="HalloweenFocusWeb"><param name="left" value="0"/><param name="top" value="0"/><param name="width" value="279"/><param name="height" value="297"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[item_limit]">$PARAM[content_path]</content>
@@ -2120,6 +2121,7 @@
 							<font>font12</font>
 							<width>230</width>
 						</control>
+						<include content="HalloweenFocusWeb"><param name="left" value="0"/><param name="top" value="20"/><param name="width" value="254"/><param name="height" value="280"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<include>$PARAM[content_include]</include>
