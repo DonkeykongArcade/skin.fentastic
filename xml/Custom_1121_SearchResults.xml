@@ -29,8 +29,8 @@
 			<imagepath background="true" colordiffuse="bg_overlay">$VAR[HomeFanartVar]</imagepath>
 			<visible>!String.IsEmpty(Skin.String(SearchInput)) + String.IsEmpty(Window(Home).Property(fentastic.search_loading)) + !Player.HasMedia</visible>
 		</control>
-		<include>HalloweenDecorations</include>
-		<include>HalloweenPVRCorner</include>
+		<include>SeasonDecorations</include>
+		<include>SeasonPVRCorner</include>
 		<control type="group">
 			<animation effect="fade" start="100" end="0" time="200" tween="sine" condition="$EXP[infodialog_active]">Conditional</animation>
 			<!-- WIDGETS GROUP -->
@@ -422,6 +422,6 @@
 				</control>
 			</control>
 		</control>
-		<include>HalloweenCritters</include>
+		<include>SeasonCritters</include>
 	</controls>
 </window>

@@ -7,8 +7,8 @@
 	<onload>RunScript(script.fentastic.helper,mode=watch_epg_group_changes)</onload>
 	<controls>
 		<include>DefaultBackground</include>
-		<include>HalloweenDecorations</include>
-		<include>HalloweenPVRCorner</include>
+		<include>SeasonDecorations</include>
+		<include>SeasonPVRCorner</include>
 		<control type="group">
 			<animation effect="fade" start="100" end="0" time="200" tween="sine" condition="$EXP[infodialog_active]">Conditional</animation>
 			<control type="group">
@@ -282,6 +282,6 @@
 			<font></font>
 			<include>HiddenObject</include>
 		</control>
-		<include>HalloweenCritters</include>
+		<include>SeasonCritters</include>
 	</controls>
 </window>

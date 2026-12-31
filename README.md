@@ -11,6 +11,7 @@ CRT 4:3 support for all viewtypes, including WideWall and WideInfoWall. This wil
 **Version 1.0.39**
 
 Added Halloween theme (Settings » Interface » Skin » Theme)<br>
+Added Christmas theme<br>
 
 **Version 1.0.38**
 

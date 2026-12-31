@@ -1559,8 +1559,8 @@
 		<animation effect="fade" time="1300">VisibleChange</animation>
 	</include>
 	
-	<!-- Halloween theme (Settings > Interface > Skin > Theme) -->
-	<include name="HalloweenDecorations">
+	<!-- Seasonal themes (Settings > Interface > Skin > Theme) -->
+	<include name="SeasonDecorations">
 		<control type="group">
 			<visible>String.IsEqual(Skin.CurrentTheme,Halloween) + !Player.HasVideo</visible>
 			<control type="image">
@@ -1598,8 +1598,53 @@
 				</animation>
 			</control>
 		</control>
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Christmas) + !Player.HasVideo</visible>
+			<control type="image">
+				<left>0</left>
+				<top>-1080</top>
+				<width>1920</width>
+				<height>2160</height>
+				<texture>special://skin/extras/themes/christmas/snowfall.png</texture>
+				<animation effect="slide" start="0,0" end="0,1080" time="26000" loop="true" condition="true">Conditional</animation>
+			</control>
+			<control type="image">
+				<left>540</left>
+				<top>0</top>
+				<width>520</width>
+				<height>130</height>
+				<texture background="true">special://skin/extras/themes/christmas/sky.png</texture>
+			</control>
+			<control type="multiimage">
+				<left>560</left>
+				<top>0</top>
+				<width>960</width>
+				<height>50</height>
+				<imagepath>special://skin/extras/themes/christmas/lights/</imagepath>
+				<timeperimage>700</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+			</control>
+			<control type="image">
+				<left>1650</left>
+				<top>-18</top>
+				<width>270</width>
+				<height>270</height>
+				<texture background="true">special://skin/extras/themes/christmas/corner_right.png</texture>
+			</control>
+			<control type="multiimage">
+				<left>1385</left>
+				<top>12</top>
+				<width>81</width>
+				<height>90</height>
+				<imagepath>special://skin/extras/themes/christmas/deer/</imagepath>
+				<timeperimage>220</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+			</control>
+		</control>
 	</include>
-	<include name="HalloweenSideMenuDecorations">
+	<include name="SeasonSideMenuDecorations">
 		<control type="group">
 			<visible>String.IsEqual(Skin.CurrentTheme,Halloween) + !Player.HasVideo</visible>
 			<control type="image">
@@ -1619,8 +1664,26 @@
 				<visible>Integer.IsLess(Container(9000).NumItems,8)</visible>
 			</control>
 		</control>
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Christmas) + !Player.HasVideo</visible>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>250</width>
+				<height>250</height>
+				<texture background="true">special://skin/extras/themes/christmas/corner_left.png</texture>
+			</control>
+			<control type="image">
+				<left>20</left>
+				<top>888</top>
+				<width>255</width>
+				<height>170</height>
+				<texture>special://skin/extras/themes/christmas/scene.png</texture>
+				<visible>Integer.IsLess(Container(9000).NumItems,8)</visible>
+			</control>
+		</control>
 	</include>
-	<include name="HalloweenFocusWeb">
+	<include name="SeasonFocus">
 		<param name="left">0</param>
 		<param name="top">0</param>
 		<definition>
@@ -1647,9 +1710,38 @@
 					</animation>
 				</control>
 			</control>
+			<control type="group">
+				<left>$PARAM[left]</left>
+				<top>$PARAM[top]</top>
+				<width>$PARAM[width]</width>
+				<height>$PARAM[height]</height>
+				<visible>String.IsEqual(Skin.CurrentTheme,Christmas) + Control.HasFocus($PARAM[list_id])</visible>
+				<control type="multiimage">
+					<imagepath>special://skin/extras/themes/christmas/focus_snow/</imagepath>
+					<timeperimage>110</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+					<left>18</left>
+					<right>18</right>
+					<top>18</top>
+					<bottom>18</bottom>
+					<aspectratio>scale</aspectratio>
+				</control>
+				<control type="image">
+					<texture border="128,104,70,52">special://skin/extras/themes/christmas/focus_frost.png</texture>
+				</control>
+				<control type="image">
+					<right>26</right>
+					<top>13</top>
+					<width>44</width>
+					<height>78</height>
+					<texture>special://skin/extras/themes/christmas/focus_bauble.png</texture>
+					<animation effect="rotate" center="auto" start="-7" end="7" time="1600" tween="sine" easing="inout" pulse="true" condition="true">Conditional</animation>
+				</control>
+			</control>
 		</definition>
 	</include>
-	<include name="HalloweenCritters">
+	<include name="SeasonCritters">
 		<control type="group">
 			<visible>String.IsEqual(Skin.CurrentTheme,Halloween) + !Player.HasVideo</visible>
 			<control type="multiimage">
@@ -1855,8 +1947,167 @@
 				</animation>
 			</control>
 		</control>
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Christmas) + !Player.HasVideo</visible>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>60</top>
+				<width>460</width>
+				<height>130</height>
+				<imagepath>special://skin/extras/themes/christmas/sleigh_right/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right1)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="-2400,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,90" delay="0" time="2000" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-90" delay="2000" time="2500" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,60" delay="4500" time="1800" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>190</top>
+				<width>460</width>
+				<height>130</height>
+				<imagepath>special://skin/extras/themes/christmas/sleigh_right/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right2)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="-2400,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,-130" delay="0" time="2200" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,100" delay="2200" time="2000" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-80" delay="4200" time="2100" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>100</top>
+				<width>460</width>
+				<height>130</height>
+				<imagepath>special://skin/extras/themes/christmas/sleigh_right/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right3)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="-2400,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,-50" delay="0" time="1500" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="-90,110" delay="1500" time="1500" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="90,-110" delay="3000" time="1500" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,80" delay="4500" time="1800" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>40</top>
+				<width>460</width>
+				<height>130</height>
+				<imagepath>special://skin/extras/themes/christmas/sleigh_right/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right4)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="-2400,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,170" delay="0" time="3000" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-120" delay="3000" time="3300" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1930</left>
+				<top>1012</top>
+				<width>56</width>
+				<height>56</height>
+				<texture>special://skin/extras/themes/christmas/snowball.png</texture>
+				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),right)</visible>
+				<animation effect="slide" start="-2000,0" end="0,0" time="5500">Visible</animation>
+				<animation effect="rotate" center="auto" start="0" end="360" time="900" loop="true" condition="true">Conditional</animation>
+			</control>
+			<control type="multiimage">
+				<left>-480</left>
+				<top>60</top>
+				<width>460</width>
+				<height>130</height>
+				<imagepath>special://skin/extras/themes/christmas/sleigh_left/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left1)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="2400,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,90" delay="0" time="2000" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-90" delay="2000" time="2500" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,60" delay="4500" time="1800" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>-480</left>
+				<top>190</top>
+				<width>460</width>
+				<height>130</height>
+				<imagepath>special://skin/extras/themes/christmas/sleigh_left/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left2)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="2400,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,-130" delay="0" time="2200" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,100" delay="2200" time="2000" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-80" delay="4200" time="2100" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>-480</left>
+				<top>100</top>
+				<width>460</width>
+				<height>130</height>
+				<imagepath>special://skin/extras/themes/christmas/sleigh_left/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left3)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="2400,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,-50" delay="0" time="1500" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="90,110" delay="1500" time="1500" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="-90,-110" delay="3000" time="1500" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,80" delay="4500" time="1800" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>-480</left>
+				<top>40</top>
+				<width>460</width>
+				<height>130</height>
+				<imagepath>special://skin/extras/themes/christmas/sleigh_left/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left4)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="2400,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,170" delay="0" time="3000" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-120" delay="3000" time="3300" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>-70</left>
+				<top>1012</top>
+				<width>56</width>
+				<height>56</height>
+				<texture>special://skin/extras/themes/christmas/snowball.png</texture>
+				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),left)</visible>
+				<animation effect="slide" start="2000,0" end="0,0" time="5500">Visible</animation>
+				<animation effect="rotate" center="auto" start="0" end="-360" time="900" loop="true" condition="true">Conditional</animation>
+			</control>
+		</control>
 	</include>
-	<include name="HalloweenPVRCorner">
+	<include name="SeasonPVRCorner">
 		<control type="group">
 			<visible>String.IsEqual(Skin.CurrentTheme,Halloween) + !Player.HasVideo</visible>
 			<control type="image">
@@ -1872,6 +2123,23 @@
 				<width>240</width>
 				<height>136</height>
 				<texture>special://skin/extras/themes/halloween/pumpkins.png</texture>
+			</control>
+		</control>
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Christmas) + !Player.HasVideo</visible>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>250</width>
+				<height>250</height>
+				<texture background="true">special://skin/extras/themes/christmas/corner_left.png</texture>
+			</control>
+			<control type="image">
+				<left>20</left>
+				<top>860</top>
+				<width>255</width>
+				<height>170</height>
+				<texture background="true">special://skin/extras/themes/christmas/scene.png</texture>
 			</control>
 		</control>
 	</include>

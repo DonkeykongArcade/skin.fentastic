@@ -757,8 +757,8 @@
 					</include>
 				</control>
 			</control>
-			<include>HalloweenDecorations</include>
-			<include>HalloweenCritters</include>
+			<include>SeasonDecorations</include>
+			<include>SeasonCritters</include>
 			<include content="TopBar">
 				<param name="breadcrumbs_label" value="" />
 			</include>
@@ -771,7 +771,7 @@
 				<include content="ContentPanel">
 					<param name="width" value="900" />
 				</include>
-				<include>HalloweenSideMenuDecorations</include>
+				<include>SeasonSideMenuDecorations</include>
 				<control type="group">
 					<animation effect="slide" time="300" start="-492,0" end="0,0" tween="sine" easing="inout">VisibleChange</animation>
 					<visible allowhiddenfocus="true">![String.IsEqual(ListItem.DBtype,movie) | String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,season) | String.IsEqual(ListItem.DBtype,episode)]</visible>
