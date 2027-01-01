@@ -4,6 +4,7 @@
     <label>[B][COLOR accent_color]Version $INFO[System.AddonVersion(skin.fentastic)][/COLOR][/B]
         -Added Halloween theme (Settings » Interface » Skin » Theme)
         -Added Christmas theme
+        -Added Summer theme
 
 [B][COLOR accent_color]Version 1.0.38[/COLOR][/B]
 -General repo cleanup
