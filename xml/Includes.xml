@@ -1684,6 +1684,34 @@
 				<texture>special://skin/extras/themes/summer/sun_disc.png</texture>
 			</control>
 		</control>
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Cats) + !Player.HasVideo</visible>
+			<control type="image">
+				<left>0</left>
+				<top>-1080</top>
+				<width>1920</width>
+				<height>2160</height>
+				<texture>special://skin/extras/themes/cats/drift.png</texture>
+				<animation effect="slide" start="0,0" end="0,1080" time="45000" loop="true" condition="true">Conditional</animation>
+			</control>
+			<control type="image">
+				<left>1560</left>
+				<top>0</top>
+				<width>360</width>
+				<height>300</height>
+				<texture>special://skin/extras/themes/cats/moon.png</texture>
+			</control>
+			<control type="multiimage">
+				<left>1802</left>
+				<top>72</top>
+				<width>110</width>
+				<height>130</height>
+				<imagepath>special://skin/extras/themes/cats/moon_cat/</imagepath>
+				<timeperimage>220</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+			</control>
+		</control>
 	</include>
 	<include name="SeasonSideMenuDecorations">
 		<control type="group">
@@ -1754,6 +1782,27 @@
 				<height>216</height>
 				<imagepath>special://skin/extras/themes/summer/scene/</imagepath>
 				<timeperimage>180</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>Integer.IsLess(Container(9000).NumItems,7)</visible>
+			</control>
+		</control>
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Cats) + !Player.HasVideo</visible>
+			<control type="image">
+				<left>0</left>
+				<top>-2</top>
+				<width>460</width>
+				<height>200</height>
+				<texture>special://skin/extras/themes/cats/corner_left.png</texture>
+			</control>
+			<control type="multiimage">
+				<left>12</left>
+				<top>850</top>
+				<width>342</width>
+				<height>216</height>
+				<imagepath>special://skin/extras/themes/cats/scene/</imagepath>
+				<timeperimage>220</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 				<visible>Integer.IsLess(Container(9000).NumItems,7)</visible>
@@ -1853,6 +1902,46 @@
 					<animation effect="slide" start="0,0" end="75,0" time="4200" tween="sine" easing="inout" pulse="true" condition="true">Conditional</animation>
 				</control>
 			</control>
+			<control type="group">
+				<left>$PARAM[left]</left>
+				<top>$PARAM[top]</top>
+				<width>$PARAM[width]</width>
+				<height>$PARAM[height]</height>
+				<visible>String.IsEqual(Skin.CurrentTheme,Cats) + Control.HasFocus($PARAM[list_id])</visible>
+				<control type="image">
+					<texture border="128,104,70,52">special://skin/extras/themes/cats/focus_frame.png</texture>
+				</control>
+				<control type="multiimage">
+					<left>2</left>
+					<top>0</top>
+					<width>80</width>
+					<height>100</height>
+					<imagepath>special://skin/extras/themes/cats/focus_yarn/</imagepath>
+					<timeperimage>170</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+				</control>
+				<control type="multiimage">
+					<imagepath>special://skin/extras/themes/cats/peek/</imagepath>
+					<timeperimage>180</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+					<left>24</left>
+					<bottom>12</bottom>
+					<width>76</width>
+					<height>56</height>
+				</control>
+				<control type="multiimage">
+					<right>8</right>
+					<bottom>8</bottom>
+					<width>120</width>
+					<height>112</height>
+					<imagepath>special://skin/extras/themes/cats/scratch/</imagepath>
+					<timeperimage>130</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+				</control>
+			</control>
 		</definition>
 	</include>
 	<include name="SeasonCritters">
@@ -1885,15 +1974,15 @@
 			<control type="multiimage">
 				<left>1940</left>
 				<top>70</top>
-				<width>110</width>
-				<height>64</height>
-				<imagepath>special://skin/extras/themes/halloween/bat_fly/</imagepath>
-				<timeperimage>90</timeperimage>
+				<width>230</width>
+				<height>150</height>
+				<imagepath>special://skin/extras/themes/halloween/witch_right/</imagepath>
+				<timeperimage>120</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right1)</visible>
 				<animation type="Visible">
-					<effect type="slide" start="-2060,0" end="0,0" time="6000"/>
+					<effect type="slide" start="-2180,0" end="0,0" time="6000"/>
 					<effect type="slide" start="0,0" end="0,190" delay="0" time="1100" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="-60,-150" delay="1100" time="900" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="0,80" delay="2000" time="700" tween="sine" easing="inout"/>
@@ -1901,21 +1990,21 @@
 					<effect type="slide" start="0,0" end="-60,110" delay="4200" time="1800" tween="sine" easing="inout"/>
 				</animation>
 				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="slide" start="0,-12" end="0,14" time="370" tween="sine" easing="inout" pulse="true"/>
+					<effect type="slide" start="0,-8" end="0,10" time="900" tween="sine" easing="inout" pulse="true"/>
 				</animation>
 			</control>
 			<control type="multiimage">
-				<left>-130</left>
+				<left>-240</left>
 				<top>70</top>
-				<width>110</width>
-				<height>64</height>
-				<imagepath>special://skin/extras/themes/halloween/bat_fly/</imagepath>
-				<timeperimage>90</timeperimage>
+				<width>230</width>
+				<height>150</height>
+				<imagepath>special://skin/extras/themes/halloween/witch_left/</imagepath>
+				<timeperimage>120</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left1)</visible>
 				<animation type="Visible">
-					<effect type="slide" start="2060,0" end="0,0" time="6000"/>
+					<effect type="slide" start="2180,0" end="0,0" time="6000"/>
 					<effect type="slide" start="0,0" end="0,190" delay="0" time="1100" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="60,-150" delay="1100" time="900" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="0,80" delay="2000" time="700" tween="sine" easing="inout"/>
@@ -1923,21 +2012,21 @@
 					<effect type="slide" start="0,0" end="60,110" delay="4200" time="1800" tween="sine" easing="inout"/>
 				</animation>
 				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="slide" start="0,-12" end="0,14" time="370" tween="sine" easing="inout" pulse="true"/>
+					<effect type="slide" start="0,-8" end="0,10" time="900" tween="sine" easing="inout" pulse="true"/>
 				</animation>
 			</control>
 			<control type="multiimage">
 				<left>1940</left>
 				<top>250</top>
-				<width>110</width>
-				<height>64</height>
-				<imagepath>special://skin/extras/themes/halloween/bat_fly/</imagepath>
-				<timeperimage>90</timeperimage>
+				<width>230</width>
+				<height>150</height>
+				<imagepath>special://skin/extras/themes/halloween/witch_right/</imagepath>
+				<timeperimage>120</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right2)</visible>
 				<animation type="Visible">
-					<effect type="slide" start="-2060,0" end="0,0" time="6000"/>
+					<effect type="slide" start="-2180,0" end="0,0" time="6000"/>
 					<effect type="slide" start="0,0" end="0,-190" delay="0" time="900" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="90,110" delay="900" time="1300" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="-220,-60" delay="2200" time="900" tween="sine" easing="inout"/>
@@ -1945,21 +2034,21 @@
 					<effect type="slide" start="0,0" end="-100,-200" delay="4200" time="1800" tween="sine" easing="inout"/>
 				</animation>
 				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="slide" start="0,-12" end="0,14" time="370" tween="sine" easing="inout" pulse="true"/>
+					<effect type="slide" start="0,-8" end="0,10" time="900" tween="sine" easing="inout" pulse="true"/>
 				</animation>
 			</control>
 			<control type="multiimage">
-				<left>-130</left>
+				<left>-240</left>
 				<top>250</top>
-				<width>110</width>
-				<height>64</height>
-				<imagepath>special://skin/extras/themes/halloween/bat_fly/</imagepath>
-				<timeperimage>90</timeperimage>
+				<width>230</width>
+				<height>150</height>
+				<imagepath>special://skin/extras/themes/halloween/witch_left/</imagepath>
+				<timeperimage>120</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left2)</visible>
 				<animation type="Visible">
-					<effect type="slide" start="2060,0" end="0,0" time="6000"/>
+					<effect type="slide" start="2180,0" end="0,0" time="6000"/>
 					<effect type="slide" start="0,0" end="0,-190" delay="0" time="900" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="-90,110" delay="900" time="1300" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="220,-60" delay="2200" time="900" tween="sine" easing="inout"/>
@@ -1967,21 +2056,21 @@
 					<effect type="slide" start="0,0" end="100,-200" delay="4200" time="1800" tween="sine" easing="inout"/>
 				</animation>
 				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="slide" start="0,-12" end="0,14" time="370" tween="sine" easing="inout" pulse="true"/>
+					<effect type="slide" start="0,-8" end="0,10" time="900" tween="sine" easing="inout" pulse="true"/>
 				</animation>
 			</control>
 			<control type="multiimage">
 				<left>1940</left>
 				<top>120</top>
-				<width>110</width>
-				<height>64</height>
-				<imagepath>special://skin/extras/themes/halloween/bat_fly/</imagepath>
-				<timeperimage>90</timeperimage>
+				<width>230</width>
+				<height>150</height>
+				<imagepath>special://skin/extras/themes/halloween/witch_right/</imagepath>
+				<timeperimage>120</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right3)</visible>
 				<animation type="Visible">
-					<effect type="slide" start="-2060,0" end="0,0" time="6000"/>
+					<effect type="slide" start="-2180,0" end="0,0" time="6000"/>
 					<effect type="slide" start="0,0" end="-120,30" delay="0" time="1700" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="60,220" delay="1700" time="600" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="60,-240" delay="2300" time="800" tween="sine" easing="inout"/>
@@ -1989,21 +2078,21 @@
 					<effect type="slide" start="0,0" end="80,-60" delay="4500" time="1500" tween="sine" easing="inout"/>
 				</animation>
 				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="slide" start="0,-12" end="0,14" time="370" tween="sine" easing="inout" pulse="true"/>
+					<effect type="slide" start="0,-8" end="0,10" time="900" tween="sine" easing="inout" pulse="true"/>
 				</animation>
 			</control>
 			<control type="multiimage">
-				<left>-130</left>
+				<left>-240</left>
 				<top>120</top>
-				<width>110</width>
-				<height>64</height>
-				<imagepath>special://skin/extras/themes/halloween/bat_fly/</imagepath>
-				<timeperimage>90</timeperimage>
+				<width>230</width>
+				<height>150</height>
+				<imagepath>special://skin/extras/themes/halloween/witch_left/</imagepath>
+				<timeperimage>120</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left3)</visible>
 				<animation type="Visible">
-					<effect type="slide" start="2060,0" end="0,0" time="6000"/>
+					<effect type="slide" start="2180,0" end="0,0" time="6000"/>
 					<effect type="slide" start="0,0" end="120,30" delay="0" time="1700" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="-60,220" delay="1700" time="600" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="-60,-240" delay="2300" time="800" tween="sine" easing="inout"/>
@@ -2011,21 +2100,21 @@
 					<effect type="slide" start="0,0" end="-80,-60" delay="4500" time="1500" tween="sine" easing="inout"/>
 				</animation>
 				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="slide" start="0,-12" end="0,14" time="370" tween="sine" easing="inout" pulse="true"/>
+					<effect type="slide" start="0,-8" end="0,10" time="900" tween="sine" easing="inout" pulse="true"/>
 				</animation>
 			</control>
 			<control type="multiimage">
 				<left>1940</left>
 				<top>180</top>
-				<width>110</width>
-				<height>64</height>
-				<imagepath>special://skin/extras/themes/halloween/bat_fly/</imagepath>
-				<timeperimage>90</timeperimage>
+				<width>230</width>
+				<height>150</height>
+				<imagepath>special://skin/extras/themes/halloween/witch_right/</imagepath>
+				<timeperimage>120</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right4)</visible>
 				<animation type="Visible">
-					<effect type="slide" start="-2060,0" end="0,0" time="6000"/>
+					<effect type="slide" start="-2180,0" end="0,0" time="6000"/>
 					<effect type="slide" start="0,0" end="0,-100" delay="0" time="700" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="0,120" delay="700" time="700" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="0,-130" delay="1400" time="700" tween="sine" easing="inout"/>
@@ -2034,21 +2123,21 @@
 					<effect type="slide" start="0,0" end="50,-140" delay="4600" time="1400" tween="sine" easing="inout"/>
 				</animation>
 				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="slide" start="0,-12" end="0,14" time="370" tween="sine" easing="inout" pulse="true"/>
+					<effect type="slide" start="0,-8" end="0,10" time="900" tween="sine" easing="inout" pulse="true"/>
 				</animation>
 			</control>
 			<control type="multiimage">
-				<left>-130</left>
+				<left>-240</left>
 				<top>180</top>
-				<width>110</width>
-				<height>64</height>
-				<imagepath>special://skin/extras/themes/halloween/bat_fly/</imagepath>
-				<timeperimage>90</timeperimage>
+				<width>230</width>
+				<height>150</height>
+				<imagepath>special://skin/extras/themes/halloween/witch_left/</imagepath>
+				<timeperimage>120</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left4)</visible>
 				<animation type="Visible">
-					<effect type="slide" start="2060,0" end="0,0" time="6000"/>
+					<effect type="slide" start="2180,0" end="0,0" time="6000"/>
 					<effect type="slide" start="0,0" end="0,-100" delay="0" time="700" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="0,120" delay="700" time="700" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="0,-130" delay="1400" time="700" tween="sine" easing="inout"/>
@@ -2057,7 +2146,7 @@
 					<effect type="slide" start="0,0" end="-50,-140" delay="4600" time="1400" tween="sine" easing="inout"/>
 				</animation>
 				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="slide" start="0,-12" end="0,14" time="370" tween="sine" easing="inout" pulse="true"/>
+					<effect type="slide" start="0,-8" end="0,10" time="900" tween="sine" easing="inout" pulse="true"/>
 				</animation>
 			</control>
 		</control>
@@ -2405,6 +2494,169 @@
 				<animation effect="slide" start="0,0" end="0,-22" time="180" tween="sine" easing="inout" pulse="true" condition="true">Conditional</animation>
 			</control>
 		</control>
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Cats) + !Player.HasVideo</visible>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>150</top>
+				<width>230</width>
+				<height>140</height>
+				<imagepath>special://skin/extras/themes/cats/birds_right/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right1)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="-2180,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,-90" delay="0" time="2200" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,100" delay="2200" time="2200" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-70" delay="4400" time="2100" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>330</top>
+				<width>230</width>
+				<height>140</height>
+				<imagepath>special://skin/extras/themes/cats/birds_right/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right2)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="-2180,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,-220" delay="0" time="3200" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,90" delay="3200" time="3300" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>60</top>
+				<width>230</width>
+				<height>140</height>
+				<imagepath>special://skin/extras/themes/cats/birds_right/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right3)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="-2180,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,80" delay="0" time="1600" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="-80,-60" delay="1600" time="1600" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="80,110" delay="3200" time="1600" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-90" delay="4800" time="1700" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>240</top>
+				<width>230</width>
+				<height>140</height>
+				<imagepath>special://skin/extras/themes/cats/birds_right/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),right4)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="-2180,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="-100,-170" delay="0" time="2600" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="100,140" delay="2600" time="2000" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-110" delay="4600" time="1900" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>950</top>
+				<width>260</width>
+				<height>100</height>
+				<imagepath>special://skin/extras/themes/cats/chase_right/</imagepath>
+				<timeperimage>100</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),right)</visible>
+				<animation effect="slide" start="-2200,0" end="0,0" time="8000">Visible</animation>
+			</control>
+			<control type="multiimage">
+				<left>-240</left>
+				<top>150</top>
+				<width>230</width>
+				<height>140</height>
+				<imagepath>special://skin/extras/themes/cats/birds_left/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left1)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="2180,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,-90" delay="0" time="2200" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,100" delay="2200" time="2200" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-70" delay="4400" time="2100" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>-240</left>
+				<top>330</top>
+				<width>230</width>
+				<height>140</height>
+				<imagepath>special://skin/extras/themes/cats/birds_left/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left2)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="2180,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,-220" delay="0" time="3200" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,90" delay="3200" time="3300" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>-240</left>
+				<top>60</top>
+				<width>230</width>
+				<height>140</height>
+				<imagepath>special://skin/extras/themes/cats/birds_left/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left3)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="2180,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="0,80" delay="0" time="1600" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="80,-60" delay="1600" time="1600" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="-80,110" delay="3200" time="1600" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-90" delay="4800" time="1700" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>-240</left>
+				<top>240</top>
+				<width>230</width>
+				<height>140</height>
+				<imagepath>special://skin/extras/themes/cats/birds_left/</imagepath>
+				<timeperimage>110</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),left4)</visible>
+				<animation type="Visible">
+					<effect type="slide" start="2180,0" end="0,0" time="6500"/>
+					<effect type="slide" start="0,0" end="100,-170" delay="0" time="2600" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="-100,140" delay="2600" time="2000" tween="sine" easing="inout"/>
+					<effect type="slide" start="0,0" end="0,-110" delay="4600" time="1900" tween="sine" easing="inout"/>
+				</animation>
+			</control>
+			<control type="multiimage">
+				<left>-270</left>
+				<top>950</top>
+				<width>260</width>
+				<height>100</height>
+				<imagepath>special://skin/extras/themes/cats/chase_left/</imagepath>
+				<timeperimage>100</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),left)</visible>
+				<animation effect="slide" start="2200,0" end="0,0" time="8000">Visible</animation>
+			</control>
+		</control>
 	</include>
 	<include name="SeasonPVRCorner">
 		<control type="group">
@@ -2463,6 +2715,26 @@
 				<height>216</height>
 				<imagepath>special://skin/extras/themes/summer/scene/</imagepath>
 				<timeperimage>180</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+			</control>
+		</control>
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Cats) + !Player.HasVideo</visible>
+			<control type="image">
+				<left>0</left>
+				<top>-2</top>
+				<width>460</width>
+				<height>200</height>
+				<texture colordiffuse="66FFFFFF">special://skin/extras/themes/cats/corner_left.png</texture>
+			</control>
+			<control type="multiimage">
+				<left>12</left>
+				<top>815</top>
+				<width>342</width>
+				<height>216</height>
+				<imagepath>special://skin/extras/themes/cats/scene/</imagepath>
+				<timeperimage>220</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 			</control>
