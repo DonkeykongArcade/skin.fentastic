@@ -1152,7 +1152,7 @@ msgstr "過去の検索を左に移動するか、検索アイコンをクリッ
 #: /xml/SkinSettings.xml
 msgctxt "#31700"
 msgid "Extra info"
-msgstr "余分な情報"
+msgstr "追加"
 
 #: /xml/Custom_1116_StartHelp.xml
 msgctxt "#31701"

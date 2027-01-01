@@ -895,7 +895,7 @@ msgstr "अपनी पिछली खोज को बायीं ओर द
 #: /xml/SkinSettings.xml
 msgctxt "#31700"
 msgid "Extra info"
-msgstr "अतिरिक्त जानकारी"
+msgstr "अतिरिक्त"
 
 #: /xml/Custom_1116_StartHelp.xml
 msgctxt "#31701"

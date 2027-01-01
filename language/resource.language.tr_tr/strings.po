@@ -1129,7 +1129,7 @@ msgstr "Geçmiş aramalarınızı solunda keşfedin veya yeni bir arama başlatm
 #: /xml/SkinSettings.xml
 msgctxt "#31700"
 msgid "Extra info"
-msgstr "Ekstra bilgi"
+msgstr "Ekstra"
 
 #: /xml/Custom_1116_StartHelp.xml
 msgctxt "#31701"

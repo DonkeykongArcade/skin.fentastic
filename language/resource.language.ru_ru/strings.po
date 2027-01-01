@@ -1193,7 +1193,7 @@ msgstr "Исследуйте свои прошлые поиски слева и�
 #: /xml/SkinSettings.xml
 msgctxt "#31700"
 msgid "Extra info"
-msgstr "Дополнительная информация"
+msgstr "Дополнительно"
 
 #: /xml/Custom_1116_StartHelp.xml
 msgctxt "#31701"

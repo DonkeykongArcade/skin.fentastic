@@ -1219,7 +1219,7 @@ msgstr "Explorez vos recherches passées à gauche ou cliquez sur l'icône de re
 #: /xml/SkinSettings.xml
 msgctxt "#31700"
 msgid "Extra info"
-msgstr "Informations supplémentaires"
+msgstr "Extra"
 
 #: /xml/Custom_1116_StartHelp.xml
 msgctxt "#31701"

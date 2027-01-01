@@ -894,7 +894,7 @@ msgstr "Explore your past searches on the left or click the search icon to initi
 #: /xml/SkinSettings.xml
 msgctxt "#31700"
 msgid "Extra info"
-msgstr "Extra info"
+msgstr "Extra"
 
 #: /xml/Custom_1116_StartHelp.xml
 msgctxt "#31701"

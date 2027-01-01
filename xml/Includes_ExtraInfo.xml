@@ -2,10 +2,14 @@
 <includes>
   <include name="Changelog">
     <label>[B][COLOR accent_color]Version $INFO[System.AddonVersion(skin.fentastic)][/COLOR][/B]
-        -Added Halloween theme (Settings » Interface » Skin » Theme)
-        -Added Christmas theme
-        -Added Summer theme
-        -Added Cats theme
+        -Added missing Login page
+        -Theme tweaks
+
+[B][COLOR accent_color]Version 1.0.39[/COLOR][/B]
+-Added Halloween theme (Settings » Interface » Skin » Theme)
+-Added Christmas theme
+-Added Summer theme
+-Added Cats theme
 
 [B][COLOR accent_color]Version 1.0.38[/COLOR][/B]
 -General repo cleanup

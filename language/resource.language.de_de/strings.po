@@ -1191,7 +1191,7 @@ msgstr "Erkunden Sie Ihre vergangenen Suchanfragen auf der linken Seite oder kli
 #: /xml/SkinSettings.xml
 msgctxt "#31700"
 msgid "Extra info"
-msgstr "Zusätzliche Informationen"
+msgstr "Extra"
 
 #: /xml/Custom_1116_StartHelp.xml
 msgctxt "#31701"
@@ -1256,7 +1256,7 @@ msgstr "Optionen"
 #: /xml/SkinSettings.xml
 msgctxt "#31713"
 msgid "Ratings/Trailers"
-msgstr "Schiffsleute/Anhänger"
+msgstr "Bewertungen/Trailer"
 
 #: /xml/Custom_1121_SearchResults.xml
 msgctxt "#31714"

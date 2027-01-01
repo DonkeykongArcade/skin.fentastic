@@ -1129,7 +1129,7 @@ msgstr "Verken uw eerdere zoekopdrachten aan de linkerkant of klik op het zoekpi
 #: /xml/SkinSettings.xml
 msgctxt "#31700"
 msgid "Extra info"
-msgstr "Extra informatie"
+msgstr "Extra"
 
 #: /xml/Custom_1116_StartHelp.xml
 msgctxt "#31701"

@@ -901,7 +901,7 @@ msgstr "نستكشف بحثك الماضي على اليسار أو نقر جه�
 #: /xml/SkinSettings.xml
 msgctxt "#31700"
 msgid "Extra info"
-msgstr "معلومات إضافية"
+msgstr "إضافي"
 
 #: /xml/Custom_1116_StartHelp.xml
 msgctxt "#31701"

@@ -8,6 +8,11 @@
 
 CRT 4:3 support for all viewtypes, including WideWall and WideInfoWall. This will allow you to use the skin on a low resolution 4:3 display without any stretching or distortion.
 
+**Version 1.0.40**
+
+Added missing Login page<br>
+Theme tweaks<br>
+
 **Version 1.0.39**
 
 Added Halloween theme (Settings » Interface » Skin » Theme)<br>

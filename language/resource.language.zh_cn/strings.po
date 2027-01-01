@@ -1152,7 +1152,7 @@ msgstr "探索您过去在左边的搜索或单击搜索图标启动新的搜索
 #: /xml/SkinSettings.xml
 msgctxt "#31700"
 msgid "Extra info"
-msgstr "额外信息"
+msgstr "额外"
 
 #: /xml/Custom_1116_StartHelp.xml
 msgctxt "#31701"

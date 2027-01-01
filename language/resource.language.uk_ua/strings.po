@@ -1129,7 +1129,7 @@ msgstr "Вивчіть останні пошуки зліва або натис�
 #: /xml/SkinSettings.xml
 msgctxt "#31700"
 msgid "Extra info"
-msgstr "Додаткова інформація"
+msgstr "Додатково"
 
 #: /xml/Custom_1116_StartHelp.xml
 msgctxt "#31701"
