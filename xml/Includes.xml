@@ -1684,34 +1684,6 @@
 				<texture>special://skin/extras/themes/summer/sun_disc.png</texture>
 			</control>
 		</control>
-		<control type="group">
-			<visible>String.IsEqual(Skin.CurrentTheme,Cats) + !Player.HasVideo</visible>
-			<control type="image">
-				<left>0</left>
-				<top>-1080</top>
-				<width>1920</width>
-				<height>2160</height>
-				<texture>special://skin/extras/themes/cats/drift.png</texture>
-				<animation effect="slide" start="0,0" end="0,1080" time="45000" loop="true" condition="true">Conditional</animation>
-			</control>
-			<control type="image">
-				<left>1560</left>
-				<top>0</top>
-				<width>360</width>
-				<height>300</height>
-				<texture>special://skin/extras/themes/cats/moon.png</texture>
-			</control>
-			<control type="multiimage">
-				<left>1802</left>
-				<top>72</top>
-				<width>110</width>
-				<height>130</height>
-				<imagepath>special://skin/extras/themes/cats/moon_cat/</imagepath>
-				<timeperimage>220</timeperimage>
-				<fadetime>0</fadetime>
-				<randomize>false</randomize>
-			</control>
-		</control>
 	</include>
 	<include name="SeasonSideMenuDecorations">
 		<control type="group">
@@ -1911,15 +1883,12 @@
 				<control type="image">
 					<texture border="128,104,70,52">special://skin/extras/themes/cats/focus_frame.png</texture>
 				</control>
-				<control type="multiimage">
+				<control type="image">
 					<left>2</left>
 					<top>0</top>
 					<width>80</width>
 					<height>100</height>
-					<imagepath>special://skin/extras/themes/cats/focus_yarn/</imagepath>
-					<timeperimage>170</timeperimage>
-					<fadetime>0</fadetime>
-					<randomize>false</randomize>
+					<texture>special://skin/extras/themes/cats/focus_yarn.png</texture>
 				</control>
 				<control type="multiimage">
 					<imagepath>special://skin/extras/themes/cats/peek/</imagepath>
@@ -1937,12 +1906,253 @@
 					<width>120</width>
 					<height>112</height>
 					<imagepath>special://skin/extras/themes/cats/scratch/</imagepath>
-					<timeperimage>130</timeperimage>
+					<timeperimage>200</timeperimage>
 					<fadetime>0</fadetime>
 					<randomize>false</randomize>
 				</control>
 			</control>
 		</definition>
+	</include>
+	<include name="SeasonSky">
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Cats) + !Player.HasVideo</visible>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>1080</height>
+				<texture>special://skin/extras/themes/cats/stars_a.png</texture>
+				<animation effect="fade" start="25" end="100" time="2000" tween="sine" easing="inout" pulse="true" condition="true">Conditional</animation>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>1080</height>
+				<texture>special://skin/extras/themes/cats/stars_b.png</texture>
+				<animation effect="fade" start="25" end="100" time="2600" tween="sine" easing="inout" pulse="true" condition="true">Conditional</animation>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>1080</height>
+				<texture>special://skin/extras/themes/cats/stars_c.png</texture>
+				<animation effect="fade" start="25" end="100" time="3300" tween="sine" easing="inout" pulse="true" condition="true">Conditional</animation>
+			</control>
+			<control type="image">
+				<left>590</left>
+				<top>40</top>
+				<width>26</width>
+				<height>26</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="2600" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2600" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>905</left>
+				<top>150</top>
+				<width>26</width>
+				<height>26</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="2900" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2900" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1180</left>
+				<top>55</top>
+				<width>34</width>
+				<height>34</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="1800" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="1800" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1420</left>
+				<top>210</top>
+				<width>22</width>
+				<height>22</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="3200" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="3200" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1590</left>
+				<top>30</top>
+				<width>22</width>
+				<height>22</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="2500" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2500" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1870</left>
+				<top>330</top>
+				<width>30</width>
+				<height>30</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="1900" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="1900" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1340</left>
+				<top>420</top>
+				<width>26</width>
+				<height>26</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="2300" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2300" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1040</left>
+				<top>300</top>
+				<width>34</width>
+				<height>34</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="2100" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2100" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>760</left>
+				<top>90</top>
+				<width>34</width>
+				<height>34</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="2900" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2900" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1760</left>
+				<top>520</top>
+				<width>26</width>
+				<height>26</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="3300" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="3300" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>500</left>
+				<top>330</top>
+				<width>26</width>
+				<height>26</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="2500" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2500" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1500</left>
+				<top>640</top>
+				<width>34</width>
+				<height>34</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="3000" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="3000" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1880</left>
+				<top>760</top>
+				<width>22</width>
+				<height>22</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="2100" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2100" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>860</left>
+				<top>560</top>
+				<width>22</width>
+				<height>22</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="2500" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2500" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>300</left>
+				<top>60</top>
+				<width>22</width>
+				<height>22</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="1800" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="1800" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1220</left>
+				<top>860</top>
+				<width>34</width>
+				<height>34</height>
+				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
+				<animation type="Conditional" condition="true" reversible="false">
+					<effect type="fade" start="15" end="100" time="2400" tween="sine" easing="inout" pulse="true"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2400" tween="sine" easing="inout" pulse="true"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1690</left>
+				<top>58</top>
+				<width>220</width>
+				<height>220</height>
+				<texture>special://skin/extras/themes/cats/moon.png</texture>
+			</control>
+		</control>
+	</include>
+	<include name="SeasonRunningCat">
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Cats) + !Player.HasVideo</visible>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>950</top>
+				<width>260</width>
+				<height>100</height>
+				<imagepath>special://skin/extras/themes/cats/chase_right/</imagepath>
+				<timeperimage>100</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),right)</visible>
+				<animation effect="slide" start="-2200,0" end="0,0" time="8000">Visible</animation>
+			</control>
+			<control type="multiimage">
+				<left>-270</left>
+				<top>950</top>
+				<width>260</width>
+				<height>100</height>
+				<imagepath>special://skin/extras/themes/cats/chase_left/</imagepath>
+				<timeperimage>100</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),left)</visible>
+				<animation effect="slide" start="2200,0" end="0,0" time="8000">Visible</animation>
+			</control>
+		</control>
 	</include>
 	<include name="SeasonCritters">
 		<control type="group">
@@ -2565,18 +2775,6 @@
 				</animation>
 			</control>
 			<control type="multiimage">
-				<left>1940</left>
-				<top>950</top>
-				<width>260</width>
-				<height>100</height>
-				<imagepath>special://skin/extras/themes/cats/chase_right/</imagepath>
-				<timeperimage>100</timeperimage>
-				<fadetime>0</fadetime>
-				<randomize>false</randomize>
-				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),right)</visible>
-				<animation effect="slide" start="-2200,0" end="0,0" time="8000">Visible</animation>
-			</control>
-			<control type="multiimage">
 				<left>-240</left>
 				<top>150</top>
 				<width>230</width>
@@ -2644,17 +2842,83 @@
 					<effect type="slide" start="0,0" end="0,-110" delay="4600" time="1900" tween="sine" easing="inout"/>
 				</animation>
 			</control>
-			<control type="multiimage">
-				<left>-270</left>
-				<top>950</top>
+			<control type="image">
+				<left>1450</left>
+				<top>20</top>
 				<width>260</width>
-				<height>100</height>
-				<imagepath>special://skin/extras/themes/cats/chase_left/</imagepath>
-				<timeperimage>100</timeperimage>
-				<fadetime>0</fadetime>
-				<randomize>false</randomize>
-				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),left)</visible>
-				<animation effect="slide" start="2200,0" end="0,0" time="8000">Visible</animation>
+				<height>96</height>
+				<texture>special://skin/extras/themes/cats/shooting_left.png</texture>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),star1)</visible>
+				<animation type="Visible">
+					<effect type="fade" start="0" end="100" delay="0" time="150"/>
+					<effect type="slide" start="0,0" end="-600,180" delay="0" time="1100"/>
+					<effect type="fade" start="100" end="0" delay="750" time="350"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1000</left>
+				<top>80</top>
+				<width>260</width>
+				<height>96</height>
+				<texture>special://skin/extras/themes/cats/shooting_left.png</texture>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),star1)</visible>
+				<animation type="Visible">
+					<effect type="fade" start="0" end="100" delay="1500" time="150"/>
+					<effect type="slide" start="0,0" end="-600,180" delay="1500" time="1100"/>
+					<effect type="fade" start="100" end="0" delay="2250" time="350"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>1300</left>
+				<top>140</top>
+				<width>260</width>
+				<height>96</height>
+				<texture>special://skin/extras/themes/cats/shooting_left.png</texture>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),star1)</visible>
+				<animation type="Visible">
+					<effect type="fade" start="0" end="100" delay="3400" time="150"/>
+					<effect type="slide" start="0,0" end="-600,180" delay="3400" time="1100"/>
+					<effect type="fade" start="100" end="0" delay="4150" time="350"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>520</left>
+				<top>30</top>
+				<width>260</width>
+				<height>96</height>
+				<texture>special://skin/extras/themes/cats/shooting_right.png</texture>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),star2)</visible>
+				<animation type="Visible">
+					<effect type="fade" start="0" end="100" delay="0" time="150"/>
+					<effect type="slide" start="0,0" end="600,180" delay="0" time="1100"/>
+					<effect type="fade" start="100" end="0" delay="750" time="350"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>960</left>
+				<top>110</top>
+				<width>260</width>
+				<height>96</height>
+				<texture>special://skin/extras/themes/cats/shooting_right.png</texture>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),star2)</visible>
+				<animation type="Visible">
+					<effect type="fade" start="0" end="100" delay="1700" time="150"/>
+					<effect type="slide" start="0,0" end="600,180" delay="1700" time="1100"/>
+					<effect type="fade" start="100" end="0" delay="2450" time="350"/>
+				</animation>
+			</control>
+			<control type="image">
+				<left>700</left>
+				<top>10</top>
+				<width>260</width>
+				<height>96</height>
+				<texture>special://skin/extras/themes/cats/shooting_right.png</texture>
+				<visible>String.IsEqual(Window(home).Property(fentastic.bat),star2)</visible>
+				<animation type="Visible">
+					<effect type="fade" start="0" end="100" delay="3200" time="150"/>
+					<effect type="slide" start="0,0" end="600,180" delay="3200" time="1100"/>
+					<effect type="fade" start="100" end="0" delay="3950" time="350"/>
+				</animation>
 			</control>
 		</control>
 	</include>

@@ -29,6 +29,7 @@
 			<imagepath background="true" colordiffuse="bg_overlay">$VAR[HomeFanartVar]</imagepath>
 			<visible>!String.IsEmpty(Skin.String(SearchInput)) + String.IsEmpty(Window(Home).Property(fentastic.search_loading)) + !Player.HasMedia</visible>
 		</control>
+		<include>SeasonSky</include>
 		<include>SeasonDecorations</include>
 		<include>SeasonPVRCorner</include>
 		<control type="group">
@@ -423,5 +424,6 @@
 			</control>
 		</control>
 		<include>SeasonCritters</include>
+		<include>SeasonRunningCat</include>
 	</controls>
 </window>
