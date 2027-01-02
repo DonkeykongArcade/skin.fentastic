@@ -1570,33 +1570,6 @@
 				<height>340</height>
 				<texture background="true">special://skin/extras/themes/halloween/web_right.png</texture>
 			</control>
-			<control type="image">
-				<left>560</left>
-				<top>0</top>
-				<width>420</width>
-				<height>120</height>
-				<texture background="true">special://skin/extras/themes/halloween/bats.png</texture>
-			</control>
-			<control type="image">
-				<left>1500</left>
-				<top>8</top>
-				<width>78</width>
-				<height>84</height>
-				<texture background="true">special://skin/extras/themes/halloween/ghost.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="slide" start="0,0" end="0,14" time="2600" tween="sine" easing="inout" pulse="true"/>
-				</animation>
-			</control>
-			<control type="image">
-				<left>1360</left>
-				<top>30</top>
-				<width>80</width>
-				<height>40</height>
-				<texture background="true">special://skin/extras/themes/halloween/bat.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="slide" start="-40,0" end="40,18" time="4200" tween="sine" easing="inout" pulse="true"/>
-				</animation>
-			</control>
 		</control>
 		<control type="group">
 			<visible>String.IsEqual(Skin.CurrentTheme,Christmas) + !Player.HasVideo</visible>
@@ -1701,7 +1674,7 @@
 				<width>342</width>
 				<height>216</height>
 				<imagepath>special://skin/extras/themes/halloween/scene/</imagepath>
-				<timeperimage>170</timeperimage>
+				<timeperimage>600</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 				<visible>Integer.IsLess(Container(9000).NumItems,7)</visible>
@@ -1784,7 +1757,6 @@
 	<include name="SeasonFocus">
 		<param name="left">0</param>
 		<param name="top">0</param>
-		<param name="fall">60</param>
 		<definition>
 			<control type="group">
 				<left>$PARAM[left]</left>
@@ -1816,51 +1788,39 @@
 				<height>$PARAM[height]</height>
 				<visible>String.IsEqual(Skin.CurrentTheme,Christmas) + Control.HasFocus($PARAM[list_id])</visible>
 				<control type="image">
-					<left>26</left>
-					<top>12</top>
-					<width>34</width>
-					<height>34</height>
-					<texture>special://skin/extras/themes/christmas/focus_crystal.png</texture>
-					<animation type="Conditional" condition="true" reversible="false" loop="true">
-						<effect type="slide" start="0,0" end="0,$PARAM[fall]" time="9000"/>
-						<effect type="fade" start="0" end="100" time="1200"/>
-						<effect type="fade" start="100" end="0" delay="7200" time="1800"/>
-					</animation>
-				</control>
-				<control type="image">
-					<centerleft>46%</centerleft>
-					<top>24</top>
-					<width>26</width>
-					<height>26</height>
-					<texture>special://skin/extras/themes/christmas/focus_crystal.png</texture>
-					<animation type="Conditional" condition="true" reversible="false" loop="true">
-						<effect type="slide" start="0,0" end="0,$PARAM[fall]" time="12000"/>
-						<effect type="fade" start="0" end="100" time="1200"/>
-						<effect type="fade" start="100" end="0" delay="10200" time="1800"/>
-					</animation>
-				</control>
-				<control type="image">
-					<right>62</right>
-					<top>8</top>
-					<width>30</width>
-					<height>30</height>
-					<texture>special://skin/extras/themes/christmas/focus_crystal.png</texture>
-					<animation type="Conditional" condition="true" reversible="false" loop="true">
-						<effect type="slide" start="0,0" end="0,$PARAM[fall]" time="10500"/>
-						<effect type="fade" start="0" end="100" time="1200"/>
-						<effect type="fade" start="100" end="0" delay="8700" time="1800"/>
-					</animation>
-				</control>
-				<control type="image">
 					<texture border="128,104,70,52">special://skin/extras/themes/christmas/focus_frost.png</texture>
 				</control>
 				<control type="image">
-					<right>26</right>
-					<top>13</top>
-					<width>44</width>
-					<height>78</height>
-					<texture>special://skin/extras/themes/christmas/focus_bauble.png</texture>
-					<animation effect="rotate" center="auto" start="-7" end="7" time="1600" tween="sine" easing="inout" pulse="true" condition="true">Conditional</animation>
+					<left>6</left>
+					<bottom>2</bottom>
+					<width>48</width>
+					<height>60</height>
+					<texture>special://skin/extras/themes/christmas/focus_gingerbread.png</texture>
+				</control>
+				<control type="image">
+					<right>4</right>
+					<bottom>4</bottom>
+					<width>52</width>
+					<height>74</height>
+					<texture>special://skin/extras/themes/christmas/focus_cocoa.png</texture>
+				</control>
+				<control type="multiimage">
+					<right>18</right>
+					<bottom>47</bottom>
+					<width>32</width>
+					<height>34</height>
+					<imagepath>special://skin/extras/themes/christmas/focus_steam/</imagepath>
+					<timeperimage>160</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+				</control>
+				<control type="image">
+					<right>54</right>
+					<top>-70</top>
+					<width>60</width>
+					<height>160</height>
+					<texture>special://skin/extras/themes/christmas/focus_mistletoe.png</texture>
+					<animation effect="rotate" center="auto" start="-6" end="6" time="6000" tween="sine" easing="inout" pulse="true" condition="true">Conditional</animation>
 				</control>
 			</control>
 			<control type="group">
@@ -1940,6 +1900,201 @@
 		</definition>
 	</include>
 	<include name="SeasonSky">
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Halloween) + !Player.HasVideo</visible>
+			<control type="group">
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="slide" start="0,-22" end="0,22" time="2100" tween="sine" easing="inout"/>
+				</animation>
+				<control type="multiimage">
+					<left>260</left>
+					<top>180</top>
+					<width>68</width>
+					<height>47</height>
+					<imagepath>special://skin/extras/themes/halloween/fly_bat/</imagepath>
+					<timeperimage>180</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+					<animation type="Conditional" condition="true" reversible="false" loop="true">
+					<effect type="slide" start="0,0" end="335,561" delay="0" time="10489"/>
+					<effect type="slide" start="0,0" end="805,120" delay="10489" time="13065"/>
+					<effect type="slide" start="0,0" end="339,90" delay="23555" time="5628"/>
+					<effect type="slide" start="0,0" end="-1359,-244" delay="29183" time="22165"/>
+					<effect type="slide" start="0,0" end="92,15" delay="51348" time="2100"/>
+					<effect type="slide" start="0,0" end="-171,208" delay="53448" time="4322"/>
+					<effect type="slide" start="0,0" end="-41,-750" delay="57771" time="12057"/>
+					</animation>
+				</control>
+			</control>
+			<control type="group">
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="slide" start="0,-22" end="0,22" time="3000" tween="sine" easing="inout"/>
+				</animation>
+				<control type="multiimage">
+					<left>700</left>
+					<top>620</top>
+					<width>56</width>
+					<height>39</height>
+					<imagepath>special://skin/extras/themes/halloween/fly_bat/</imagepath>
+					<timeperimage>140</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+					<animation type="Conditional" condition="true" reversible="false" loop="true">
+					<effect type="slide" start="0,0" end="-434,-508" delay="0" time="11350"/>
+					<effect type="slide" start="0,0" end="822,794" delay="11350" time="19414"/>
+					<effect type="slide" start="0,0" end="-650,-104" delay="30765" time="11182"/>
+					<effect type="slide" start="0,0" end="165,-732" delay="41947" time="12747"/>
+					<effect type="slide" start="0,0" end="280,99" delay="54694" time="5043"/>
+					<effect type="slide" start="0,0" end="832,571" delay="59738" time="17143"/>
+					<effect type="slide" start="0,0" end="-1015,-120" delay="76881" time="17363"/>
+					</animation>
+				</control>
+			</control>
+			<control type="group">
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="slide" start="0,-22" end="0,22" time="2700" tween="sine" easing="inout"/>
+				</animation>
+				<control type="multiimage">
+					<left>1100</left>
+					<top>140</top>
+					<width>68</width>
+					<height>47</height>
+					<imagepath>special://skin/extras/themes/halloween/fly_bat/</imagepath>
+					<timeperimage>140</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+					<animation type="Conditional" condition="true" reversible="false" loop="true">
+					<effect type="slide" start="0,0" end="608,50" delay="0" time="9793"/>
+					<effect type="slide" start="0,0" end="-1535,742" delay="9793" time="27370"/>
+					<effect type="slide" start="0,0" end="1453,-63" delay="37163" time="23348"/>
+					<effect type="slide" start="0,0" end="193,-4" delay="60511" time="3097"/>
+					<effect type="slide" start="0,0" end="-1282,21" delay="63609" time="20583"/>
+					<effect type="slide" start="0,0" end="386,-84" delay="84192" time="6342"/>
+					<effect type="slide" start="0,0" end="177,-662" delay="90534" time="11000"/>
+					</animation>
+				</control>
+			</control>
+			<control type="group">
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="slide" start="0,-22" end="0,22" time="2700" tween="sine" easing="inout"/>
+				</animation>
+				<control type="multiimage">
+					<left>1550</left>
+					<top>520</top>
+					<width>68</width>
+					<height>47</height>
+					<imagepath>special://skin/extras/themes/halloween/fly_bat/</imagepath>
+					<timeperimage>180</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+					<animation type="Conditional" condition="true" reversible="false" loop="true">
+					<effect type="slide" start="0,0" end="-822,390" delay="0" time="14605"/>
+					<effect type="slide" start="0,0" end="-249,-372" delay="14605" time="7185"/>
+					<effect type="slide" start="0,0" end="1360,275" delay="21791" time="22274"/>
+					<effect type="slide" start="0,0" end="-714,-196" delay="44065" time="11886"/>
+					<effect type="slide" start="0,0" end="-246,109" delay="55951" time="4319"/>
+					<effect type="slide" start="0,0" end="-134,223" delay="60270" time="4175"/>
+					<effect type="slide" start="0,0" end="805,-429" delay="64445" time="14644"/>
+					</animation>
+				</control>
+			</control>
+			<control type="group">
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="slide" start="0,-22" end="0,22" time="3300" tween="sine" easing="inout"/>
+				</animation>
+				<control type="multiimage">
+					<left>450</left>
+					<top>860</top>
+					<width>68</width>
+					<height>47</height>
+					<imagepath>special://skin/extras/themes/halloween/fly_bat/</imagepath>
+					<timeperimage>140</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+					<animation type="Conditional" condition="true" reversible="false" loop="true">
+					<effect type="slide" start="0,0" end="891,-700" delay="0" time="18189"/>
+					<effect type="slide" start="0,0" end="-633,719" delay="18189" time="15379"/>
+					<effect type="slide" start="0,0" end="509,-22" delay="33568" time="8179"/>
+					<effect type="slide" start="0,0" end="80,-548" delay="41748" time="8890"/>
+					<effect type="slide" start="0,0" end="118,190" delay="50638" time="3587"/>
+					<effect type="slide" start="0,0" end="-280,166" delay="54225" time="5225"/>
+					<effect type="slide" start="0,0" end="-685,195" delay="59451" time="11434"/>
+					</animation>
+				</control>
+			</control>
+			<control type="group">
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="slide" start="0,-22" end="0,22" time="2700" tween="sine" easing="inout"/>
+				</animation>
+				<control type="multiimage">
+					<left>1300</left>
+					<top>800</top>
+					<width>84</width>
+					<height>58</height>
+					<imagepath>special://skin/extras/themes/halloween/fly_bat/</imagepath>
+					<timeperimage>160</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+					<animation type="Conditional" condition="true" reversible="false" loop="true">
+					<effect type="slide" start="0,0" end="86,-14" delay="0" time="2100"/>
+					<effect type="slide" start="0,0" end="-478,-198" delay="2100" time="7738"/>
+					<effect type="slide" start="0,0" end="-547,-248" delay="9838" time="8981"/>
+					<effect type="slide" start="0,0" end="53,-117" delay="18819" time="2100"/>
+					<effect type="slide" start="0,0" end="656,181" delay="20919" time="10178"/>
+					<effect type="slide" start="0,0" end="-552,16" delay="31097" time="8256"/>
+					<effect type="slide" start="0,0" end="782,380" delay="39354" time="13002"/>
+					</animation>
+				</control>
+			</control>
+			<control type="group">
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="slide" start="0,-22" end="0,22" time="2400" tween="sine" easing="inout"/>
+				</animation>
+				<control type="multiimage">
+					<left>900</left>
+					<top>380</top>
+					<width>68</width>
+					<height>47</height>
+					<imagepath>special://skin/extras/themes/halloween/fly_bat/</imagepath>
+					<timeperimage>140</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+					<animation type="Conditional" condition="true" reversible="false" loop="true">
+					<effect type="slide" start="0,0" end="-90,570" delay="0" time="9264"/>
+					<effect type="slide" start="0,0" end="-543,-319" delay="9264" time="10108"/>
+					<effect type="slide" start="0,0" end="738,-28" delay="19372" time="11854"/>
+					<effect type="slide" start="0,0" end="-523,15" delay="31227" time="8400"/>
+					<effect type="slide" start="0,0" end="0,329" delay="39627" time="5281"/>
+					<effect type="slide" start="0,0" end="-84,-189" delay="44908" time="3318"/>
+					<effect type="slide" start="0,0" end="502,-378" delay="48226" time="10087"/>
+					</animation>
+				</control>
+			</control>
+			<control type="group">
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="slide" start="0,-22" end="0,22" time="2700" tween="sine" easing="inout"/>
+				</animation>
+				<control type="multiimage">
+					<left>1700</left>
+					<top>220</top>
+					<width>44</width>
+					<height>30</height>
+					<imagepath>special://skin/extras/themes/halloween/fly_bat/</imagepath>
+					<timeperimage>180</timeperimage>
+					<fadetime>0</fadetime>
+					<randomize>false</randomize>
+					<animation type="Conditional" condition="true" reversible="false" loop="true">
+					<effect type="slide" start="0,0" end="-819,486" delay="0" time="17178"/>
+					<effect type="slide" start="0,0" end="407,-192" delay="17178" time="8116"/>
+					<effect type="slide" start="0,0" end="-490,-472" delay="25294" time="12271"/>
+					<effect type="slide" start="0,0" end="674,432" delay="37565" time="14441"/>
+					<effect type="slide" start="0,0" end="304,-390" delay="52006" time="8918"/>
+					<effect type="slide" start="0,0" end="-1316,101" delay="60924" time="23810"/>
+					<effect type="slide" start="0,0" end="1240,35" delay="84735" time="22379"/>
+					</animation>
+				</control>
+			</control>
+		</control>
 		<control type="group">
 			<visible>String.IsEqual(Skin.CurrentTheme,Cats) + !Player.HasVideo</visible>
 			<control type="image">
@@ -2153,6 +2308,58 @@
 	</include>
 	<include name="SeasonRunners">
 		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Halloween) + !Player.HasVideo</visible>
+			<control type="group">
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="slide" start="0,0" end="0,14" time="2600" tween="sine" easing="inout"/>
+				</animation>
+				<control type="image">
+					<left>1464</left>
+					<top>-28</top>
+					<width>150</width>
+					<height>156</height>
+					<texture>special://skin/extras/themes/halloween/ghost_glow.png</texture>
+					<animation type="Conditional" condition="true" reversible="false" pulse="true">
+						<effect type="fade" start="35" end="100" time="2200" tween="sine" easing="inout"/>
+					</animation>
+				</control>
+				<control type="image">
+					<left>1500</left>
+					<top>8</top>
+					<width>78</width>
+					<height>84</height>
+					<texture>special://skin/extras/themes/halloween/ghost_lit.png</texture>
+					<animation type="Conditional" condition="true" reversible="false" pulse="true">
+						<effect type="fade" start="80" end="100" time="2200" tween="sine" easing="inout"/>
+					</animation>
+				</control>
+			</control>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>1022</top>
+				<width>100</width>
+				<height>48</height>
+				<imagepath>special://skin/extras/themes/halloween/mouse_right/</imagepath>
+				<timeperimage>90</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),right)</visible>
+				<animation effect="slide" start="-2060,0" end="0,0" time="5000">Visible</animation>
+			</control>
+			<control type="multiimage">
+				<left>-130</left>
+				<top>1022</top>
+				<width>100</width>
+				<height>48</height>
+				<imagepath>special://skin/extras/themes/halloween/mouse_left/</imagepath>
+				<timeperimage>90</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),left)</visible>
+				<animation effect="slide" start="2060,0" end="0,0" time="5000">Visible</animation>
+			</control>
+		</control>
+		<control type="group">
 			<visible>String.IsEqual(Skin.CurrentTheme,Christmas) + !Player.HasVideo</visible>
 			<control type="multiimage">
 				<left>1940</left>
@@ -2210,30 +2417,6 @@
 	<include name="SeasonCritters">
 		<control type="group">
 			<visible>String.IsEqual(Skin.CurrentTheme,Halloween) + !Player.HasVideo</visible>
-			<control type="multiimage">
-				<left>1940</left>
-				<top>1022</top>
-				<width>100</width>
-				<height>48</height>
-				<imagepath>special://skin/extras/themes/halloween/mouse_right/</imagepath>
-				<timeperimage>90</timeperimage>
-				<fadetime>0</fadetime>
-				<randomize>false</randomize>
-				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),right)</visible>
-				<animation effect="slide" start="-2060,0" end="0,0" time="5000">Visible</animation>
-			</control>
-			<control type="multiimage">
-				<left>-130</left>
-				<top>1022</top>
-				<width>100</width>
-				<height>48</height>
-				<imagepath>special://skin/extras/themes/halloween/mouse_left/</imagepath>
-				<timeperimage>90</timeperimage>
-				<fadetime>0</fadetime>
-				<randomize>false</randomize>
-				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),left)</visible>
-				<animation effect="slide" start="2060,0" end="0,0" time="5000">Visible</animation>
-			</control>
 			<control type="multiimage">
 				<left>1940</left>
 				<top>70</top>
@@ -2967,7 +3150,7 @@
 				<width>342</width>
 				<height>216</height>
 				<imagepath>special://skin/extras/themes/halloween/scene/</imagepath>
-				<timeperimage>170</timeperimage>
+				<timeperimage>600</timeperimage>
 				<fadetime>0</fadetime>
 				<randomize>false</randomize>
 			</control>
