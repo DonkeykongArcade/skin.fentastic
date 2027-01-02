@@ -115,7 +115,7 @@
 						<aligny>center</aligny>
 						<scroll>true</scroll>
 					</control>
-					<include content="SeasonFocus"><param name="left" value="16"/><param name="top" value="6"/><param name="width" value="328"/><param name="height" value="398"/><param name="fall" value="338"/><param name="list_id" value="52"/></include>
+					<include content="SeasonFocus"><param name="left" value="16"/><param name="top" value="6"/><param name="width" value="328"/><param name="walk" value="216"/><param name="height" value="398"/><param name="fall" value="338"/><param name="list_id" value="52"/></include>
 				</focusedlayout>
 			</control>
 			<control type="label">
@@ -151,7 +151,7 @@
 				<bottom>60</bottom>
 				<width>347</width>
 				<height>120</height>
-				<include content="SeasonFocus"><param name="left" value="0"/><param name="top" value="0"/><param name="width" value="347"/><param name="height" value="120"/><param name="fall" value="60"/><param name="list_id" value="20"/></include>
+				<include content="SeasonFocus"><param name="left" value="0"/><param name="top" value="0"/><param name="width" value="347"/><param name="walk" value="235"/><param name="height" value="120"/><param name="fall" value="60"/><param name="list_id" value="20"/></include>
 			</control>
 		</control>
 		<include>SeasonCritters</include>
