@@ -628,7 +628,7 @@
 						<param name="focused" value="true" />
 						<param name="list_id" value="$PARAM[list_id]" />
 						</include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="243"/><param name="height" value="332"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="243"/><param name="height" value="332"/><param name="fall" value="272"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[limit]">$PARAM[content_path]</content>
@@ -682,7 +682,7 @@
 						<param name="focused" value="true" />
 						<param name="list_id" value="$PARAM[list_id]" />
 						</include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="283"/><param name="height" value="387"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="283"/><param name="height" value="387"/><param name="fall" value="327"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[limit]">$PARAM[content_path]</content>
@@ -735,7 +735,7 @@
             <param name="focused" value="true" />
 						<param name="list_id" value="$PARAM[list_id]" />
             </include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="243"/><param name="height" value="332"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="243"/><param name="height" value="332"/><param name="fall" value="272"/><param name="list_id" value="$PARAM[list_id]"/></include>
           </control>
         </focusedlayout>
         <content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" limit="$PARAM[limit]" target="$PARAM[widget_target]">$PARAM[content_path]</content>
@@ -789,7 +789,7 @@
             <param name="focused" value="true" />
 						<param name="list_id" value="$PARAM[list_id]" />
             </include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="283"/><param name="height" value="387"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="283"/><param name="height" value="387"/><param name="fall" value="327"/><param name="list_id" value="$PARAM[list_id]"/></include>
           </control>
         </focusedlayout>
         <content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" limit="$PARAM[limit]" target="$PARAM[widget_target]">$PARAM[content_path]</content>
@@ -843,7 +843,7 @@
 						<param name="focused" value="true" />
 						<param name="list_id" value="$PARAM[list_id]" />
 						</include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="354"/><param name="height" value="230"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="354"/><param name="height" value="230"/><param name="fall" value="170"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[limit]">$PARAM[content_path]</content>
@@ -897,7 +897,7 @@
 						<param name="focused" value="true" />
 						<param name="list_id" value="$PARAM[list_id]" />
 						</include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="462"/><param name="height" value="289"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="462"/><param name="height" value="289"/><param name="fall" value="229"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[limit]">$PARAM[content_path]</content>
@@ -952,7 +952,7 @@
 						<param name="focused" value="true" />
 						<param name="list_id" value="$PARAM[list_id]" />
 						</include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="354"/><param name="height" value="230"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="354"/><param name="height" value="230"/><param name="fall" value="170"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[limit]">$PARAM[content_path]</content>
@@ -1007,7 +1007,7 @@
 						<param name="focused" value="true" />
 						<param name="list_id" value="$PARAM[list_id]" />
 						</include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="462"/><param name="height" value="289"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-14"/><param name="width" value="462"/><param name="height" value="289"/><param name="fall" value="229"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[limit]">$PARAM[content_path]</content>
@@ -1080,7 +1080,7 @@
 							<param name="networks_label" value="$PARAM[networks_label]"/>
 							<param name="thumb_label" value="$PARAM[thumb_label]" />
 						</include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="6"/><param name="width" value="355"/><param name="height" value="291"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="6"/><param name="width" value="355"/><param name="height" value="291"/><param name="fall" value="231"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[limit]">$PARAM[content_path]</content>
@@ -1151,7 +1151,7 @@
 							<param name="networks_label" value="$PARAM[networks_label]"/>
 							<param name="thumb_label" value="$PARAM[thumb_label]" />
 						</include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="3"/><param name="width" value="461"/><param name="height" value="352"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="3"/><param name="width" value="461"/><param name="height" value="352"/><param name="fall" value="292"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[limit]">$PARAM[content_path]</content>
@@ -1222,7 +1222,7 @@
 							<param name="networks_label" value="$PARAM[networks_label]"/>
 							<param name="thumb_label" value="$PARAM[thumb_label]" />
 						</include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="6"/><param name="width" value="355"/><param name="height" value="291"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="6"/><param name="width" value="355"/><param name="height" value="291"/><param name="fall" value="231"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[limit]">$PARAM[content_path]</content>
@@ -1293,7 +1293,7 @@
 							<param name="networks_label" value="$PARAM[networks_label]"/>
 							<param name="thumb_label" value="$PARAM[thumb_label]" />
 						</include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="3"/><param name="width" value="461"/><param name="height" value="352"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="3"/><param name="width" value="461"/><param name="height" value="352"/><param name="fall" value="292"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[limit]">$PARAM[content_path]</content>
@@ -1440,7 +1440,7 @@
 							<aligny>center</aligny>
 							<autoscroll delay="1300" time="1500" repeat="2000">$PARAM[focused]</autoscroll>
 						</control>
-						<include content="SeasonFocus"><param name="left" value="0"/><param name="top" value="0"/><param name="width" value="347"/><param name="height" value="120"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="0"/><param name="top" value="0"/><param name="width" value="347"/><param name="height" value="120"/><param name="fall" value="60"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content target="$PARAM[widget_target]" limit="$PARAM[item_limit]">$PARAM[content_path]</content>
@@ -1657,7 +1657,7 @@
 							<visible>String.IsEmpty(Skin.String($PARAM[category_mode])) | String.IsEqual(Skin.String($PARAM[category_mode]),icon_name)</visible>
 							<autoscroll delay="1300" time="1500" repeat="2000">$PARAM[focused]</autoscroll>
 						</control>
-						<include content="SeasonFocus"><param name="left" value="0"/><param name="top" value="0"/><param name="width" value="347"/><param name="height" value="120"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="0"/><param name="top" value="0"/><param name="width" value="347"/><param name="height" value="120"/><param name="fall" value="60"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content target="$PARAM[widget_target]" sortby="$PARAM[list_id]" limit="$PARAM[item_limit]">$INFO[Window.Property(fentastic.$PARAM[list_id].filter_prefix)]$PARAM[content_path]</content>
@@ -1806,7 +1806,7 @@
 							<param name="list_id" value="$PARAM[list_id]" />
 							<param name="focused" value="true" />
 						</include>
-						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-4"/><param name="width" value="288"/><param name="height" value="288"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="-4"/><param name="top" value="-4"/><param name="width" value="288"/><param name="height" value="288"/><param name="fall" value="228"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[widget_limit]">$PARAM[content_path]</content>
@@ -1996,7 +1996,7 @@
 							<height>32</height>
 							<texture colordiffuse="skyblue">$VAR[WallWatchedIconVar]</texture>
 						</control>
-						<include content="SeasonFocus"><param name="left" value="0"/><param name="top" value="0"/><param name="width" value="279"/><param name="height" value="297"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="0"/><param name="top" value="0"/><param name="width" value="279"/><param name="height" value="297"/><param name="fall" value="237"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]" target="$PARAM[widget_target]" limit="$PARAM[item_limit]">$PARAM[content_path]</content>
@@ -2121,7 +2121,7 @@
 							<font>font12</font>
 							<width>230</width>
 						</control>
-						<include content="SeasonFocus"><param name="left" value="0"/><param name="top" value="20"/><param name="width" value="254"/><param name="height" value="280"/><param name="list_id" value="$PARAM[list_id]"/></include>
+						<include content="SeasonFocus"><param name="left" value="0"/><param name="top" value="20"/><param name="width" value="254"/><param name="height" value="280"/><param name="fall" value="220"/><param name="list_id" value="$PARAM[list_id]"/></include>
 					</control>
 				</focusedlayout>
 				<include>$PARAM[content_include]</include>

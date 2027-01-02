@@ -1236,6 +1236,6 @@
         </control>
 			</control>
 		</control>
-		<include>SeasonRunningCat</include>
+		<include>SeasonRunners</include>
 	</controls>
 </window>

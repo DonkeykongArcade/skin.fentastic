@@ -424,6 +424,6 @@
 			</control>
 		</control>
 		<include>SeasonCritters</include>
-		<include>SeasonRunningCat</include>
+		<include>SeasonRunners</include>
 	</controls>
 </window>

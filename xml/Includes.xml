@@ -1616,9 +1616,9 @@
 				<texture background="true">special://skin/extras/themes/christmas/sky.png</texture>
 			</control>
 			<control type="multiimage">
-				<left>560</left>
-				<top>0</top>
-				<width>960</width>
+				<left>120</left>
+				<top>16</top>
+				<width>1680</width>
 				<height>50</height>
 				<imagepath>special://skin/extras/themes/christmas/lights/</imagepath>
 				<timeperimage>700</timeperimage>
@@ -1633,8 +1633,8 @@
 				<texture background="true">special://skin/extras/themes/christmas/corner_right.png</texture>
 			</control>
 			<control type="multiimage">
-				<left>1385</left>
-				<top>12</top>
+				<left>1812</left>
+				<top>84</top>
 				<width>81</width>
 				<height>90</height>
 				<imagepath>special://skin/extras/themes/christmas/deer/</imagepath>
@@ -1784,6 +1784,7 @@
 	<include name="SeasonFocus">
 		<param name="left">0</param>
 		<param name="top">0</param>
+		<param name="fall">60</param>
 		<definition>
 			<control type="group">
 				<left>$PARAM[left]</left>
@@ -1814,16 +1815,41 @@
 				<width>$PARAM[width]</width>
 				<height>$PARAM[height]</height>
 				<visible>String.IsEqual(Skin.CurrentTheme,Christmas) + Control.HasFocus($PARAM[list_id])</visible>
-				<control type="multiimage">
-					<imagepath>special://skin/extras/themes/christmas/focus_snow/</imagepath>
-					<timeperimage>110</timeperimage>
-					<fadetime>0</fadetime>
-					<randomize>false</randomize>
-					<left>18</left>
-					<right>18</right>
-					<top>18</top>
-					<bottom>18</bottom>
-					<aspectratio>scale</aspectratio>
+				<control type="image">
+					<left>26</left>
+					<top>12</top>
+					<width>34</width>
+					<height>34</height>
+					<texture>special://skin/extras/themes/christmas/focus_crystal.png</texture>
+					<animation type="Conditional" condition="true" reversible="false" loop="true">
+						<effect type="slide" start="0,0" end="0,$PARAM[fall]" time="9000"/>
+						<effect type="fade" start="0" end="100" time="1200"/>
+						<effect type="fade" start="100" end="0" delay="7200" time="1800"/>
+					</animation>
+				</control>
+				<control type="image">
+					<centerleft>46%</centerleft>
+					<top>24</top>
+					<width>26</width>
+					<height>26</height>
+					<texture>special://skin/extras/themes/christmas/focus_crystal.png</texture>
+					<animation type="Conditional" condition="true" reversible="false" loop="true">
+						<effect type="slide" start="0,0" end="0,$PARAM[fall]" time="12000"/>
+						<effect type="fade" start="0" end="100" time="1200"/>
+						<effect type="fade" start="100" end="0" delay="10200" time="1800"/>
+					</animation>
+				</control>
+				<control type="image">
+					<right>62</right>
+					<top>8</top>
+					<width>30</width>
+					<height>30</height>
+					<texture>special://skin/extras/themes/christmas/focus_crystal.png</texture>
+					<animation type="Conditional" condition="true" reversible="false" loop="true">
+						<effect type="slide" start="0,0" end="0,$PARAM[fall]" time="10500"/>
+						<effect type="fade" start="0" end="100" time="1200"/>
+						<effect type="fade" start="100" end="0" delay="8700" time="1800"/>
+					</animation>
 				</control>
 				<control type="image">
 					<texture border="128,104,70,52">special://skin/extras/themes/christmas/focus_frost.png</texture>
@@ -1946,9 +1972,9 @@
 				<width>26</width>
 				<height>26</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="2600" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="2600" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="2600" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2600" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -1957,9 +1983,9 @@
 				<width>26</width>
 				<height>26</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="2900" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="2900" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="2900" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2900" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -1968,9 +1994,9 @@
 				<width>34</width>
 				<height>34</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="1800" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="1800" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="1800" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="1800" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -1979,9 +2005,9 @@
 				<width>22</width>
 				<height>22</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="3200" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="3200" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="3200" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="3200" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -1990,9 +2016,9 @@
 				<width>22</width>
 				<height>22</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="2500" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="2500" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="2500" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2500" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2001,9 +2027,9 @@
 				<width>30</width>
 				<height>30</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="1900" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="1900" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="1900" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="1900" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2012,9 +2038,9 @@
 				<width>26</width>
 				<height>26</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="2300" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="2300" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="2300" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2300" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2023,9 +2049,9 @@
 				<width>34</width>
 				<height>34</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="2100" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="2100" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="2100" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2100" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2034,9 +2060,9 @@
 				<width>34</width>
 				<height>34</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="2900" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="2900" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="2900" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2900" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2045,9 +2071,9 @@
 				<width>26</width>
 				<height>26</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="3300" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="3300" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="3300" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="3300" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2056,9 +2082,9 @@
 				<width>26</width>
 				<height>26</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="2500" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="2500" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="2500" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2500" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2067,9 +2093,9 @@
 				<width>34</width>
 				<height>34</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="3000" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="3000" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="3000" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="3000" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2078,9 +2104,9 @@
 				<width>22</width>
 				<height>22</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="2100" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="2100" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="2100" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2100" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2089,9 +2115,9 @@
 				<width>22</width>
 				<height>22</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="2500" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="2500" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="2500" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2500" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2100,9 +2126,9 @@
 				<width>22</width>
 				<height>22</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="1800" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="1800" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="1800" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="1800" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2111,9 +2137,9 @@
 				<width>34</width>
 				<height>34</height>
 				<texture>special://skin/extras/themes/cats/twinkle.png</texture>
-				<animation type="Conditional" condition="true" reversible="false">
-					<effect type="fade" start="15" end="100" time="2400" tween="sine" easing="inout" pulse="true"/>
-					<effect type="zoom" start="60" end="110" center="auto" time="2400" tween="sine" easing="inout" pulse="true"/>
+				<animation type="Conditional" condition="true" reversible="false" pulse="true">
+					<effect type="fade" start="15" end="100" time="2400" tween="sine" easing="inout"/>
+					<effect type="zoom" start="60" end="110" center="auto" time="2400" tween="sine" easing="inout"/>
 				</animation>
 			</control>
 			<control type="image">
@@ -2125,7 +2151,34 @@
 			</control>
 		</control>
 	</include>
-	<include name="SeasonRunningCat">
+	<include name="SeasonRunners">
+		<control type="group">
+			<visible>String.IsEqual(Skin.CurrentTheme,Christmas) + !Player.HasVideo</visible>
+			<control type="multiimage">
+				<left>1940</left>
+				<top>940</top>
+				<width>92</width>
+				<height>138</height>
+				<imagepath>special://skin/extras/themes/christmas/nutcracker_right/</imagepath>
+				<timeperimage>220</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),right)</visible>
+				<animation effect="slide" start="-2040,0" end="0,0" time="10500">Visible</animation>
+			</control>
+			<control type="multiimage">
+				<left>-100</left>
+				<top>940</top>
+				<width>92</width>
+				<height>138</height>
+				<imagepath>special://skin/extras/themes/christmas/nutcracker_left/</imagepath>
+				<timeperimage>220</timeperimage>
+				<fadetime>0</fadetime>
+				<randomize>false</randomize>
+				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),left)</visible>
+				<animation effect="slide" start="2040,0" end="0,0" time="10500">Visible</animation>
+			</control>
+		</control>
 		<control type="group">
 			<visible>String.IsEqual(Skin.CurrentTheme,Cats) + !Player.HasVideo</visible>
 			<control type="multiimage">
@@ -2431,18 +2484,6 @@
 				</animation>
 			</control>
 			<control type="multiimage">
-				<left>1940</left>
-				<top>940</top>
-				<width>92</width>
-				<height>138</height>
-				<imagepath>special://skin/extras/themes/christmas/nutcracker_right/</imagepath>
-				<timeperimage>220</timeperimage>
-				<fadetime>0</fadetime>
-				<randomize>false</randomize>
-				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),right)</visible>
-				<animation effect="slide" start="-2040,0" end="0,0" time="10500">Visible</animation>
-			</control>
-			<control type="multiimage">
 				<left>-480</left>
 				<top>60</top>
 				<width>460</width>
@@ -2509,18 +2550,6 @@
 					<effect type="slide" start="0,0" end="0,170" delay="0" time="3000" tween="sine" easing="inout"/>
 					<effect type="slide" start="0,0" end="0,-120" delay="3000" time="3300" tween="sine" easing="inout"/>
 				</animation>
-			</control>
-			<control type="multiimage">
-				<left>-100</left>
-				<top>940</top>
-				<width>92</width>
-				<height>138</height>
-				<imagepath>special://skin/extras/themes/christmas/nutcracker_left/</imagepath>
-				<timeperimage>220</timeperimage>
-				<fadetime>0</fadetime>
-				<randomize>false</randomize>
-				<visible>String.IsEqual(Window(home).Property(fentastic.mouse),left)</visible>
-				<animation effect="slide" start="2040,0" end="0,0" time="10500">Visible</animation>
 			</control>
 		</control>
 		<control type="group">
